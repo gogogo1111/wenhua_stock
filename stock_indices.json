@@ -1,0 +1,8829 @@
+{
+  "上证指数": {
+    "market_id": 0,
+    "name_id": 1,
+    "name": "上证指数",
+    "code": "1",
+    "class_id": 327
+  },
+  "Ａ股指数": {
+    "market_id": 0,
+    "name_id": 2,
+    "name": "Ａ股指数",
+    "code": "2",
+    "class_id": 1442
+  },
+  "Ｂ股指数": {
+    "market_id": 0,
+    "name_id": 3,
+    "name": "Ｂ股指数",
+    "code": "3",
+    "class_id": 1444
+  },
+  "工业指数": {
+    "market_id": 0,
+    "name_id": 4,
+    "name": "工业指数",
+    "code": "4",
+    "class_id": 1485
+  },
+  "商业指数": {
+    "market_id": 0,
+    "name_id": 5,
+    "name": "商业指数",
+    "code": "5",
+    "class_id": 1597
+  },
+  "地产指数": {
+    "market_id": 0,
+    "name_id": 6,
+    "name": "地产指数",
+    "code": "6",
+    "class_id": 1476
+  },
+  "公用指数": {
+    "market_id": 0,
+    "name_id": 7,
+    "name": "公用指数",
+    "code": "7",
+    "class_id": 1488
+  },
+  "综合指数": {
+    "market_id": 0,
+    "name_id": 8,
+    "name": "综合指数",
+    "code": "8",
+    "class_id": 1758
+  },
+  "上证380": {
+    "market_id": 0,
+    "name_id": 9,
+    "name": "上证380",
+    "code": "9",
+    "class_id": 328
+  },
+  "上证180": {
+    "market_id": 0,
+    "name_id": 10,
+    "name": "上证180",
+    "code": "10",
+    "class_id": 329
+  },
+  "红利指数": {
+    "market_id": 0,
+    "name_id": 15,
+    "name": "红利指数",
+    "code": "15",
+    "class_id": 1530
+  },
+  "上证50": {
+    "market_id": 0,
+    "name_id": 16,
+    "name": "上证50",
+    "code": "16",
+    "class_id": 330
+  },
+  "新综指": {
+    "market_id": 0,
+    "name_id": 17,
+    "name": "新综指",
+    "code": "17",
+    "class_id": 1678
+  },
+  "180金融": {
+    "market_id": 0,
+    "name_id": 18,
+    "name": "180金融",
+    "code": "18",
+    "class_id": 1356
+  },
+  "治理指数": {
+    "market_id": 0,
+    "name_id": 19,
+    "name": "治理指数",
+    "code": "19",
+    "class_id": 1711
+  },
+  "中型综指": {
+    "market_id": 0,
+    "name_id": 20,
+    "name": "中型综指",
+    "code": "20",
+    "class_id": 1722
+  },
+  "180治理": {
+    "market_id": 0,
+    "name_id": 21,
+    "name": "180治理",
+    "code": "21",
+    "class_id": 1359
+  },
+  "180基建": {
+    "market_id": 0,
+    "name_id": 25,
+    "name": "180基建",
+    "code": "25",
+    "class_id": 1354
+  },
+  "180资源": {
+    "market_id": 0,
+    "name_id": 26,
+    "name": "180资源",
+    "code": "26",
+    "class_id": 1360
+  },
+  "180运输": {
+    "market_id": 0,
+    "name_id": 27,
+    "name": "180运输",
+    "code": "27",
+    "class_id": 1358
+  },
+  "180成长": {
+    "market_id": 0,
+    "name_id": 28,
+    "name": "180成长",
+    "code": "28",
+    "class_id": 1346
+  },
+  "180价值": {
+    "market_id": 0,
+    "name_id": 29,
+    "name": "180价值",
+    "code": "29",
+    "class_id": 1355
+  },
+  "180R成长": {
+    "market_id": 0,
+    "name_id": 30,
+    "name": "180R成长",
+    "code": "30",
+    "class_id": 1343
+  },
+  "180R价值": {
+    "market_id": 0,
+    "name_id": 31,
+    "name": "180R价值",
+    "code": "31",
+    "class_id": 1344
+  },
+  "上证能源": {
+    "market_id": 0,
+    "name_id": 32,
+    "name": "上证能源",
+    "code": "32",
+    "class_id": 1621
+  },
+  "上证材料": {
+    "market_id": 0,
+    "name_id": 33,
+    "name": "上证材料",
+    "code": "33",
+    "class_id": 1607
+  },
+  "上证工业": {
+    "market_id": 0,
+    "name_id": 34,
+    "name": "上证工业",
+    "code": "34",
+    "class_id": 1610
+  },
+  "上证可选": {
+    "market_id": 0,
+    "name_id": 35,
+    "name": "上证可选",
+    "code": "35",
+    "class_id": 1617
+  },
+  "上证消费": {
+    "market_id": 0,
+    "name_id": 36,
+    "name": "上证消费",
+    "code": "36",
+    "class_id": 1628
+  },
+  "上证医药": {
+    "market_id": 0,
+    "name_id": 37,
+    "name": "上证医药",
+    "code": "37",
+    "class_id": 1633
+  },
+  "上证金融": {
+    "market_id": 0,
+    "name_id": 38,
+    "name": "上证金融",
+    "code": "38",
+    "class_id": 1616
+  },
+  "上证信息": {
+    "market_id": 0,
+    "name_id": 39,
+    "name": "上证信息",
+    "code": "39",
+    "class_id": 1631
+  },
+  "上证通信": {
+    "market_id": 0,
+    "name_id": 40,
+    "name": "上证通信",
+    "code": "40",
+    "class_id": 1626
+  },
+  "上证公用": {
+    "market_id": 0,
+    "name_id": 41,
+    "name": "上证公用",
+    "code": "41",
+    "class_id": 1611
+  },
+  "上证央企": {
+    "market_id": 0,
+    "name_id": 42,
+    "name": "上证央企",
+    "code": "42",
+    "class_id": 1632
+  },
+  "超大盘": {
+    "market_id": 0,
+    "name_id": 43,
+    "name": "超大盘",
+    "code": "43",
+    "class_id": 1462
+  },
+  "上证中盘": {
+    "market_id": 0,
+    "name_id": 44,
+    "name": "上证中盘",
+    "code": "44",
+    "class_id": 1635
+  },
+  "上证小盘": {
+    "market_id": 0,
+    "name_id": 45,
+    "name": "上证小盘",
+    "code": "45",
+    "class_id": 1629
+  },
+  "上证中小": {
+    "market_id": 0,
+    "name_id": 46,
+    "name": "上证中小",
+    "code": "46",
+    "class_id": 1636
+  },
+  "上证全指": {
+    "market_id": 0,
+    "name_id": 47,
+    "name": "上证全指",
+    "code": "47",
+    "class_id": 1623
+  },
+  "责任指数": {
+    "market_id": 0,
+    "name_id": 48,
+    "name": "责任指数",
+    "code": "48",
+    "class_id": 1706
+  },
+  "上证民企": {
+    "market_id": 0,
+    "name_id": 49,
+    "name": "上证民企",
+    "code": "49",
+    "class_id": 1620
+  },
+  "50等权": {
+    "market_id": 0,
+    "name_id": 50,
+    "name": "50等权",
+    "code": "50",
+    "class_id": 1424
+  },
+  "180等权": {
+    "market_id": 0,
+    "name_id": 51,
+    "name": "180等权",
+    "code": "51",
+    "class_id": 1347
+  },
+  "50基本": {
+    "market_id": 0,
+    "name_id": 52,
+    "name": "50基本",
+    "code": "52",
+    "class_id": 1425
+  },
+  "180基本": {
+    "market_id": 0,
+    "name_id": 53,
+    "name": "180基本",
+    "code": "53",
+    "class_id": 1353
+  },
+  "上证海外": {
+    "market_id": 0,
+    "name_id": 54,
+    "name": "上证海外",
+    "code": "54",
+    "class_id": 1613
+  },
+  "上证地企": {
+    "market_id": 0,
+    "name_id": 55,
+    "name": "上证地企",
+    "code": "55",
+    "class_id": 1608
+  },
+  "上证国企": {
+    "market_id": 0,
+    "name_id": 56,
+    "name": "上证国企",
+    "code": "56",
+    "class_id": 1612
+  },
+  "全指成长": {
+    "market_id": 0,
+    "name_id": 57,
+    "name": "全指成长",
+    "code": "57",
+    "class_id": 1587
+  },
+  "全指价值": {
+    "market_id": 0,
+    "name_id": 58,
+    "name": "全指价值",
+    "code": "58",
+    "class_id": 1590
+  },
+  "全R成长": {
+    "market_id": 0,
+    "name_id": 59,
+    "name": "全R成长",
+    "code": "59",
+    "class_id": 1584
+  },
+  "全R价值": {
+    "market_id": 0,
+    "name_id": 60,
+    "name": "全R价值",
+    "code": "60",
+    "class_id": 1585
+  },
+  "上证沪企": {
+    "market_id": 0,
+    "name_id": 62,
+    "name": "上证沪企",
+    "code": "62",
+    "class_id": 1614
+  },
+  "上证周期": {
+    "market_id": 0,
+    "name_id": 63,
+    "name": "上证周期",
+    "code": "63",
+    "class_id": 1638
+  },
+  "非周期": {
+    "market_id": 0,
+    "name_id": 64,
+    "name": "非周期",
+    "code": "64",
+    "class_id": 1479
+  },
+  "上证龙头": {
+    "market_id": 0,
+    "name_id": 65,
+    "name": "上证龙头",
+    "code": "65",
+    "class_id": 1619
+  },
+  "上证商品": {
+    "market_id": 0,
+    "name_id": 66,
+    "name": "上证商品",
+    "code": "66",
+    "class_id": 1624
+  },
+  "上证新兴": {
+    "market_id": 0,
+    "name_id": 67,
+    "name": "上证新兴",
+    "code": "67",
+    "class_id": 1630
+  },
+  "上证资源": {
+    "market_id": 0,
+    "name_id": 68,
+    "name": "上证资源",
+    "code": "68",
+    "class_id": 1639
+  },
+  "消费80": {
+    "market_id": 0,
+    "name_id": 69,
+    "name": "消费80",
+    "code": "69",
+    "class_id": 1661
+  },
+  "能源等权": {
+    "market_id": 0,
+    "name_id": 70,
+    "name": "能源等权",
+    "code": "70",
+    "class_id": 1581
+  },
+  "材料等权": {
+    "market_id": 0,
+    "name_id": 71,
+    "name": "材料等权",
+    "code": "71",
+    "class_id": 1459
+  },
+  "工业等权": {
+    "market_id": 0,
+    "name_id": 72,
+    "name": "工业等权",
+    "code": "72",
+    "class_id": 1484
+  },
+  "可选等权": {
+    "market_id": 0,
+    "name_id": 73,
+    "name": "可选等权",
+    "code": "73",
+    "class_id": 1566
+  },
+  "消费等权": {
+    "market_id": 0,
+    "name_id": 74,
+    "name": "消费等权",
+    "code": "74",
+    "class_id": 1662
+  },
+  "医药等权": {
+    "market_id": 0,
+    "name_id": 75,
+    "name": "医药等权",
+    "code": "75",
+    "class_id": 1695
+  },
+  "金融等权": {
+    "market_id": 0,
+    "name_id": 76,
+    "name": "金融等权",
+    "code": "76",
+    "class_id": 1548
+  },
+  "信息等权": {
+    "market_id": 0,
+    "name_id": 77,
+    "name": "信息等权",
+    "code": "77",
+    "class_id": 1680
+  },
+  "通信等权": {
+    "market_id": 0,
+    "name_id": 78,
+    "name": "通信等权",
+    "code": "78",
+    "class_id": 1646
+  },
+  "公用等权": {
+    "market_id": 0,
+    "name_id": 79,
+    "name": "公用等权",
+    "code": "79",
+    "class_id": 1487
+  },
+  "上证流通": {
+    "market_id": 0,
+    "name_id": 90,
+    "name": "上证流通",
+    "code": "90",
+    "class_id": 1618
+  },
+  "沪财中小": {
+    "market_id": 0,
+    "name_id": 91,
+    "name": "沪财中小",
+    "code": "91",
+    "class_id": 1532
+  },
+  "资源50": {
+    "market_id": 0,
+    "name_id": 92,
+    "name": "资源50",
+    "code": "92",
+    "class_id": 1755
+  },
+  "180分层": {
+    "market_id": 0,
+    "name_id": 93,
+    "name": "180分层",
+    "code": "93",
+    "class_id": 1350
+  },
+  "上证上游": {
+    "market_id": 0,
+    "name_id": 94,
+    "name": "上证上游",
+    "code": "94",
+    "class_id": 1625
+  },
+  "上证中游": {
+    "market_id": 0,
+    "name_id": 95,
+    "name": "上证中游",
+    "code": "95",
+    "class_id": 1637
+  },
+  "上证下游": {
+    "market_id": 0,
+    "name_id": 96,
+    "name": "上证下游",
+    "code": "96",
+    "class_id": 1627
+  },
+  "高端装备": {
+    "market_id": 0,
+    "name_id": 97,
+    "name": "高端装备",
+    "code": "97",
+    "class_id": 1481
+  },
+  "上证F200": {
+    "market_id": 0,
+    "name_id": 98,
+    "name": "上证F200",
+    "code": "98",
+    "class_id": 1604
+  },
+  "上证F500": {
+    "market_id": 0,
+    "name_id": 100,
+    "name": "上证F500",
+    "code": "100",
+    "class_id": 1606
+  },
+  "IDX:102": {
+    "market_id": 0,
+    "name_id": 102,
+    "name": "沪投资品",
+    "code": "102",
+    "class_id": 1535
+  },
+  "IDX:103": {
+    "market_id": 0,
+    "name_id": 103,
+    "name": "沪消费品",
+    "code": "103",
+    "class_id": 1536
+  },
+  "IDX:104": {
+    "market_id": 0,
+    "name_id": 104,
+    "name": "380能源",
+    "code": "104",
+    "class_id": 1408
+  },
+  "IDX:105": {
+    "market_id": 0,
+    "name_id": 105,
+    "name": "380材料",
+    "code": "105",
+    "class_id": 1395
+  },
+  "IDX:106": {
+    "market_id": 0,
+    "name_id": 106,
+    "name": "380工业",
+    "code": "106",
+    "class_id": 1401
+  },
+  "IDX:107": {
+    "market_id": 0,
+    "name_id": 107,
+    "name": "380可选",
+    "code": "107",
+    "class_id": 1407
+  },
+  "IDX:108": {
+    "market_id": 0,
+    "name_id": 108,
+    "name": "380消费",
+    "code": "108",
+    "class_id": 1411
+  },
+  "IDX:109": {
+    "market_id": 0,
+    "name_id": 109,
+    "name": "380医药",
+    "code": "109",
+    "class_id": 1413
+  },
+  "IDX:110": {
+    "market_id": 0,
+    "name_id": 110,
+    "name": "380金融",
+    "code": "110",
+    "class_id": 1406
+  },
+  "IDX:111": {
+    "market_id": 0,
+    "name_id": 111,
+    "name": "380信息",
+    "code": "111",
+    "class_id": 1412
+  },
+  "IDX:112": {
+    "market_id": 0,
+    "name_id": 112,
+    "name": "380通信",
+    "code": "112",
+    "class_id": 1409
+  },
+  "IDX:113": {
+    "market_id": 0,
+    "name_id": 113,
+    "name": "380公用",
+    "code": "113",
+    "class_id": 1402
+  },
+  "IDX:114": {
+    "market_id": 0,
+    "name_id": 114,
+    "name": "持续产业",
+    "code": "114",
+    "class_id": 1463
+  },
+  "IDX:115": {
+    "market_id": 0,
+    "name_id": 115,
+    "name": "380等权",
+    "code": "115",
+    "class_id": 1397
+  },
+  "IDX:117": {
+    "market_id": 0,
+    "name_id": 117,
+    "name": "380成长",
+    "code": "117",
+    "class_id": 1396
+  },
+  "IDX:118": {
+    "market_id": 0,
+    "name_id": 118,
+    "name": "380价值",
+    "code": "118",
+    "class_id": 1405
+  },
+  "IDX:119": {
+    "market_id": 0,
+    "name_id": 119,
+    "name": "380R成长",
+    "code": "119",
+    "class_id": 1392
+  },
+  "IDX:120": {
+    "market_id": 0,
+    "name_id": 120,
+    "name": "380R价值",
+    "code": "120",
+    "class_id": 1393
+  },
+  "IDX:121": {
+    "market_id": 0,
+    "name_id": 121,
+    "name": "医药主题",
+    "code": "121",
+    "class_id": 1697
+  },
+  "IDX:122": {
+    "market_id": 0,
+    "name_id": 122,
+    "name": "上证农业",
+    "code": "122",
+    "class_id": 1622
+  },
+  "IDX:123": {
+    "market_id": 0,
+    "name_id": 123,
+    "name": "180动态",
+    "code": "123",
+    "class_id": 1349
+  },
+  "IDX:125": {
+    "market_id": 0,
+    "name_id": 125,
+    "name": "180稳定",
+    "code": "125",
+    "class_id": 1357
+  },
+  "IDX:126": {
+    "market_id": 0,
+    "name_id": 126,
+    "name": "消费50",
+    "code": "126",
+    "class_id": 1660
+  },
+  "IDX:128": {
+    "market_id": 0,
+    "name_id": 128,
+    "name": "380基本",
+    "code": "128",
+    "class_id": 1404
+  },
+  "IDX:129": {
+    "market_id": 0,
+    "name_id": 129,
+    "name": "180波动",
+    "code": "129",
+    "class_id": 1345
+  },
+  "IDX:130": {
+    "market_id": 0,
+    "name_id": 130,
+    "name": "380波动",
+    "code": "130",
+    "class_id": 1394
+  },
+  "IDX:131": {
+    "market_id": 0,
+    "name_id": 131,
+    "name": "上证高新",
+    "code": "131",
+    "class_id": 1609
+  },
+  "IDX:132": {
+    "market_id": 0,
+    "name_id": 132,
+    "name": "上证100",
+    "code": "132",
+    "class_id": 1602
+  },
+  "IDX:133": {
+    "market_id": 0,
+    "name_id": 133,
+    "name": "上证150",
+    "code": "133",
+    "class_id": 1603
+  },
+  "IDX:134": {
+    "market_id": 0,
+    "name_id": 134,
+    "name": "上证银行",
+    "code": "134",
+    "class_id": 1634
+  },
+  "IDX:135": {
+    "market_id": 0,
+    "name_id": 135,
+    "name": "180高贝",
+    "code": "135",
+    "class_id": 1351
+  },
+  "IDX:136": {
+    "market_id": 0,
+    "name_id": 136,
+    "name": "180低贝",
+    "code": "136",
+    "class_id": 1348
+  },
+  "IDX:137": {
+    "market_id": 0,
+    "name_id": 137,
+    "name": "380高贝",
+    "code": "137",
+    "class_id": 1400
+  },
+  "IDX:138": {
+    "market_id": 0,
+    "name_id": 138,
+    "name": "380低贝",
+    "code": "138",
+    "class_id": 1398
+  },
+  "IDX:141": {
+    "market_id": 0,
+    "name_id": 141,
+    "name": "380动态",
+    "code": "141",
+    "class_id": 1399
+  },
+  "IDX:142": {
+    "market_id": 0,
+    "name_id": 142,
+    "name": "380稳定",
+    "code": "142",
+    "class_id": 1410
+  },
+  "IDX:145": {
+    "market_id": 0,
+    "name_id": 145,
+    "name": "优势资源",
+    "code": "145",
+    "class_id": 1703
+  },
+  "IDX:146": {
+    "market_id": 0,
+    "name_id": 146,
+    "name": "优势制造",
+    "code": "146",
+    "class_id": 1702
+  },
+  "IDX:147": {
+    "market_id": 0,
+    "name_id": 147,
+    "name": "优势消费",
+    "code": "147",
+    "class_id": 1701
+  },
+  "IDX:148": {
+    "market_id": 0,
+    "name_id": 148,
+    "name": "消费领先",
+    "code": "148",
+    "class_id": 1665
+  },
+  "IDX:149": {
+    "market_id": 0,
+    "name_id": 149,
+    "name": "180红利",
+    "code": "149",
+    "class_id": 1352
+  },
+  "IDX:150": {
+    "market_id": 0,
+    "name_id": 150,
+    "name": "380红利",
+    "code": "150",
+    "class_id": 1403
+  },
+  "IDX:151": {
+    "market_id": 0,
+    "name_id": 151,
+    "name": "上国红利",
+    "code": "151",
+    "class_id": 1598
+  },
+  "IDX:152": {
+    "market_id": 0,
+    "name_id": 152,
+    "name": "上央红利",
+    "code": "152",
+    "class_id": 1601
+  },
+  "IDX:153": {
+    "market_id": 0,
+    "name_id": 153,
+    "name": "上民红利",
+    "code": "153",
+    "class_id": 1600
+  },
+  "IDX:155": {
+    "market_id": 0,
+    "name_id": 155,
+    "name": "市值百强",
+    "code": "155",
+    "class_id": 1643
+  },
+  "IDX:158": {
+    "market_id": 0,
+    "name_id": 158,
+    "name": "上证环保",
+    "code": "158",
+    "class_id": 1615
+  },
+  "IDX:159": {
+    "market_id": 0,
+    "name_id": 159,
+    "name": "沪股通",
+    "code": "159",
+    "class_id": 1533
+  },
+  "IDX:160": {
+    "market_id": 0,
+    "name_id": 160,
+    "name": "沪新丝路",
+    "code": "160",
+    "class_id": 1537
+  },
+  "IDX:161": {
+    "market_id": 0,
+    "name_id": 161,
+    "name": "沪中国造",
+    "code": "161",
+    "class_id": 1538
+  },
+  "IDX:162": {
+    "market_id": 0,
+    "name_id": 162,
+    "name": "沪互联+",
+    "code": "162",
+    "class_id": 1534
+  },
+  "IDX:171": {
+    "market_id": 0,
+    "name_id": 171,
+    "name": "新兴成指",
+    "code": "171",
+    "class_id": 1676
+  },
+  "IDX:300": {
+    "market_id": 0,
+    "name_id": 300,
+    "name": "沪深300",
+    "code": "300",
+    "class_id": 331
+  },
+  "IDX:685": {
+    "market_id": 0,
+    "name_id": 359,
+    "name": "科创芯片",
+    "code": "685",
+    "class_id": 1562
+  },
+  "IDX:689": {
+    "market_id": 0,
+    "name_id": 458,
+    "name": "科创材料",
+    "code": "689",
+    "class_id": 1557
+  },
+  "IDX:687": {
+    "market_id": 0,
+    "name_id": 466,
+    "name": "科创高装",
+    "code": "687",
+    "class_id": 1559
+  },
+  "IDX:682": {
+    "market_id": 0,
+    "name_id": 682,
+    "name": "科创信息",
+    "code": "682",
+    "class_id": 1564
+  },
+  "IDX:688": {
+    "market_id": 0,
+    "name_id": 688,
+    "name": "科创50",
+    "code": "688",
+    "class_id": 771
+  },
+  "IDX:801": {
+    "market_id": 0,
+    "name_id": 801,
+    "name": "资源80",
+    "code": "801",
+    "class_id": 1756
+  },
+  "IDX:802": {
+    "market_id": 0,
+    "name_id": 802,
+    "name": "500沪市",
+    "code": "802",
+    "class_id": 1420
+  },
+  "IDX:803": {
+    "market_id": 0,
+    "name_id": 803,
+    "name": "300波动",
+    "code": "803",
+    "class_id": 1363
+  },
+  "IDX:804": {
+    "market_id": 0,
+    "name_id": 804,
+    "name": "500波动",
+    "code": "804",
+    "class_id": 1414
+  },
+  "IDX:805": {
+    "market_id": 0,
+    "name_id": 805,
+    "name": "A股资源",
+    "code": "805",
+    "class_id": 1443
+  },
+  "IDX:806": {
+    "market_id": 0,
+    "name_id": 806,
+    "name": "消费服务",
+    "code": "806",
+    "class_id": 1664
+  },
+  "IDX:807": {
+    "market_id": 0,
+    "name_id": 807,
+    "name": "食品饮料",
+    "code": "807",
+    "class_id": 1642
+  },
+  "IDX:808": {
+    "market_id": 0,
+    "name_id": 808,
+    "name": "医药生物",
+    "code": "808",
+    "class_id": 1696
+  },
+  "IDX:811": {
+    "market_id": 0,
+    "name_id": 811,
+    "name": "细分有色",
+    "code": "811",
+    "class_id": 1658
+  },
+  "IDX:812": {
+    "market_id": 0,
+    "name_id": 812,
+    "name": "细分机械",
+    "code": "812",
+    "class_id": 1653
+  },
+  "IDX:813": {
+    "market_id": 0,
+    "name_id": 813,
+    "name": "细分化工",
+    "code": "813",
+    "class_id": 1652
+  },
+  "IDX:814": {
+    "market_id": 0,
+    "name_id": 814,
+    "name": "细分医药",
+    "code": "814",
+    "class_id": 1657
+  },
+  "IDX:815": {
+    "market_id": 0,
+    "name_id": 815,
+    "name": "细分食品",
+    "code": "815",
+    "class_id": 1656
+  },
+  "IDX:816": {
+    "market_id": 0,
+    "name_id": 816,
+    "name": "细分地产",
+    "code": "816",
+    "class_id": 1651
+  },
+  "IDX:818": {
+    "market_id": 0,
+    "name_id": 818,
+    "name": "细分金融",
+    "code": "818",
+    "class_id": 1654
+  },
+  "IDX:819": {
+    "market_id": 0,
+    "name_id": 819,
+    "name": "有色金属",
+    "code": "819",
+    "class_id": 1704
+  },
+  "IDX:820": {
+    "market_id": 0,
+    "name_id": 820,
+    "name": "煤炭指数",
+    "code": "820",
+    "class_id": 1571
+  },
+  "IDX:821": {
+    "market_id": 0,
+    "name_id": 821,
+    "name": "300红利",
+    "code": "821",
+    "class_id": 1376
+  },
+  "IDX:822": {
+    "market_id": 0,
+    "name_id": 822,
+    "name": "500红利",
+    "code": "822",
+    "class_id": 1419
+  },
+  "IDX:823": {
+    "market_id": 0,
+    "name_id": 823,
+    "name": "800有色",
+    "code": "823",
+    "class_id": 1440
+  },
+  "IDX:824": {
+    "market_id": 0,
+    "name_id": 824,
+    "name": "国企红利",
+    "code": "824",
+    "class_id": 1491
+  },
+  "IDX:825": {
+    "market_id": 0,
+    "name_id": 825,
+    "name": "央企红利",
+    "code": "825",
+    "class_id": 1682
+  },
+  "IDX:826": {
+    "market_id": 0,
+    "name_id": 826,
+    "name": "民企红利",
+    "code": "826",
+    "class_id": 1574
+  },
+  "IDX:827": {
+    "market_id": 0,
+    "name_id": 827,
+    "name": "中证环保",
+    "code": "827",
+    "class_id": 1735
+  },
+  "IDX:828": {
+    "market_id": 0,
+    "name_id": 828,
+    "name": "300高贝",
+    "code": "828",
+    "class_id": 1373
+  },
+  "IDX:829": {
+    "market_id": 0,
+    "name_id": 829,
+    "name": "300低贝",
+    "code": "829",
+    "class_id": 1367
+  },
+  "IDX:830": {
+    "market_id": 0,
+    "name_id": 830,
+    "name": "500高贝",
+    "code": "830",
+    "class_id": 1417
+  },
+  "IDX:831": {
+    "market_id": 0,
+    "name_id": 831,
+    "name": "500低贝",
+    "code": "831",
+    "class_id": 1416
+  },
+  "IDX:838": {
+    "market_id": 0,
+    "name_id": 838,
+    "name": "创业价值",
+    "code": "838",
+    "class_id": 1466
+  },
+  "IDX:839": {
+    "market_id": 0,
+    "name_id": 839,
+    "name": "浙企综指",
+    "code": "839",
+    "class_id": 1708
+  },
+  "IDX:840": {
+    "market_id": 0,
+    "name_id": 840,
+    "name": "浙江民企",
+    "code": "840",
+    "class_id": 1707
+  },
+  "IDX:841": {
+    "market_id": 0,
+    "name_id": 841,
+    "name": "800医药",
+    "code": "841",
+    "class_id": 1439
+  },
+  "IDX:842": {
+    "market_id": 0,
+    "name_id": 842,
+    "name": "800等权",
+    "code": "842",
+    "class_id": 1427
+  },
+  "IDX:843": {
+    "market_id": 0,
+    "name_id": 843,
+    "name": "300动态",
+    "code": "843",
+    "class_id": 1369
+  },
+  "IDX:844": {
+    "market_id": 0,
+    "name_id": 844,
+    "name": "300稳定",
+    "code": "844",
+    "class_id": 1385
+  },
+  "IDX:846": {
+    "market_id": 0,
+    "name_id": 846,
+    "name": "ESG 100",
+    "code": "846",
+    "class_id": 1454
+  },
+  "IDX:847": {
+    "market_id": 0,
+    "name_id": 847,
+    "name": "腾讯济安",
+    "code": "847",
+    "class_id": 1645
+  },
+  "IDX:849": {
+    "market_id": 0,
+    "name_id": 849,
+    "name": "300非银",
+    "code": "849",
+    "class_id": 1370
+  },
+  "IDX:851": {
+    "market_id": 0,
+    "name_id": 851,
+    "name": "百发100",
+    "code": "851",
+    "class_id": 1937
+  },
+  "IDX:852": {
+    "market_id": 0,
+    "name_id": 852,
+    "name": "中证1000",
+    "code": "852",
+    "class_id": 1292
+  },
+  "IDX:853": {
+    "market_id": 0,
+    "name_id": 853,
+    "name": "CSSW丝路",
+    "code": "853",
+    "class_id": 1447
+  },
+  "IDX:854": {
+    "market_id": 0,
+    "name_id": 854,
+    "name": "500原料",
+    "code": "854",
+    "class_id": 1423
+  },
+  "IDX:855": {
+    "market_id": 0,
+    "name_id": 855,
+    "name": "央视500",
+    "code": "855",
+    "class_id": 1684
+  },
+  "IDX:856": {
+    "market_id": 0,
+    "name_id": 856,
+    "name": "500工业",
+    "code": "856",
+    "class_id": 1418
+  },
+  "IDX:857": {
+    "market_id": 0,
+    "name_id": 857,
+    "name": "500医药",
+    "code": "857",
+    "class_id": 1422
+  },
+  "IDX:858": {
+    "market_id": 0,
+    "name_id": 858,
+    "name": "500信息",
+    "code": "858",
+    "class_id": 1421
+  },
+  "IDX:860": {
+    "market_id": 0,
+    "name_id": 860,
+    "name": "结构调整",
+    "code": "860",
+    "class_id": 1547
+  },
+  "IDX:863": {
+    "market_id": 0,
+    "name_id": 863,
+    "name": "CS精准医",
+    "code": "863",
+    "class_id": 1451
+  },
+  "IDX:865": {
+    "market_id": 0,
+    "name_id": 865,
+    "name": "上海国企",
+    "code": "865",
+    "class_id": 1599
+  },
+  "IDX:891": {
+    "market_id": 0,
+    "name_id": 891,
+    "name": "新兴综指",
+    "code": "891",
+    "class_id": 2205
+  },
+  "IDX:901": {
+    "market_id": 0,
+    "name_id": 901,
+    "name": "小康指数",
+    "code": "901",
+    "class_id": 1666
+  },
+  "IDX:902": {
+    "market_id": 0,
+    "name_id": 902,
+    "name": "中证流通",
+    "code": "902",
+    "class_id": 2209
+  },
+  "IDX:903": {
+    "market_id": 0,
+    "name_id": 903,
+    "name": "中证A100",
+    "code": "903",
+    "class_id": 1291
+  },
+  "IDX:904": {
+    "market_id": 0,
+    "name_id": 904,
+    "name": "中证200",
+    "code": "904",
+    "class_id": 1723
+  },
+  "IDX:905": {
+    "market_id": 0,
+    "name_id": 905,
+    "name": "中证500",
+    "code": "905",
+    "class_id": 332
+  },
+  "IDX:906": {
+    "market_id": 0,
+    "name_id": 906,
+    "name": "中证800",
+    "code": "906",
+    "class_id": 1725
+  },
+  "IDX:907": {
+    "market_id": 0,
+    "name_id": 907,
+    "name": "中证700",
+    "code": "907",
+    "class_id": 1724
+  },
+  "IDX:908": {
+    "market_id": 0,
+    "name_id": 908,
+    "name": "300能源",
+    "code": "908",
+    "class_id": 1383
+  },
+  "IDX:909": {
+    "market_id": 0,
+    "name_id": 909,
+    "name": "300材料",
+    "code": "909",
+    "class_id": 1364
+  },
+  "IDX:910": {
+    "market_id": 0,
+    "name_id": 910,
+    "name": "300工业",
+    "code": "910",
+    "class_id": 1374
+  },
+  "IDX:911": {
+    "market_id": 0,
+    "name_id": 911,
+    "name": "300可选",
+    "code": "911",
+    "class_id": 1382
+  },
+  "IDX:912": {
+    "market_id": 0,
+    "name_id": 912,
+    "name": "300消费",
+    "code": "912",
+    "class_id": 1386
+  },
+  "IDX:913": {
+    "market_id": 0,
+    "name_id": 913,
+    "name": "300医药",
+    "code": "913",
+    "class_id": 1388
+  },
+  "IDX:914": {
+    "market_id": 0,
+    "name_id": 914,
+    "name": "300金融",
+    "code": "914",
+    "class_id": 1380
+  },
+  "IDX:915": {
+    "market_id": 0,
+    "name_id": 915,
+    "name": "300信息",
+    "code": "915",
+    "class_id": 1387
+  },
+  "IDX:916": {
+    "market_id": 0,
+    "name_id": 916,
+    "name": "300通信",
+    "code": "916",
+    "class_id": 1384
+  },
+  "IDX:917": {
+    "market_id": 0,
+    "name_id": 917,
+    "name": "300公用",
+    "code": "917",
+    "class_id": 1375
+  },
+  "IDX:918": {
+    "market_id": 0,
+    "name_id": 918,
+    "name": "300成长",
+    "code": "918",
+    "class_id": 1365
+  },
+  "IDX:919": {
+    "market_id": 0,
+    "name_id": 919,
+    "name": "300价值",
+    "code": "919",
+    "class_id": 1379
+  },
+  "IDX:920": {
+    "market_id": 0,
+    "name_id": 920,
+    "name": "300R成长",
+    "code": "920",
+    "class_id": 1361
+  },
+  "IDX:921": {
+    "market_id": 0,
+    "name_id": 921,
+    "name": "300R价值",
+    "code": "921",
+    "class_id": 1362
+  },
+  "IDX:922": {
+    "market_id": 0,
+    "name_id": 922,
+    "name": "中证红利",
+    "code": "922",
+    "class_id": 1734
+  },
+  "IDX:925": {
+    "market_id": 0,
+    "name_id": 925,
+    "name": "基本面50",
+    "code": "925",
+    "class_id": 1544
+  },
+  "IDX:926": {
+    "market_id": 0,
+    "name_id": 926,
+    "name": "中证央企",
+    "code": "926",
+    "class_id": 1748
+  },
+  "IDX:927": {
+    "market_id": 0,
+    "name_id": 927,
+    "name": "央企100",
+    "code": "927",
+    "class_id": 1681
+  },
+  "IDX:928": {
+    "market_id": 0,
+    "name_id": 928,
+    "name": "800能源",
+    "code": "928",
+    "class_id": 1434
+  },
+  "IDX:929": {
+    "market_id": 0,
+    "name_id": 929,
+    "name": "800材料",
+    "code": "929",
+    "class_id": 1426
+  },
+  "IDX:930": {
+    "market_id": 0,
+    "name_id": 930,
+    "name": "800工业",
+    "code": "930",
+    "class_id": 1429
+  },
+  "IDX:931": {
+    "market_id": 0,
+    "name_id": 931,
+    "name": "800可选",
+    "code": "931",
+    "class_id": 1433
+  },
+  "IDX:932": {
+    "market_id": 0,
+    "name_id": 932,
+    "name": "800消费",
+    "code": "932",
+    "class_id": 1436
+  },
+  "IDX:933": {
+    "market_id": 0,
+    "name_id": 933,
+    "name": "800医卫",
+    "code": "933",
+    "class_id": 1438
+  },
+  "IDX:934": {
+    "market_id": 0,
+    "name_id": 934,
+    "name": "800金地",
+    "code": "934",
+    "class_id": 1431
+  },
+  "IDX:935": {
+    "market_id": 0,
+    "name_id": 935,
+    "name": "800信息",
+    "code": "935",
+    "class_id": 1437
+  },
+  "IDX:936": {
+    "market_id": 0,
+    "name_id": 936,
+    "name": "800通信",
+    "code": "936",
+    "class_id": 1435
+  },
+  "IDX:937": {
+    "market_id": 0,
+    "name_id": 937,
+    "name": "800公用",
+    "code": "937",
+    "class_id": 1430
+  },
+  "IDX:938": {
+    "market_id": 0,
+    "name_id": 938,
+    "name": "中证民企",
+    "code": "938",
+    "class_id": 1739
+  },
+  "IDX:939": {
+    "market_id": 0,
+    "name_id": 939,
+    "name": "民企200",
+    "code": "939",
+    "class_id": 1573
+  },
+  "IDX:940": {
+    "market_id": 0,
+    "name_id": 940,
+    "name": "财富大盘",
+    "code": "940",
+    "class_id": 1460
+  },
+  "IDX:941": {
+    "market_id": 0,
+    "name_id": 941,
+    "name": "新能源",
+    "code": "941",
+    "class_id": 1673
+  },
+  "IDX:942": {
+    "market_id": 0,
+    "name_id": 942,
+    "name": "内地消费",
+    "code": "942",
+    "class_id": 1577
+  },
+  "IDX:943": {
+    "market_id": 0,
+    "name_id": 943,
+    "name": "内地基建",
+    "code": "943",
+    "class_id": 1671
+  },
+  "IDX:944": {
+    "market_id": 0,
+    "name_id": 944,
+    "name": "内地资源",
+    "code": "944",
+    "class_id": 1580
+  },
+  "IDX:945": {
+    "market_id": 0,
+    "name_id": 945,
+    "name": "内地运输",
+    "code": "945",
+    "class_id": 1579
+  },
+  "IDX:947": {
+    "market_id": 0,
+    "name_id": 947,
+    "name": "内地银行",
+    "code": "947",
+    "class_id": 1578
+  },
+  "IDX:948": {
+    "market_id": 0,
+    "name_id": 948,
+    "name": "内地地产",
+    "code": "948",
+    "class_id": 1576
+  },
+  "IDX:949": {
+    "market_id": 0,
+    "name_id": 949,
+    "name": "中证农业",
+    "code": "949",
+    "class_id": 1740
+  },
+  "IDX:950": {
+    "market_id": 0,
+    "name_id": 950,
+    "name": "300基建",
+    "code": "950",
+    "class_id": 1378
+  },
+  "IDX:951": {
+    "market_id": 0,
+    "name_id": 951,
+    "name": "300银行",
+    "code": "951",
+    "class_id": 1389
+  },
+  "IDX:952": {
+    "market_id": 0,
+    "name_id": 952,
+    "name": "300地产",
+    "code": "952",
+    "class_id": 1368
+  },
+  "IDX:953": {
+    "market_id": 0,
+    "name_id": 953,
+    "name": "中证地企",
+    "code": "953",
+    "class_id": 1730
+  },
+  "IDX:954": {
+    "market_id": 0,
+    "name_id": 954,
+    "name": "地企100",
+    "code": "954",
+    "class_id": 1477
+  },
+  "IDX:955": {
+    "market_id": 0,
+    "name_id": 955,
+    "name": "中证国企",
+    "code": "955",
+    "class_id": 1733
+  },
+  "IDX:956": {
+    "market_id": 0,
+    "name_id": 956,
+    "name": "国企200",
+    "code": "956",
+    "class_id": 1489
+  },
+  "IDX:957": {
+    "market_id": 0,
+    "name_id": 957,
+    "name": "300运输",
+    "code": "957",
+    "class_id": 1390
+  },
+  "IDX:958": {
+    "market_id": 0,
+    "name_id": 958,
+    "name": "创业成长",
+    "code": "958",
+    "class_id": 1465
+  },
+  "IDX:959": {
+    "market_id": 0,
+    "name_id": 959,
+    "name": "银河99",
+    "code": "959",
+    "class_id": 1700
+  },
+  "IDX:961": {
+    "market_id": 0,
+    "name_id": 961,
+    "name": "中证上游",
+    "code": "961",
+    "class_id": 1742
+  },
+  "IDX:962": {
+    "market_id": 0,
+    "name_id": 962,
+    "name": "中证中游",
+    "code": "962",
+    "class_id": 1751
+  },
+  "IDX:963": {
+    "market_id": 0,
+    "name_id": 963,
+    "name": "中证下游",
+    "code": "963",
+    "class_id": 1744
+  },
+  "IDX:964": {
+    "market_id": 0,
+    "name_id": 964,
+    "name": "中证新兴",
+    "code": "964",
+    "class_id": 1746
+  },
+  "IDX:965": {
+    "market_id": 0,
+    "name_id": 965,
+    "name": "基本200",
+    "code": "965",
+    "class_id": 1541
+  },
+  "IDX:966": {
+    "market_id": 0,
+    "name_id": 966,
+    "name": "基本400",
+    "code": "966",
+    "class_id": 1542
+  },
+  "IDX:967": {
+    "market_id": 0,
+    "name_id": 967,
+    "name": "基本600",
+    "code": "967",
+    "class_id": 1543
+  },
+  "IDX:968": {
+    "market_id": 0,
+    "name_id": 968,
+    "name": "300周期",
+    "code": "968",
+    "class_id": 1391
+  },
+  "IDX:969": {
+    "market_id": 0,
+    "name_id": 969,
+    "name": "300非周",
+    "code": "969",
+    "class_id": 1371
+  },
+  "IDX:970": {
+    "market_id": 0,
+    "name_id": 970,
+    "name": "ESG 40",
+    "code": "970",
+    "class_id": 1455
+  },
+  "IDX:971": {
+    "market_id": 0,
+    "name_id": 971,
+    "name": "等权90",
+    "code": "971",
+    "class_id": 1474
+  },
+  "IDX:972": {
+    "market_id": 0,
+    "name_id": 972,
+    "name": "300沪市",
+    "code": "972",
+    "class_id": 1377
+  },
+  "IDX:974": {
+    "market_id": 0,
+    "name_id": 974,
+    "name": "800金融",
+    "code": "974",
+    "class_id": 1432
+  },
+  "IDX:975": {
+    "market_id": 0,
+    "name_id": 975,
+    "name": "钱江30",
+    "code": "975",
+    "class_id": 1583
+  },
+  "IDX:977": {
+    "market_id": 0,
+    "name_id": 977,
+    "name": "内地低碳",
+    "code": "977",
+    "class_id": 1575
+  },
+  "IDX:978": {
+    "market_id": 0,
+    "name_id": 978,
+    "name": "医药100",
+    "code": "978",
+    "class_id": 1694
+  },
+  "IDX:979": {
+    "market_id": 0,
+    "name_id": 979,
+    "name": "大宗商品",
+    "code": "979",
+    "class_id": 1473
+  },
+  "IDX:980": {
+    "market_id": 0,
+    "name_id": 980,
+    "name": "中证超大",
+    "code": "980",
+    "class_id": 1728
+  },
+  "IDX:981": {
+    "market_id": 0,
+    "name_id": 981,
+    "name": "300分层",
+    "code": "981",
+    "class_id": 1372
+  },
+  "IDX:982": {
+    "market_id": 0,
+    "name_id": 982,
+    "name": "500等权",
+    "code": "982",
+    "class_id": 1415
+  },
+  "IDX:984": {
+    "market_id": 0,
+    "name_id": 984,
+    "name": "300等权",
+    "code": "984",
+    "class_id": 1366
+  },
+  "IDX:985": {
+    "market_id": 0,
+    "name_id": 985,
+    "name": "中证全指",
+    "code": "985",
+    "class_id": 1741
+  },
+  "IDX:986": {
+    "market_id": 0,
+    "name_id": 986,
+    "name": "全指能源",
+    "code": "986",
+    "class_id": 1592
+  },
+  "IDX:987": {
+    "market_id": 0,
+    "name_id": 987,
+    "name": "全指材料",
+    "code": "987",
+    "class_id": 1586
+  },
+  "IDX:988": {
+    "market_id": 0,
+    "name_id": 988,
+    "name": "全指工业",
+    "code": "988",
+    "class_id": 1588
+  },
+  "IDX:989": {
+    "market_id": 0,
+    "name_id": 989,
+    "name": "全指可选",
+    "code": "989",
+    "class_id": 1591
+  },
+  "IDX:990": {
+    "market_id": 0,
+    "name_id": 990,
+    "name": "全指消费",
+    "code": "990",
+    "class_id": 1594
+  },
+  "IDX:991": {
+    "market_id": 0,
+    "name_id": 991,
+    "name": "全指医药",
+    "code": "991",
+    "class_id": 1596
+  },
+  "IDX:992": {
+    "market_id": 0,
+    "name_id": 992,
+    "name": "金融地产",
+    "code": "992",
+    "class_id": 1549
+  },
+  "IDX:993": {
+    "market_id": 0,
+    "name_id": 993,
+    "name": "全指信息",
+    "code": "993",
+    "class_id": 1595
+  },
+  "IDX:994": {
+    "market_id": 0,
+    "name_id": 994,
+    "name": "全指通信",
+    "code": "994",
+    "class_id": 1593
+  },
+  "IDX:995": {
+    "market_id": 0,
+    "name_id": 995,
+    "name": "全指公用",
+    "code": "995",
+    "class_id": 1589
+  },
+  "IDX:998": {
+    "market_id": 0,
+    "name_id": 998,
+    "name": "中证TMT",
+    "code": "998",
+    "class_id": 1726
+  },
+  "IDX:690": {
+    "market_id": 0,
+    "name_id": 1306,
+    "name": "科创成长",
+    "code": "690",
+    "class_id": 1558
+  },
+  "IDX:692": {
+    "market_id": 0,
+    "name_id": 1333,
+    "name": "科创新能",
+    "code": "692",
+    "class_id": 1563
+  },
+  "IDX:693": {
+    "market_id": 0,
+    "name_id": 1348,
+    "name": "科创机械",
+    "code": "693",
+    "class_id": 1560
+  },
+  "IDX:695": {
+    "market_id": 0,
+    "name_id": 2352,
+    "name": "科长三角",
+    "code": "695",
+    "class_id": 1556
+  },
+  "IDX:697": {
+    "market_id": 0,
+    "name_id": 2353,
+    "name": "科大湾区",
+    "code": "697",
+    "class_id": 1565
+  },
+  "IDX:698": {
+    "market_id": 0,
+    "name_id": 2445,
+    "name": "科创100",
+    "code": "698",
+    "class_id": 2194
+  },
+  "IDX:859": {
+    "market_id": 0,
+    "name_id": 2597,
+    "name": "国企一带一路",
+    "code": "859",
+    "class_id": 1966
+  },
+  "IDX:861": {
+    "market_id": 0,
+    "name_id": 2598,
+    "name": "央企创新",
+    "code": "861",
+    "class_id": 1967
+  },
+  "IDX:691": {
+    "market_id": 0,
+    "name_id": 2693,
+    "name": "科创ESG",
+    "code": "691",
+    "class_id": 2235
+  },
+  "IDX:888": {
+    "market_id": 0,
+    "name_id": 3596,
+    "name": "上证收益",
+    "code": "888",
+    "class_id": 2277
+  },
+  "IDX:699": {
+    "market_id": 0,
+    "name_id": 3761,
+    "name": "科创200",
+    "code": "699",
+    "class_id": 2286
+  },
+  "IDX:510": {
+    "market_id": 0,
+    "name_id": 3985,
+    "name": "中证A500",
+    "code": "510",
+    "class_id": 2315
+  },
+  "IDX:680": {
+    "market_id": 0,
+    "name_id": 6227,
+    "name": "科创综指",
+    "code": "680",
+    "class_id": 2386
+  },
+  "IDX:681": {
+    "market_id": 0,
+    "name_id": 6228,
+    "name": "科创价格",
+    "code": "681",
+    "class_id": 2385
+  },
+  "IDX:930050": {
+    "market_id": 0,
+    "name_id": 12798,
+    "name": "中证A50",
+    "code": "930050",
+    "class_id": 2220
+  },
+  "IDX:930598": {
+    "market_id": 0,
+    "name_id": 13094,
+    "name": "稀土产业",
+    "code": "930598",
+    "class_id": 1968
+  },
+  "IDX:930599": {
+    "market_id": 0,
+    "name_id": 13095,
+    "name": "中证高装",
+    "code": "930599",
+    "class_id": 1969
+  },
+  "IDX:930601": {
+    "market_id": 0,
+    "name_id": 13097,
+    "name": "中证软件",
+    "code": "930601",
+    "class_id": 1970
+  },
+  "IDX:930606": {
+    "market_id": 0,
+    "name_id": 13102,
+    "name": "中证钢铁",
+    "code": "930606",
+    "class_id": 1971
+  },
+  "IDX:930608": {
+    "market_id": 0,
+    "name_id": 13104,
+    "name": "中证基建",
+    "code": "930608",
+    "class_id": 1972
+  },
+  "IDX:930614": {
+    "market_id": 0,
+    "name_id": 13110,
+    "name": "环保50",
+    "code": "930614",
+    "class_id": 1973
+  },
+  "IDX:930620": {
+    "market_id": 0,
+    "name_id": 13116,
+    "name": "CSSW丝路",
+    "code": "930620",
+    "class_id": 0
+  },
+  "IDX:930621": {
+    "market_id": 0,
+    "name_id": 13117,
+    "name": "CSSW高铁",
+    "code": "930621",
+    "class_id": 1974
+  },
+  "IDX:930622": {
+    "market_id": 0,
+    "name_id": 13118,
+    "name": "CSSW白酒",
+    "code": "930622",
+    "class_id": 1975
+  },
+  "IDX:930629": {
+    "market_id": 0,
+    "name_id": 13125,
+    "name": "CSSW健康",
+    "code": "930629",
+    "class_id": 1976
+  },
+  "IDX:930632": {
+    "market_id": 0,
+    "name_id": 13128,
+    "name": "CS稀金属",
+    "code": "930632",
+    "class_id": 1977
+  },
+  "IDX:930633": {
+    "market_id": 0,
+    "name_id": 13129,
+    "name": "中证旅游",
+    "code": "930633",
+    "class_id": 1978
+  },
+  "IDX:930640": {
+    "market_id": 0,
+    "name_id": 13136,
+    "name": "CSWD重组",
+    "code": "930640",
+    "class_id": 1979
+  },
+  "IDX:930641": {
+    "market_id": 0,
+    "name_id": 13137,
+    "name": "中证中药",
+    "code": "930641",
+    "class_id": 1980
+  },
+  "IDX:930648": {
+    "market_id": 0,
+    "name_id": 13144,
+    "name": "CS智消费",
+    "code": "930648",
+    "class_id": 1981
+  },
+  "IDX:930651": {
+    "market_id": 0,
+    "name_id": 13147,
+    "name": "CS计算机",
+    "code": "930651",
+    "class_id": 1982
+  },
+  "IDX:930652": {
+    "market_id": 0,
+    "name_id": 13148,
+    "name": "CS电子",
+    "code": "930652",
+    "class_id": 1983
+  },
+  "IDX:930653": {
+    "market_id": 0,
+    "name_id": 13149,
+    "name": "CS食品饮",
+    "code": "930653",
+    "class_id": 1984
+  },
+  "IDX:930660": {
+    "market_id": 0,
+    "name_id": 13156,
+    "name": "CSSW体育",
+    "code": "930660",
+    "class_id": 1985
+  },
+  "IDX:930661": {
+    "market_id": 0,
+    "name_id": 13157,
+    "name": "CSSW互金",
+    "code": "930661",
+    "class_id": 1986
+  },
+  "IDX:930662": {
+    "market_id": 0,
+    "name_id": 13158,
+    "name": "CS现代农",
+    "code": "930662",
+    "class_id": 1987
+  },
+  "IDX:930697": {
+    "market_id": 0,
+    "name_id": 13200,
+    "name": "家用电器",
+    "code": "930697",
+    "class_id": 1988
+  },
+  "IDX:930701": {
+    "market_id": 0,
+    "name_id": 13210,
+    "name": "CS京津冀",
+    "code": "930701",
+    "class_id": 1989
+  },
+  "IDX:930703": {
+    "market_id": 0,
+    "name_id": 13220,
+    "name": "福建50",
+    "code": "930703",
+    "class_id": 1990
+  },
+  "IDX:930707": {
+    "market_id": 0,
+    "name_id": 13222,
+    "name": "中证畜牧",
+    "code": "930707",
+    "class_id": 1991
+  },
+  "IDX:930708": {
+    "market_id": 0,
+    "name_id": 13223,
+    "name": "中证有色",
+    "code": "930708",
+    "class_id": 1992
+  },
+  "IDX:930712": {
+    "market_id": 0,
+    "name_id": 13230,
+    "name": "CS物联网",
+    "code": "930712",
+    "class_id": 1993
+  },
+  "IDX:930713": {
+    "market_id": 0,
+    "name_id": 13238,
+    "name": "CS人工智",
+    "code": "930713",
+    "class_id": 1994
+  },
+  "IDX:930715": {
+    "market_id": 0,
+    "name_id": 13240,
+    "name": "CS朝阳88",
+    "code": "930715",
+    "class_id": 1995
+  },
+  "IDX:930716": {
+    "market_id": 0,
+    "name_id": 13248,
+    "name": "CS物流",
+    "code": "930716",
+    "class_id": 1996
+  },
+  "IDX:930719": {
+    "market_id": 0,
+    "name_id": 13250,
+    "name": "CS精准医",
+    "code": "930719",
+    "class_id": 0
+  },
+  "IDX:930720": {
+    "market_id": 0,
+    "name_id": 13258,
+    "name": "CS互医疗",
+    "code": "930720",
+    "class_id": 1997
+  },
+  "IDX:930721": {
+    "market_id": 0,
+    "name_id": 13260,
+    "name": "CS智汽车",
+    "code": "930721",
+    "class_id": 1998
+  },
+  "IDX:930725": {
+    "market_id": 0,
+    "name_id": 13268,
+    "name": "CS车联网",
+    "code": "930725",
+    "class_id": 1999
+  },
+  "IDX:930726": {
+    "market_id": 0,
+    "name_id": 13270,
+    "name": "CS生医",
+    "code": "930726",
+    "class_id": 2000
+  },
+  "IDX:930734": {
+    "market_id": 0,
+    "name_id": 13280,
+    "name": "360互联+",
+    "code": "930734",
+    "class_id": 2001
+  },
+  "IDX:930738": {
+    "market_id": 0,
+    "name_id": 13290,
+    "name": "四川国改",
+    "code": "930738",
+    "class_id": 2002
+  },
+  "IDX:930743": {
+    "market_id": 0,
+    "name_id": 13300,
+    "name": "中证生科",
+    "code": "930743",
+    "class_id": 2003
+  },
+  "IDX:930748": {
+    "market_id": 0,
+    "name_id": 13316,
+    "name": "沪深300USD",
+    "code": "930748",
+    "class_id": 2004
+  },
+  "IDX:930749": {
+    "market_id": 0,
+    "name_id": 13317,
+    "name": "沪深300USD(CNH)",
+    "code": "930749",
+    "class_id": 2005
+  },
+  "IDX:930758": {
+    "market_id": 0,
+    "name_id": 13318,
+    "name": "凤凰50",
+    "code": "930758",
+    "class_id": 2006
+  },
+  "IDX:930781": {
+    "market_id": 0,
+    "name_id": 13321,
+    "name": "中证影视",
+    "code": "930781",
+    "class_id": 2008
+  },
+  "IDX:930782": {
+    "market_id": 0,
+    "name_id": 13322,
+    "name": "500SNLV",
+    "code": "930782",
+    "class_id": 2009
+  },
+  "IDX:930790": {
+    "market_id": 0,
+    "name_id": 13323,
+    "name": "CS娱乐TI",
+    "code": "930790",
+    "class_id": 2010
+  },
+  "IDX:930791": {
+    "market_id": 0,
+    "name_id": 13324,
+    "name": "CS医药TI",
+    "code": "930791",
+    "class_id": 2011
+  },
+  "IDX:930820": {
+    "market_id": 0,
+    "name_id": 13328,
+    "name": "CS高端制",
+    "code": "930820",
+    "class_id": 2012
+  },
+  "IDX:930821": {
+    "market_id": 0,
+    "name_id": 13330,
+    "name": "中证VR",
+    "code": "930821",
+    "class_id": 2013
+  },
+  "IDX:930838": {
+    "market_id": 0,
+    "name_id": 13350,
+    "name": "CS高股息",
+    "code": "930838",
+    "class_id": 2015
+  },
+  "IDX:930846": {
+    "market_id": 0,
+    "name_id": 13360,
+    "name": "300SNLV",
+    "code": "930846",
+    "class_id": 2016
+  },
+  "IDX:930850": {
+    "market_id": 0,
+    "name_id": 13370,
+    "name": "智能制造",
+    "code": "930850",
+    "class_id": 2017
+  },
+  "IDX:930851": {
+    "market_id": 0,
+    "name_id": 13378,
+    "name": "云计算",
+    "code": "930851",
+    "class_id": 2018
+  },
+  "IDX:930875": {
+    "market_id": 0,
+    "name_id": 13380,
+    "name": "空天军工",
+    "code": "930875",
+    "class_id": 2019
+  },
+  "IDX:930882": {
+    "market_id": 0,
+    "name_id": 13381,
+    "name": "CS珠三角",
+    "code": "930882",
+    "class_id": 2020
+  },
+  "IDX:930901": {
+    "market_id": 0,
+    "name_id": 13400,
+    "name": "动漫游戏",
+    "code": "930901",
+    "class_id": 2021
+  },
+  "IDX:930902": {
+    "market_id": 0,
+    "name_id": 13407,
+    "name": "中证数据",
+    "code": "930902",
+    "class_id": 2022
+  },
+  "IDX:930903": {
+    "market_id": 0,
+    "name_id": 13410,
+    "name": "中证A股",
+    "code": "930903",
+    "class_id": 2208
+  },
+  "IDX:930910": {
+    "market_id": 0,
+    "name_id": 13416,
+    "name": "农牧渔",
+    "code": "930910",
+    "class_id": 2023
+  },
+  "IDX:930927": {
+    "market_id": 0,
+    "name_id": 13423,
+    "name": "CR基石",
+    "code": "930927",
+    "class_id": 2024
+  },
+  "IDX:930928": {
+    "market_id": 0,
+    "name_id": 13424,
+    "name": "CR新动能",
+    "code": "930928",
+    "class_id": 2025
+  },
+  "IDX:930937": {
+    "market_id": 0,
+    "name_id": 13433,
+    "name": "稳健成长",
+    "code": "930937",
+    "class_id": 2026
+  },
+  "IDX:930938": {
+    "market_id": 0,
+    "name_id": 13438,
+    "name": "500成长估值",
+    "code": "930938",
+    "class_id": 2027
+  },
+  "IDX:930939": {
+    "market_id": 0,
+    "name_id": 13439,
+    "name": "500质量成长",
+    "code": "930939",
+    "class_id": 2398
+  },
+  "IDX:930949": {
+    "market_id": 0,
+    "name_id": 13447,
+    "name": "价值回报",
+    "code": "930949",
+    "class_id": 2029
+  },
+  "IDX:930955": {
+    "market_id": 0,
+    "name_id": 13460,
+    "name": "红利低波100",
+    "code": "930955",
+    "class_id": 2030
+  },
+  "IDX:930986": {
+    "market_id": 0,
+    "name_id": 13486,
+    "name": "金融科技",
+    "code": "930986",
+    "class_id": 0
+  },
+  "IDX:930997": {
+    "market_id": 0,
+    "name_id": 13501,
+    "name": "新能源车",
+    "code": "930997",
+    "class_id": 0
+  },
+  "IDX:931008": {
+    "market_id": 0,
+    "name_id": 13517,
+    "name": "汽车指数",
+    "code": "931008",
+    "class_id": 2032
+  },
+  "IDX:931009": {
+    "market_id": 0,
+    "name_id": 13518,
+    "name": "建筑材料",
+    "code": "931009",
+    "class_id": 2033
+  },
+  "IDX:931021": {
+    "market_id": 0,
+    "name_id": 13519,
+    "name": "家电龙头",
+    "code": "931021",
+    "class_id": 2034
+  },
+  "IDX:931023": {
+    "market_id": 0,
+    "name_id": 13520,
+    "name": "北京50",
+    "code": "931023",
+    "class_id": 2035
+  },
+  "IDX:931033": {
+    "market_id": 0,
+    "name_id": 13530,
+    "name": "杭州湾区",
+    "code": "931033",
+    "class_id": 2036
+  },
+  "IDX:931052": {
+    "market_id": 0,
+    "name_id": 13548,
+    "name": "国信价值",
+    "code": "931052",
+    "class_id": 2037
+  },
+  "IDX:931053": {
+    "market_id": 0,
+    "name_id": 13549,
+    "name": "高股息策略",
+    "code": "931053",
+    "class_id": 2038
+  },
+  "IDX:931066": {
+    "market_id": 0,
+    "name_id": 13573,
+    "name": "军工龙头",
+    "code": "931066",
+    "class_id": 2040
+  },
+  "IDX:931067": {
+    "market_id": 0,
+    "name_id": 13576,
+    "name": "绩优策略",
+    "code": "931067",
+    "class_id": 2041
+  },
+  "IDX:931068": {
+    "market_id": 0,
+    "name_id": 13577,
+    "name": "消费龙头",
+    "code": "931068",
+    "class_id": 2042
+  },
+  "IDX:931069": {
+    "market_id": 0,
+    "name_id": 13578,
+    "name": "中金300",
+    "code": "931069",
+    "class_id": 2043
+  },
+  "IDX:931071": {
+    "market_id": 0,
+    "name_id": 13580,
+    "name": "人工智能",
+    "code": "931071",
+    "class_id": 2045
+  },
+  "IDX:931079": {
+    "market_id": 0,
+    "name_id": 13587,
+    "name": "5G通信",
+    "code": "931079",
+    "class_id": 2046
+  },
+  "IDX:931087": {
+    "market_id": 0,
+    "name_id": 13589,
+    "name": "科技龙头",
+    "code": "931087",
+    "class_id": 2048
+  },
+  "IDX:931088": {
+    "market_id": 0,
+    "name_id": 13590,
+    "name": "180 ESG",
+    "code": "931088",
+    "class_id": 2049
+  },
+  "IDX:931132": {
+    "market_id": 0,
+    "name_id": 13628,
+    "name": "诚通央企红利",
+    "code": "931132",
+    "class_id": 2050
+  },
+  "IDX:931133": {
+    "market_id": 0,
+    "name_id": 13629,
+    "name": "经济蓝筹",
+    "code": "931133",
+    "class_id": 2051
+  },
+  "IDX:931139": {
+    "market_id": 0,
+    "name_id": 13635,
+    "name": "CS消费50",
+    "code": "931139",
+    "class_id": 2052
+  },
+  "IDX:931140": {
+    "market_id": 0,
+    "name_id": 13636,
+    "name": "医药50",
+    "code": "931140",
+    "class_id": 2053
+  },
+  "IDX:931141": {
+    "market_id": 0,
+    "name_id": 13637,
+    "name": "CS长三角",
+    "code": "931141",
+    "class_id": 2054
+  },
+  "IDX:931142": {
+    "market_id": 0,
+    "name_id": 13638,
+    "name": "东证竞争",
+    "code": "931142",
+    "class_id": 2055
+  },
+  "IDX:931144": {
+    "market_id": 0,
+    "name_id": 13640,
+    "name": "通信技术",
+    "code": "931144",
+    "class_id": 2056
+  },
+  "IDX:931151": {
+    "market_id": 0,
+    "name_id": 13647,
+    "name": "光伏产业",
+    "code": "931151",
+    "class_id": 2057
+  },
+  "IDX:931152": {
+    "market_id": 0,
+    "name_id": 13648,
+    "name": "CS创新药",
+    "code": "931152",
+    "class_id": 2058
+  },
+  "IDX:931159": {
+    "market_id": 0,
+    "name_id": 13655,
+    "name": "创新100",
+    "code": "931159",
+    "class_id": 2059
+  },
+  "IDX:931160": {
+    "market_id": 0,
+    "name_id": 13656,
+    "name": "通信设备",
+    "code": "931160",
+    "class_id": 2060
+  },
+  "IDX:931163": {
+    "market_id": 0,
+    "name_id": 13659,
+    "name": "浙江100",
+    "code": "931163",
+    "class_id": 2061
+  },
+  "IDX:931165": {
+    "market_id": 0,
+    "name_id": 13661,
+    "name": "新兴科技100",
+    "code": "931165",
+    "class_id": 2062
+  },
+  "IDX:931166": {
+    "market_id": 0,
+    "name_id": 13663,
+    "name": "医药健康100",
+    "code": "931166",
+    "class_id": 2063
+  },
+  "IDX:931167": {
+    "market_id": 0,
+    "name_id": 13666,
+    "name": "先进制造100",
+    "code": "931167",
+    "class_id": 2064
+  },
+  "IDX:931186": {
+    "market_id": 0,
+    "name_id": 13685,
+    "name": "中证科技",
+    "code": "931186",
+    "class_id": 2065
+  },
+  "IDX:931187": {
+    "market_id": 0,
+    "name_id": 13686,
+    "name": "科技100",
+    "code": "931187",
+    "class_id": 0
+  },
+  "IDX:931230": {
+    "market_id": 0,
+    "name_id": 13726,
+    "name": "汽车零部件",
+    "code": "931230",
+    "class_id": 2181
+  },
+  "IDX:931232": {
+    "market_id": 0,
+    "name_id": 13728,
+    "name": "朝阳100",
+    "code": "931232",
+    "class_id": 2189
+  },
+  "IDX:931234": {
+    "market_id": 0,
+    "name_id": 13730,
+    "name": "长三角示范区50",
+    "code": "931234",
+    "class_id": 2066
+  },
+  "IDX:931235": {
+    "market_id": 0,
+    "name_id": 13736,
+    "name": "中证电信",
+    "code": "931235",
+    "class_id": 2067
+  },
+  "IDX:931231": {
+    "market_id": 0,
+    "name_id": 13738,
+    "name": "央企红利50",
+    "code": "931231",
+    "class_id": 2248
+  },
+  "IDX:931243": {
+    "market_id": 0,
+    "name_id": 13739,
+    "name": "诚通央企ESG",
+    "code": "931243",
+    "class_id": 2069
+  },
+  "IDX:931247": {
+    "market_id": 0,
+    "name_id": 13746,
+    "name": "中证信创",
+    "code": "931247",
+    "class_id": 2070
+  },
+  "IDX:931248": {
+    "market_id": 0,
+    "name_id": 13747,
+    "name": "油气资源",
+    "code": "931248",
+    "class_id": 2234
+  },
+  "IDX:931241": {
+    "market_id": 0,
+    "name_id": 13749,
+    "name": "家居家电",
+    "code": "931241",
+    "class_id": 2494
+  },
+  "IDX:931258": {
+    "market_id": 0,
+    "name_id": 13758,
+    "name": "东证价值",
+    "code": "931258",
+    "class_id": 2355
+  },
+  "IDX:931268": {
+    "market_id": 0,
+    "name_id": 13767,
+    "name": "持续发展",
+    "code": "931268",
+    "class_id": 2071
+  },
+  "IDX:931271": {
+    "market_id": 0,
+    "name_id": 13768,
+    "name": "通信设备主题",
+    "code": "931271",
+    "class_id": 2259
+  },
+  "IDX:931359": {
+    "market_id": 0,
+    "name_id": 13867,
+    "name": "沪深300AUD(CNH)",
+    "code": "931359",
+    "class_id": 2072
+  },
+  "IDX:931372": {
+    "market_id": 0,
+    "name_id": 13868,
+    "name": "浙江国资",
+    "code": "931372",
+    "class_id": 2073
+  },
+  "IDX:931373": {
+    "market_id": 0,
+    "name_id": 13870,
+    "name": "股息龙头",
+    "code": "931373",
+    "class_id": 2074
+  },
+  "IDX:931375": {
+    "market_id": 0,
+    "name_id": 13878,
+    "name": "300质量低波",
+    "code": "931375",
+    "class_id": 2076
+  },
+  "IDX:931380": {
+    "market_id": 0,
+    "name_id": 13880,
+    "name": "科技50",
+    "code": "931380",
+    "class_id": 2077
+  },
+  "IDX:931381": {
+    "market_id": 0,
+    "name_id": 13881,
+    "name": "中证长三角",
+    "code": "931381",
+    "class_id": 2078
+  },
+  "IDX:931382": {
+    "market_id": 0,
+    "name_id": 13886,
+    "name": "智选300 ESG领先",
+    "code": "931382",
+    "class_id": 2079
+  },
+  "IDX:931393": {
+    "market_id": 0,
+    "name_id": 13890,
+    "name": "湖北指数",
+    "code": "931393",
+    "class_id": 2080
+  },
+  "IDX:931402": {
+    "market_id": 0,
+    "name_id": 13899,
+    "name": "证券先锋",
+    "code": "931402",
+    "class_id": 2081
+  },
+  "IDX:931403": {
+    "market_id": 0,
+    "name_id": 13900,
+    "name": "品牌工程",
+    "code": "931403",
+    "class_id": 2082
+  },
+  "IDX:931406": {
+    "market_id": 0,
+    "name_id": 13908,
+    "name": "5G 50",
+    "code": "931406",
+    "class_id": 2083
+  },
+  "IDX:931412": {
+    "market_id": 0,
+    "name_id": 13911,
+    "name": "证券公司30",
+    "code": "931412",
+    "class_id": 2084
+  },
+  "IDX:931440": {
+    "market_id": 0,
+    "name_id": 13936,
+    "name": "创新药30",
+    "code": "931440",
+    "class_id": 2085
+  },
+  "IDX:931446": {
+    "market_id": 0,
+    "name_id": 13945,
+    "name": "东证红利低波",
+    "code": "931446",
+    "class_id": 2086
+  },
+  "IDX:931447": {
+    "market_id": 0,
+    "name_id": 13946,
+    "name": "科技先锋",
+    "code": "931447",
+    "class_id": 2087
+  },
+  "IDX:931461": {
+    "market_id": 0,
+    "name_id": 13957,
+    "name": "电子50",
+    "code": "931461",
+    "class_id": 0
+  },
+  "IDX:931463": {
+    "market_id": 0,
+    "name_id": 13959,
+    "name": "300 ESG",
+    "code": "931463",
+    "class_id": 2088
+  },
+  "IDX:931465": {
+    "market_id": 0,
+    "name_id": 13961,
+    "name": "300 ESG领先",
+    "code": "931465",
+    "class_id": 2089
+  },
+  "IDX:931468": {
+    "market_id": 0,
+    "name_id": 13967,
+    "name": "红利质量",
+    "code": "931468",
+    "class_id": 2090
+  },
+  "IDX:931469": {
+    "market_id": 0,
+    "name_id": 13968,
+    "name": "云计算50",
+    "code": "931469",
+    "class_id": 2091
+  },
+  "IDX:931476": {
+    "market_id": 0,
+    "name_id": 13972,
+    "name": "ESG 120策略",
+    "code": "931476",
+    "class_id": 2092
+  },
+  "IDX:931477": {
+    "market_id": 0,
+    "name_id": 13978,
+    "name": "华夏银行ESG",
+    "code": "931477",
+    "class_id": 2093
+  },
+  "IDX:931479": {
+    "market_id": 0,
+    "name_id": 13981,
+    "name": "证券保险",
+    "code": "931479",
+    "class_id": 2095
+  },
+  "IDX:931480": {
+    "market_id": 0,
+    "name_id": 13983,
+    "name": "线上消费",
+    "code": "931480",
+    "class_id": 2096
+  },
+  "IDX:931484": {
+    "market_id": 0,
+    "name_id": 13990,
+    "name": "CS医药创新",
+    "code": "931484",
+    "class_id": 2097
+  },
+  "IDX:931494": {
+    "market_id": 0,
+    "name_id": 13997,
+    "name": "消费电子",
+    "code": "931494",
+    "class_id": 1663
+  },
+  "IDX:931495": {
+    "market_id": 0,
+    "name_id": 14000,
+    "name": "工业互联",
+    "code": "931495",
+    "class_id": 2098
+  },
+  "IDX:931521": {
+    "market_id": 0,
+    "name_id": 14017,
+    "name": "高装细分50",
+    "code": "931521",
+    "class_id": 2100
+  },
+  "IDX:931522": {
+    "market_id": 0,
+    "name_id": 14018,
+    "name": "央企新动能",
+    "code": "931522",
+    "class_id": 2101
+  },
+  "IDX:931526": {
+    "market_id": 0,
+    "name_id": 14022,
+    "name": "企业核心竞争力50",
+    "code": "931526",
+    "class_id": 2102
+  },
+  "IDX:931529": {
+    "market_id": 0,
+    "name_id": 14025,
+    "name": "国企数字经济",
+    "code": "931529",
+    "class_id": 2370
+  },
+  "IDX:931559": {
+    "market_id": 0,
+    "name_id": 14060,
+    "name": "苏银理财长三角",
+    "code": "931559",
+    "class_id": 2103
+  },
+  "IDX:931579": {
+    "market_id": 0,
+    "name_id": 14081,
+    "name": "东证优势成长",
+    "code": "931579",
+    "class_id": 2104
+  },
+  "IDX:931581": {
+    "market_id": 0,
+    "name_id": 14086,
+    "name": "周期稳健成长50",
+    "code": "931581",
+    "class_id": 2105
+  },
+  "IDX:931582": {
+    "market_id": 0,
+    "name_id": 14087,
+    "name": "数字经济",
+    "code": "931582",
+    "class_id": 0
+  },
+  "IDX:931585": {
+    "market_id": 0,
+    "name_id": 14090,
+    "name": "卫星导航",
+    "code": "931585",
+    "class_id": 2106
+  },
+  "IDX:931586": {
+    "market_id": 0,
+    "name_id": 14097,
+    "name": "300价值稳健",
+    "code": "931586",
+    "class_id": 2107
+  },
+  "IDX:931587": {
+    "market_id": 0,
+    "name_id": 14099,
+    "name": "500价值稳健",
+    "code": "931587",
+    "class_id": 2108
+  },
+  "IDX:931588": {
+    "market_id": 0,
+    "name_id": 14100,
+    "name": "1000价值稳健",
+    "code": "931588",
+    "class_id": 2109
+  },
+  "IDX:931589": {
+    "market_id": 0,
+    "name_id": 14101,
+    "name": "300成长创新",
+    "code": "931589",
+    "class_id": 2110
+  },
+  "IDX:931590": {
+    "market_id": 0,
+    "name_id": 14106,
+    "name": "500成长创新",
+    "code": "931590",
+    "class_id": 2111
+  },
+  "IDX:931591": {
+    "market_id": 0,
+    "name_id": 14108,
+    "name": "1000成长创新",
+    "code": "931591",
+    "class_id": 2112
+  },
+  "IDX:931593": {
+    "market_id": 0,
+    "name_id": 14110,
+    "name": "科技领先",
+    "code": "931593",
+    "class_id": 2113
+  },
+  "IDX:931599": {
+    "market_id": 0,
+    "name_id": 14117,
+    "name": "湖南50",
+    "code": "931599",
+    "class_id": 2362
+  },
+  "IDX:931594": {
+    "market_id": 0,
+    "name_id": 14118,
+    "name": "卫星产业",
+    "code": "931594",
+    "class_id": 2406
+  },
+  "IDX:931643": {
+    "market_id": 0,
+    "name_id": 14140,
+    "name": "科创创业50",
+    "code": "931643",
+    "class_id": 2115
+  },
+  "IDX:931647": {
+    "market_id": 0,
+    "name_id": 14148,
+    "name": "兴银理财均衡300",
+    "code": "931647",
+    "class_id": 2116
+  },
+  "IDX:931648": {
+    "market_id": 0,
+    "name_id": 14149,
+    "name": "500 ESG",
+    "code": "931648",
+    "class_id": 2117
+  },
+  "IDX:931652": {
+    "market_id": 0,
+    "name_id": 14150,
+    "name": "厦门指数",
+    "code": "931652",
+    "class_id": 2118
+  },
+  "IDX:931672": {
+    "market_id": 0,
+    "name_id": 14170,
+    "name": "风电产业",
+    "code": "931672",
+    "class_id": 2119
+  },
+  "IDX:931687": {
+    "market_id": 0,
+    "name_id": 14183,
+    "name": "证券时报价值100",
+    "code": "931687",
+    "class_id": 2120
+  },
+  "IDX:931695": {
+    "market_id": 0,
+    "name_id": 14191,
+    "name": "成渝经济圈",
+    "code": "931695",
+    "class_id": 2121
+  },
+  "IDX:931696": {
+    "market_id": 0,
+    "name_id": 14192,
+    "name": "科技50策略",
+    "code": "931696",
+    "class_id": 2122
+  },
+  "IDX:931697": {
+    "market_id": 0,
+    "name_id": 14193,
+    "name": "消费50策略",
+    "code": "931697",
+    "class_id": 2123
+  },
+  "IDX:931698": {
+    "market_id": 0,
+    "name_id": 14194,
+    "name": "医药50策略",
+    "code": "931698",
+    "class_id": 2124
+  },
+  "IDX:931718": {
+    "market_id": 0,
+    "name_id": 14214,
+    "name": "高端造质量成长50",
+    "code": "931718",
+    "class_id": 2125
+  },
+  "IDX:931719": {
+    "market_id": 0,
+    "name_id": 14215,
+    "name": "CS电池",
+    "code": "931719",
+    "class_id": 2126
+  },
+  "IDX:931725": {
+    "market_id": 0,
+    "name_id": 14221,
+    "name": "中华联合优质成长",
+    "code": "931725",
+    "class_id": 2127
+  },
+  "IDX:931733": {
+    "market_id": 0,
+    "name_id": 14229,
+    "name": "绿色能源",
+    "code": "931733",
+    "class_id": 2128
+  },
+  "IDX:931743": {
+    "market_id": 0,
+    "name_id": 14239,
+    "name": "半导体材料设备",
+    "code": "931743",
+    "class_id": 2129
+  },
+  "IDX:931746": {
+    "market_id": 0,
+    "name_id": 14242,
+    "name": "储能产业",
+    "code": "931746",
+    "class_id": 2130
+  },
+  "IDX:931752": {
+    "market_id": 0,
+    "name_id": 14248,
+    "name": "工程机械主题",
+    "code": "931752",
+    "class_id": 2167
+  },
+  "IDX:931755": {
+    "market_id": 0,
+    "name_id": 14251,
+    "name": "SEEE碳中和",
+    "code": "931755",
+    "class_id": 2131
+  },
+  "IDX:931772": {
+    "market_id": 0,
+    "name_id": 14268,
+    "name": "碳中和60",
+    "code": "931772",
+    "class_id": 2132
+  },
+  "IDX:931775": {
+    "market_id": 0,
+    "name_id": 14271,
+    "name": "房地产",
+    "code": "931775",
+    "class_id": 2133
+  },
+  "IDX:931778": {
+    "market_id": 0,
+    "name_id": 14274,
+    "name": "农牧主题",
+    "code": "931778",
+    "class_id": 2134
+  },
+  "IDX:931791": {
+    "market_id": 0,
+    "name_id": 14287,
+    "name": "大盘蓝筹25",
+    "code": "931791",
+    "class_id": 2135
+  },
+  "IDX:931792": {
+    "market_id": 0,
+    "name_id": 14288,
+    "name": "新能车15",
+    "code": "931792",
+    "class_id": 2136
+  },
+  "IDX:931793": {
+    "market_id": 0,
+    "name_id": 14289,
+    "name": "半导体15",
+    "code": "931793",
+    "class_id": 2137
+  },
+  "IDX:931798": {
+    "market_id": 0,
+    "name_id": 14294,
+    "name": "光伏龙头30",
+    "code": "931798",
+    "class_id": 2138
+  },
+  "IDX:931799": {
+    "market_id": 0,
+    "name_id": 14295,
+    "name": "国寿资产ESG绿色低碳1",
+    "code": "931799",
+    "class_id": 2139
+  },
+  "IDX:931802": {
+    "market_id": 0,
+    "name_id": 14298,
+    "name": "中证龙头",
+    "code": "931802",
+    "class_id": 2140
+  },
+  "IDX:931823": {
+    "market_id": 0,
+    "name_id": 14319,
+    "name": "国资央企50",
+    "code": "931823",
+    "class_id": 2417
+  },
+  "IDX:931834": {
+    "market_id": 0,
+    "name_id": 14330,
+    "name": "福建100",
+    "code": "931834",
+    "class_id": 2537
+  },
+  "IDX:931837": {
+    "market_id": 0,
+    "name_id": 14333,
+    "name": "央企现代产业",
+    "code": "931837",
+    "class_id": 2206
+  },
+  "IDX:931840": {
+    "market_id": 0,
+    "name_id": 14336,
+    "name": "大盘蓝筹25USD",
+    "code": "931840",
+    "class_id": 2141
+  },
+  "IDX:931841": {
+    "market_id": 0,
+    "name_id": 14337,
+    "name": "新能车15USD",
+    "code": "931841",
+    "class_id": 2142
+  },
+  "IDX:931842": {
+    "market_id": 0,
+    "name_id": 14338,
+    "name": "半导体15USD",
+    "code": "931842",
+    "class_id": 2143
+  },
+  "IDX:931848": {
+    "market_id": 0,
+    "name_id": 14344,
+    "name": "800红利低波",
+    "code": "931848",
+    "class_id": 2258
+  },
+  "IDX:931855": {
+    "market_id": 0,
+    "name_id": 14351,
+    "name": "通用航空",
+    "code": "931855",
+    "class_id": 2380
+  },
+  "IDX:931865": {
+    "market_id": 0,
+    "name_id": 14361,
+    "name": "中证半导",
+    "code": "931865",
+    "class_id": 2144
+  },
+  "IDX:931866": {
+    "market_id": 0,
+    "name_id": 14362,
+    "name": "中证机床",
+    "code": "931866",
+    "class_id": 2145
+  },
+  "IDX:931892": {
+    "market_id": 0,
+    "name_id": 14388,
+    "name": "有色矿业",
+    "code": "931892",
+    "class_id": 2146
+  },
+  "IDX:931897": {
+    "market_id": 0,
+    "name_id": 14393,
+    "name": "绿色电力",
+    "code": "931897",
+    "class_id": 0
+  },
+  "IDX:931946": {
+    "market_id": 0,
+    "name_id": 14442,
+    "name": "畜牧养殖",
+    "code": "931946",
+    "class_id": 2522
+  },
+  "IDX:931992": {
+    "market_id": 0,
+    "name_id": 14488,
+    "name": "疫苗生物",
+    "code": "931992",
+    "class_id": 2147
+  },
+  "IDX:931994": {
+    "market_id": 0,
+    "name_id": 14490,
+    "name": "电网设备主题",
+    "code": "931994",
+    "class_id": 2357
+  },
+  "IDX:932000": {
+    "market_id": 0,
+    "name_id": 14496,
+    "name": "中证2000",
+    "code": "932000",
+    "class_id": 2207
+  },
+  "IDX:932004": {
+    "market_id": 0,
+    "name_id": 14500,
+    "name": "国新央企综指",
+    "code": "932004",
+    "class_id": 2539
+  },
+  "IDX:932021": {
+    "market_id": 0,
+    "name_id": 14517,
+    "name": "中证红利SGD",
+    "code": "932021",
+    "class_id": 2394
+  },
+  "IDX:932022": {
+    "market_id": 0,
+    "name_id": 14518,
+    "name": "中证红利(全)SGD",
+    "code": "932022",
+    "class_id": 2393
+  },
+  "IDX:932037": {
+    "market_id": 0,
+    "name_id": 14533,
+    "name": "央企现代能源",
+    "code": "932037",
+    "class_id": 2148
+  },
+  "IDX:932038": {
+    "market_id": 0,
+    "name_id": 14534,
+    "name": "央企科技引领",
+    "code": "932038",
+    "class_id": 2149
+  },
+  "IDX:932039": {
+    "market_id": 0,
+    "name_id": 14535,
+    "name": "央企股东回报",
+    "code": "932039",
+    "class_id": 2150
+  },
+  "IDX:932046": {
+    "market_id": 0,
+    "name_id": 14542,
+    "name": "建行科技（长三角）",
+    "code": "932046",
+    "class_id": 2252
+  },
+  "IDX:932052": {
+    "market_id": 0,
+    "name_id": 14548,
+    "name": "央企科技创新",
+    "code": "932052",
+    "class_id": 2285
+  },
+  "IDX:932066": {
+    "market_id": 0,
+    "name_id": 14562,
+    "name": "半导体行业精选",
+    "code": "932066",
+    "class_id": 2290
+  },
+  "IDX:932068": {
+    "market_id": 0,
+    "name_id": 14564,
+    "name": "长寿经济",
+    "code": "932068",
+    "class_id": 2151
+  },
+  "IDX:932075": {
+    "market_id": 0,
+    "name_id": 14571,
+    "name": "全指金融",
+    "code": "932075",
+    "class_id": 2152
+  },
+  "IDX:932076": {
+    "market_id": 0,
+    "name_id": 14572,
+    "name": "全指地产",
+    "code": "932076",
+    "class_id": 2153
+  },
+  "IDX:932077": {
+    "market_id": 0,
+    "name_id": 14573,
+    "name": "全指能源行业",
+    "code": "932077",
+    "class_id": 2154
+  },
+  "IDX:932078": {
+    "market_id": 0,
+    "name_id": 14574,
+    "name": "全指材料行业",
+    "code": "932078",
+    "class_id": 2155
+  },
+  "IDX:932079": {
+    "market_id": 0,
+    "name_id": 14575,
+    "name": "全指工业行业",
+    "code": "932079",
+    "class_id": 2156
+  },
+  "IDX:932080": {
+    "market_id": 0,
+    "name_id": 14576,
+    "name": "全指可选行业",
+    "code": "932080",
+    "class_id": 2157
+  },
+  "IDX:932081": {
+    "market_id": 0,
+    "name_id": 14577,
+    "name": "全指消费行业",
+    "code": "932081",
+    "class_id": 2158
+  },
+  "IDX:932082": {
+    "market_id": 0,
+    "name_id": 14578,
+    "name": "全指医药行业",
+    "code": "932082",
+    "class_id": 2159
+  },
+  "IDX:932083": {
+    "market_id": 0,
+    "name_id": 14579,
+    "name": "全指金融行业",
+    "code": "932083",
+    "class_id": 2160
+  },
+  "IDX:932084": {
+    "market_id": 0,
+    "name_id": 14580,
+    "name": "全指信息行业",
+    "code": "932084",
+    "class_id": 2161
+  },
+  "IDX:932085": {
+    "market_id": 0,
+    "name_id": 14581,
+    "name": "全指通信行业",
+    "code": "932085",
+    "class_id": 2162
+  },
+  "IDX:932086": {
+    "market_id": 0,
+    "name_id": 14582,
+    "name": "全指公用行业",
+    "code": "932086",
+    "class_id": 2163
+  },
+  "IDX:932087": {
+    "market_id": 0,
+    "name_id": 14583,
+    "name": "集成电路",
+    "code": "932087",
+    "class_id": 2164
+  },
+  "IDX:932088": {
+    "market_id": 0,
+    "name_id": 14584,
+    "name": "全指航空",
+    "code": "932088",
+    "class_id": 2510
+  },
+  "IDX:932094": {
+    "market_id": 0,
+    "name_id": 14590,
+    "name": "软件开发",
+    "code": "932094",
+    "class_id": 2165
+  },
+  "IDX:932217": {
+    "market_id": 0,
+    "name_id": 14713,
+    "name": "制药指数",
+    "code": "932217",
+    "class_id": 2237
+  },
+  "IDX:932257": {
+    "market_id": 0,
+    "name_id": 14753,
+    "name": "国新央企小盘",
+    "code": "932257",
+    "class_id": 2244
+  },
+  "IDX:932266": {
+    "market_id": 0,
+    "name_id": 14762,
+    "name": "国企战略新兴",
+    "code": "932266",
+    "class_id": 2274
+  },
+  "IDX:932305": {
+    "market_id": 0,
+    "name_id": 14801,
+    "name": "智选高股息",
+    "code": "932305",
+    "class_id": 2408
+  },
+  "IDX:932306": {
+    "market_id": 0,
+    "name_id": 14802,
+    "name": "战略新兴100",
+    "code": "932306",
+    "class_id": 2273
+  },
+  "IDX:932308": {
+    "market_id": 0,
+    "name_id": 14804,
+    "name": "红利200",
+    "code": "932308",
+    "class_id": 2272
+  },
+  "IDX:932315": {
+    "market_id": 0,
+    "name_id": 14811,
+    "name": "中证红利质量",
+    "code": "932315",
+    "class_id": 2407
+  },
+  "IDX:932357": {
+    "market_id": 0,
+    "name_id": 14853,
+    "name": "专精特新100",
+    "code": "932357",
+    "class_id": 2476
+  },
+  "IDX:932359": {
+    "market_id": 0,
+    "name_id": 14855,
+    "name": "国新国企人工智能",
+    "code": "932359",
+    "class_id": 2387
+  },
+  "IDX:932365": {
+    "market_id": 0,
+    "name_id": 14861,
+    "name": "中证现金流",
+    "code": "932365",
+    "class_id": 2412
+  },
+  "IDX:932366": {
+    "market_id": 0,
+    "name_id": 14862,
+    "name": "300现金流",
+    "code": "932366",
+    "class_id": 2396
+  },
+  "IDX:932367": {
+    "market_id": 0,
+    "name_id": 14863,
+    "name": "500现金流",
+    "code": "932367",
+    "class_id": 2467
+  },
+  "IDX:932368": {
+    "market_id": 0,
+    "name_id": 14864,
+    "name": "800现金流",
+    "code": "932368",
+    "class_id": 2411
+  },
+  "IDX:932419": {
+    "market_id": 0,
+    "name_id": 14915,
+    "name": "国新国企航空航天",
+    "code": "932419",
+    "class_id": 2388
+  },
+  "IDX:932420": {
+    "market_id": 0,
+    "name_id": 14916,
+    "name": "智选船舶产业",
+    "code": "932420",
+    "class_id": 2443
+  },
+  "IDX:932422": {
+    "market_id": 0,
+    "name_id": 14918,
+    "name": "A500红利低波",
+    "code": "932422",
+    "class_id": 2481
+  },
+  "IDX:932431": {
+    "market_id": 0,
+    "name_id": 14927,
+    "name": "300质量",
+    "code": "932431",
+    "class_id": 2511
+  },
+  "IDX:932456": {
+    "market_id": 0,
+    "name_id": 14952,
+    "name": "科创创业AI",
+    "code": "932456",
+    "class_id": 2515
+  },
+  "IDX:932536": {
+    "market_id": 0,
+    "name_id": 15032,
+    "name": "航运发展",
+    "code": "932536",
+    "class_id": 2459
+  },
+  "IDX:932451": {
+    "market_id": 0,
+    "name_id": 15054,
+    "name": "智选质量领先50",
+    "code": "932451",
+    "class_id": 2531
+  },
+  "IDX:932686": {
+    "market_id": 0,
+    "name_id": 15789,
+    "name": "智选盈利价值等权",
+    "code": "932686",
+    "class_id": 2542
+  },
+  "IDX:932677": {
+    "market_id": 0,
+    "name_id": 15866,
+    "name": "新型电力系统",
+    "code": "932677",
+    "class_id": 2558
+  },
+  "IDX:683": {
+    "market_id": 0,
+    "name_id": 27450,
+    "name": "科创生物",
+    "code": "683",
+    "class_id": 1561
+  },
+  "IDX:802901": {
+    "market_id": 0,
+    "name_id": 28000,
+    "name": "黑龙江",
+    "code": "802901",
+    "class_id": 295
+  },
+  "IDX:802902": {
+    "market_id": 0,
+    "name_id": 28001,
+    "name": "新疆",
+    "code": "802902",
+    "class_id": 296
+  },
+  "IDX:802903": {
+    "market_id": 0,
+    "name_id": 28002,
+    "name": "吉林",
+    "code": "802903",
+    "class_id": 297
+  },
+  "IDX:802904": {
+    "market_id": 0,
+    "name_id": 28003,
+    "name": "甘肃",
+    "code": "802904",
+    "class_id": 298
+  },
+  "IDX:802905": {
+    "market_id": 0,
+    "name_id": 28004,
+    "name": "辽宁",
+    "code": "802905",
+    "class_id": 299
+  },
+  "IDX:802906": {
+    "market_id": 0,
+    "name_id": 28005,
+    "name": "青海",
+    "code": "802906",
+    "class_id": 300
+  },
+  "IDX:802907": {
+    "market_id": 0,
+    "name_id": 28006,
+    "name": "北京",
+    "code": "802907",
+    "class_id": 301
+  },
+  "IDX:802908": {
+    "market_id": 0,
+    "name_id": 28007,
+    "name": "陕西",
+    "code": "802908",
+    "class_id": 302
+  },
+  "IDX:802909": {
+    "market_id": 0,
+    "name_id": 28008,
+    "name": "天津",
+    "code": "802909",
+    "class_id": 303
+  },
+  "IDX:802910": {
+    "market_id": 0,
+    "name_id": 28009,
+    "name": "广西",
+    "code": "802910",
+    "class_id": 304
+  },
+  "IDX:802911": {
+    "market_id": 0,
+    "name_id": 28010,
+    "name": "河北",
+    "code": "802911",
+    "class_id": 305
+  },
+  "IDX:802912": {
+    "market_id": 0,
+    "name_id": 28011,
+    "name": "广东",
+    "code": "802912",
+    "class_id": 306
+  },
+  "IDX:802913": {
+    "market_id": 0,
+    "name_id": 28012,
+    "name": "河南",
+    "code": "802913",
+    "class_id": 307
+  },
+  "IDX:802914": {
+    "market_id": 0,
+    "name_id": 28013,
+    "name": "宁夏",
+    "code": "802914",
+    "class_id": 308
+  },
+  "IDX:802915": {
+    "market_id": 0,
+    "name_id": 28014,
+    "name": "山东",
+    "code": "802915",
+    "class_id": 309
+  },
+  "IDX:802916": {
+    "market_id": 0,
+    "name_id": 28015,
+    "name": "上海",
+    "code": "802916",
+    "class_id": 310
+  },
+  "IDX:802917": {
+    "market_id": 0,
+    "name_id": 28016,
+    "name": "山西",
+    "code": "802917",
+    "class_id": 311
+  },
+  "IDX:802919": {
+    "market_id": 0,
+    "name_id": 28018,
+    "name": "湖北",
+    "code": "802919",
+    "class_id": 313
+  },
+  "IDX:802920": {
+    "market_id": 0,
+    "name_id": 28019,
+    "name": "福建",
+    "code": "802920",
+    "class_id": 314
+  },
+  "IDX:802921": {
+    "market_id": 0,
+    "name_id": 28020,
+    "name": "湖南",
+    "code": "802921",
+    "class_id": 315
+  },
+  "IDX:802922": {
+    "market_id": 0,
+    "name_id": 28021,
+    "name": "江西",
+    "code": "802922",
+    "class_id": 316
+  },
+  "IDX:802923": {
+    "market_id": 0,
+    "name_id": 28022,
+    "name": "四川",
+    "code": "802923",
+    "class_id": 317
+  },
+  "IDX:802924": {
+    "market_id": 0,
+    "name_id": 28023,
+    "name": "安徽",
+    "code": "802924",
+    "class_id": 318
+  },
+  "IDX:802925": {
+    "market_id": 0,
+    "name_id": 28024,
+    "name": "重庆",
+    "code": "802925",
+    "class_id": 319
+  },
+  "IDX:802926": {
+    "market_id": 0,
+    "name_id": 28025,
+    "name": "江苏",
+    "code": "802926",
+    "class_id": 320
+  },
+  "IDX:802927": {
+    "market_id": 0,
+    "name_id": 28026,
+    "name": "云南",
+    "code": "802927",
+    "class_id": 321
+  },
+  "IDX:802928": {
+    "market_id": 0,
+    "name_id": 28027,
+    "name": "浙江",
+    "code": "802928",
+    "class_id": 322
+  },
+  "IDX:802929": {
+    "market_id": 0,
+    "name_id": 28028,
+    "name": "贵州",
+    "code": "802929",
+    "class_id": 323
+  },
+  "IDX:802930": {
+    "market_id": 0,
+    "name_id": 28029,
+    "name": "海南",
+    "code": "802930",
+    "class_id": 324
+  },
+  "IDX:802931": {
+    "market_id": 0,
+    "name_id": 28030,
+    "name": "西藏",
+    "code": "802931",
+    "class_id": 325
+  },
+  "IDX:802932": {
+    "market_id": 0,
+    "name_id": 28031,
+    "name": "内蒙古",
+    "code": "802932",
+    "class_id": 326
+  },
+  "IDX:802007": {
+    "market_id": 0,
+    "name_id": 28038,
+    "name": "物联网",
+    "code": "802007",
+    "class_id": 516
+  },
+  "IDX:802010": {
+    "market_id": 0,
+    "name_id": 28041,
+    "name": "燃料电池概念",
+    "code": "802010",
+    "class_id": 487
+  },
+  "IDX:802011": {
+    "market_id": 0,
+    "name_id": 28042,
+    "name": "稀土永磁",
+    "code": "802011",
+    "class_id": 561
+  },
+  "IDX:802018": {
+    "market_id": 0,
+    "name_id": 28049,
+    "name": "苹果概念",
+    "code": "802018",
+    "class_id": 499
+  },
+  "IDX:802019": {
+    "market_id": 0,
+    "name_id": 28050,
+    "name": "小米概念",
+    "code": "802019",
+    "class_id": 598
+  },
+  "IDX:802021": {
+    "market_id": 0,
+    "name_id": 28052,
+    "name": "充电桩",
+    "code": "802021",
+    "class_id": 599
+  },
+  "IDX:802022": {
+    "market_id": 0,
+    "name_id": 28053,
+    "name": "特斯拉",
+    "code": "802022",
+    "class_id": 537
+  },
+  "IDX:802029": {
+    "market_id": 0,
+    "name_id": 28060,
+    "name": "云计算",
+    "code": "802029",
+    "class_id": 500
+  },
+  "IDX:802030": {
+    "market_id": 0,
+    "name_id": 28061,
+    "name": "网络游戏",
+    "code": "802030",
+    "class_id": 588
+  },
+  "IDX:802031": {
+    "market_id": 0,
+    "name_id": 28062,
+    "name": "国产软件",
+    "code": "802031",
+    "class_id": 503
+  },
+  "IDX:802037": {
+    "market_id": 0,
+    "name_id": 28068,
+    "name": "智能电网",
+    "code": "802037",
+    "class_id": 542
+  },
+  "IDX:802043": {
+    "market_id": 0,
+    "name_id": 28074,
+    "name": "超导概念",
+    "code": "802043",
+    "class_id": 544
+  },
+  "IDX:802045": {
+    "market_id": 0,
+    "name_id": 28076,
+    "name": "职业教育",
+    "code": "802045",
+    "class_id": 465
+  },
+  "IDX:802049": {
+    "market_id": 0,
+    "name_id": 28080,
+    "name": "跨境电商概念",
+    "code": "802049",
+    "class_id": 504
+  },
+  "IDX:802051": {
+    "market_id": 0,
+    "name_id": 28082,
+    "name": "无人驾驶",
+    "code": "802051",
+    "class_id": 534
+  },
+  "IDX:802054": {
+    "market_id": 0,
+    "name_id": 28085,
+    "name": "人工智能",
+    "code": "802054",
+    "class_id": 505
+  },
+  "IDX:802093": {
+    "market_id": 0,
+    "name_id": 28124,
+    "name": "黄金概念",
+    "code": "802093",
+    "class_id": 553
+  },
+  "IDX:802094": {
+    "market_id": 0,
+    "name_id": 28125,
+    "name": "网络安全",
+    "code": "802094",
+    "class_id": 556
+  },
+  "IDX:802105": {
+    "market_id": 0,
+    "name_id": 28136,
+    "name": "特高压",
+    "code": "802105",
+    "class_id": 570
+  },
+  "IDX:802108": {
+    "market_id": 0,
+    "name_id": 28139,
+    "name": "福建自贸区",
+    "code": "802108",
+    "class_id": 577
+  },
+  "IDX:802116": {
+    "market_id": 0,
+    "name_id": 28147,
+    "name": "机器人概念",
+    "code": "802116",
+    "class_id": 585
+  },
+  "IDX:802132": {
+    "market_id": 0,
+    "name_id": 28163,
+    "name": "边缘计算",
+    "code": "802132",
+    "class_id": 621
+  },
+  "IDX:802142": {
+    "market_id": 0,
+    "name_id": 28174,
+    "name": "新材料",
+    "code": "802142",
+    "class_id": 461
+  },
+  "IDX:802147": {
+    "market_id": 0,
+    "name_id": 28179,
+    "name": "无人机",
+    "code": "802147",
+    "class_id": 467
+  },
+  "IDX:802151": {
+    "market_id": 0,
+    "name_id": 28183,
+    "name": "军工",
+    "code": "802151",
+    "class_id": 474
+  },
+  "IDX:802155": {
+    "market_id": 0,
+    "name_id": 28187,
+    "name": "旅游概念",
+    "code": "802155",
+    "class_id": 483
+  },
+  "IDX:802156": {
+    "market_id": 0,
+    "name_id": 28188,
+    "name": "新能源车",
+    "code": "802156",
+    "class_id": 488
+  },
+  "IDX:802171": {
+    "market_id": 0,
+    "name_id": 28203,
+    "name": "数据中心",
+    "code": "802171",
+    "class_id": 519
+  },
+  "IDX:802174": {
+    "market_id": 0,
+    "name_id": 28206,
+    "name": "猪肉",
+    "code": "802174",
+    "class_id": 525
+  },
+  "IDX:802179": {
+    "market_id": 0,
+    "name_id": 28211,
+    "name": "芯片概念",
+    "code": "802179",
+    "class_id": 535
+  },
+  "IDX:802182": {
+    "market_id": 0,
+    "name_id": 28214,
+    "name": "乡村振兴",
+    "code": "802182",
+    "class_id": 545
+  },
+  "IDX:802186": {
+    "market_id": 0,
+    "name_id": 28218,
+    "name": "阿里概念",
+    "code": "802186",
+    "class_id": 549
+  },
+  "IDX:802189": {
+    "market_id": 0,
+    "name_id": 28221,
+    "name": "核电概念",
+    "code": "802189",
+    "class_id": 560
+  },
+  "IDX:802194": {
+    "market_id": 0,
+    "name_id": 28226,
+    "name": "光刻机",
+    "code": "802194",
+    "class_id": 572
+  },
+  "IDX:802195": {
+    "market_id": 0,
+    "name_id": 28227,
+    "name": "新股与次新股",
+    "code": "802195",
+    "class_id": 573
+  },
+  "IDX:802197": {
+    "market_id": 0,
+    "name_id": 28229,
+    "name": "航运概念",
+    "code": "802197",
+    "class_id": 576
+  },
+  "IDX:802212": {
+    "market_id": 0,
+    "name_id": 28276,
+    "name": "ST概念",
+    "code": "802212",
+    "class_id": 595
+  },
+  "IDX:802216": {
+    "market_id": 0,
+    "name_id": 28280,
+    "name": "锂电池概念",
+    "code": "802216",
+    "class_id": 602
+  },
+  "IDX:802226": {
+    "market_id": 0,
+    "name_id": 28290,
+    "name": "氢能源",
+    "code": "802226",
+    "class_id": 615
+  },
+  "IDX:802235": {
+    "market_id": 0,
+    "name_id": 28299,
+    "name": "数字货币",
+    "code": "802235",
+    "class_id": 506
+  },
+  "IDX:802236": {
+    "market_id": 0,
+    "name_id": 28300,
+    "name": "创新药",
+    "code": "802236",
+    "class_id": 484
+  },
+  "IDX:802257": {
+    "market_id": 0,
+    "name_id": 28321,
+    "name": "机器视觉",
+    "code": "802257",
+    "class_id": 753
+  },
+  "IDX:802274": {
+    "market_id": 0,
+    "name_id": 28340,
+    "name": "脑科学(脑机接口)",
+    "code": "802274",
+    "class_id": 772
+  },
+  "IDX:802275": {
+    "market_id": 0,
+    "name_id": 28341,
+    "name": "第三代半导体",
+    "code": "802275",
+    "class_id": 773
+  },
+  "IDX:802288": {
+    "market_id": 0,
+    "name_id": 28357,
+    "name": "固态电池",
+    "code": "802288",
+    "class_id": 789
+  },
+  "IDX:802308": {
+    "market_id": 0,
+    "name_id": 28380,
+    "name": "钠离子电池",
+    "code": "802308",
+    "class_id": 810
+  },
+  "IDX:802309": {
+    "market_id": 0,
+    "name_id": 28381,
+    "name": "三胎概念",
+    "code": "802309",
+    "class_id": 811
+  },
+  "IDX:802310": {
+    "market_id": 0,
+    "name_id": 28384,
+    "name": "宠物经济",
+    "code": "802310",
+    "class_id": 812
+  },
+  "IDX:802311": {
+    "market_id": 0,
+    "name_id": 28385,
+    "name": "华为鸿蒙",
+    "code": "802311",
+    "class_id": 817
+  },
+  "IDX:802313": {
+    "market_id": 0,
+    "name_id": 28388,
+    "name": "储能概念",
+    "code": "802313",
+    "class_id": 819
+  },
+  "IDX:802314": {
+    "market_id": 0,
+    "name_id": 28389,
+    "name": "专精特新",
+    "code": "802314",
+    "class_id": 836
+  },
+  "IDX:802315": {
+    "market_id": 0,
+    "name_id": 28390,
+    "name": "工业母机",
+    "code": "802315",
+    "class_id": 837
+  },
+  "IDX:802319": {
+    "market_id": 0,
+    "name_id": 28395,
+    "name": "元宇宙",
+    "code": "802319",
+    "class_id": 841
+  },
+  "IDX:802322": {
+    "market_id": 0,
+    "name_id": 28398,
+    "name": "锂矿",
+    "code": "802322",
+    "class_id": 844
+  },
+  "IDX:802323": {
+    "market_id": 0,
+    "name_id": 28400,
+    "name": "培育钻石",
+    "code": "802323",
+    "class_id": 845
+  },
+  "IDX:802325": {
+    "market_id": 0,
+    "name_id": 28402,
+    "name": "磷酸铁锂",
+    "code": "802325",
+    "class_id": 848
+  },
+  "IDX:802327": {
+    "market_id": 0,
+    "name_id": 28405,
+    "name": "换电概念",
+    "code": "802327",
+    "class_id": 850
+  },
+  "IDX:802328": {
+    "market_id": 0,
+    "name_id": 28406,
+    "name": "CRO",
+    "code": "802328",
+    "class_id": 913
+  },
+  "IDX:802336": {
+    "market_id": 0,
+    "name_id": 28415,
+    "name": "东数西算/算力",
+    "code": "802336",
+    "class_id": 922
+  },
+  "IDX:802345": {
+    "market_id": 0,
+    "name_id": 28426,
+    "name": "华为汽车",
+    "code": "802345",
+    "class_id": 931
+  },
+  "IDX:802355": {
+    "market_id": 0,
+    "name_id": 28440,
+    "name": "汽车芯片",
+    "code": "802355",
+    "class_id": 941
+  },
+  "IDX:802360": {
+    "market_id": 0,
+    "name_id": 28445,
+    "name": "海南自贸区",
+    "code": "802360",
+    "class_id": 946
+  },
+  "IDX:802363": {
+    "market_id": 0,
+    "name_id": 28449,
+    "name": "华为昇腾",
+    "code": "802363",
+    "class_id": 949
+  },
+  "IDX:802364": {
+    "market_id": 0,
+    "name_id": 28451,
+    "name": "抖音概念",
+    "code": "802364",
+    "class_id": 950
+  },
+  "IDX:802377": {
+    "market_id": 0,
+    "name_id": 28473,
+    "name": "碳纤维概念",
+    "code": "802377",
+    "class_id": 963
+  },
+  "IDX:802381": {
+    "market_id": 0,
+    "name_id": 28477,
+    "name": "信创",
+    "code": "802381",
+    "class_id": 967
+  },
+  "IDX:802399": {
+    "market_id": 0,
+    "name_id": 28511,
+    "name": "6G",
+    "code": "802399",
+    "class_id": 985
+  },
+  "IDX:802400": {
+    "market_id": 0,
+    "name_id": 28512,
+    "name": "数字经济",
+    "code": "802400",
+    "class_id": 986
+  },
+  "IDX:802408": {
+    "market_id": 0,
+    "name_id": 28527,
+    "name": "金融科技",
+    "code": "802408",
+    "class_id": 994
+  },
+  "IDX:802427": {
+    "market_id": 0,
+    "name_id": 28548,
+    "name": "卫星互联网",
+    "code": "802427",
+    "class_id": 1013
+  },
+  "IDX:802441": {
+    "market_id": 0,
+    "name_id": 28564,
+    "name": "存储器",
+    "code": "802441",
+    "class_id": 1027
+  },
+  "IDX:802503": {
+    "market_id": 0,
+    "name_id": 28584,
+    "name": "Web3.0",
+    "code": "802503",
+    "class_id": 1185
+  },
+  "IDX:802495": {
+    "market_id": 0,
+    "name_id": 28633,
+    "name": "减速器",
+    "code": "802495",
+    "class_id": 1096
+  },
+  "IDX:802519": {
+    "market_id": 0,
+    "name_id": 28644,
+    "name": "光通信",
+    "code": "802519",
+    "class_id": 1201
+  },
+  "IDX:802525": {
+    "market_id": 0,
+    "name_id": 28650,
+    "name": "AIGC",
+    "code": "802525",
+    "class_id": 1207
+  },
+  "IDX:802529": {
+    "market_id": 0,
+    "name_id": 28654,
+    "name": "数据要素",
+    "code": "802529",
+    "class_id": 1213
+  },
+  "IDX:802538": {
+    "market_id": 0,
+    "name_id": 28663,
+    "name": "ChatGPT",
+    "code": "802538",
+    "class_id": 1285
+  },
+  "IDX:802540": {
+    "market_id": 0,
+    "name_id": 28665,
+    "name": "共封装光模块(CPO）",
+    "code": "802540",
+    "class_id": 1288
+  },
+  "IDX:802551": {
+    "market_id": 0,
+    "name_id": 28676,
+    "name": "AI算力芯片",
+    "code": "802551",
+    "class_id": 1302
+  },
+  "IDX:802554": {
+    "market_id": 0,
+    "name_id": 28679,
+    "name": "液冷概念",
+    "code": "802554",
+    "class_id": 1305
+  },
+  "IDX:802560": {
+    "market_id": 0,
+    "name_id": 28685,
+    "name": "英伟达概念",
+    "code": "802560",
+    "class_id": 1311
+  },
+  "IDX:802563": {
+    "market_id": 0,
+    "name_id": 28688,
+    "name": "融资融券",
+    "code": "802563",
+    "class_id": 1314
+  },
+  "IDX:802564": {
+    "market_id": 0,
+    "name_id": 28689,
+    "name": "算力租赁",
+    "code": "802564",
+    "class_id": 1315
+  },
+  "IDX:802566": {
+    "market_id": 0,
+    "name_id": 28691,
+    "name": "光芯片",
+    "code": "802566",
+    "class_id": 1318
+  },
+  "IDX:802568": {
+    "market_id": 0,
+    "name_id": 28693,
+    "name": "人形机器人",
+    "code": "802568",
+    "class_id": 1320
+  },
+  "IDX:802588": {
+    "market_id": 0,
+    "name_id": 28713,
+    "name": "新型工业化",
+    "code": "802588",
+    "class_id": 1950
+  },
+  "IDX:802599": {
+    "market_id": 0,
+    "name_id": 28724,
+    "name": "短剧/互动游戏",
+    "code": "802599",
+    "class_id": 2171
+  },
+  "IDX:802601": {
+    "market_id": 0,
+    "name_id": 28726,
+    "name": "小米汽车",
+    "code": "802601",
+    "class_id": 2174
+  },
+  "IDX:802602": {
+    "market_id": 0,
+    "name_id": 28727,
+    "name": "高带宽存储器HBM",
+    "code": "802602",
+    "class_id": 2177
+  },
+  "IDX:802614": {
+    "market_id": 0,
+    "name_id": 28740,
+    "name": "PEEK材料",
+    "code": "802614",
+    "class_id": 2218
+  },
+  "IDX:802616": {
+    "market_id": 0,
+    "name_id": 28742,
+    "name": "可控核聚变",
+    "code": "802616",
+    "class_id": 2221
+  },
+  "IDX:802617": {
+    "market_id": 0,
+    "name_id": 28743,
+    "name": "AIPC",
+    "code": "802617",
+    "class_id": 2222
+  },
+  "IDX:802618": {
+    "market_id": 0,
+    "name_id": 28745,
+    "name": "飞行汽车(eVTOL)",
+    "code": "802618",
+    "class_id": 2223
+  },
+  "IDX:802623": {
+    "market_id": 0,
+    "name_id": 28750,
+    "name": "AI手机",
+    "code": "802623",
+    "class_id": 2232
+  },
+  "IDX:802624": {
+    "market_id": 0,
+    "name_id": 28751,
+    "name": "低空经济",
+    "code": "802624",
+    "class_id": 2233
+  },
+  "IDX:802626": {
+    "market_id": 0,
+    "name_id": 28753,
+    "name": "铜缆高速连接器",
+    "code": "802626",
+    "class_id": 2238
+  },
+  "IDX:802627": {
+    "market_id": 0,
+    "name_id": 28754,
+    "name": "Kimi概念",
+    "code": "802627",
+    "class_id": 2239
+  },
+  "IDX:802632": {
+    "market_id": 0,
+    "name_id": 28759,
+    "name": "军工信息化",
+    "code": "802632",
+    "class_id": 2250
+  },
+  "IDX:802633": {
+    "market_id": 0,
+    "name_id": 28760,
+    "name": "量子计算",
+    "code": "802633",
+    "class_id": 2251
+  },
+  "IDX:802636": {
+    "market_id": 0,
+    "name_id": 28763,
+    "name": "商业航天",
+    "code": "802636",
+    "class_id": 2256
+  },
+  "IDX:802643": {
+    "market_id": 0,
+    "name_id": 28770,
+    "name": "AI眼镜",
+    "code": "802643",
+    "class_id": 2288
+  },
+  "IDX:802655": {
+    "market_id": 0,
+    "name_id": 28782,
+    "name": "超硬材料",
+    "code": "802655",
+    "class_id": 2302
+  },
+  "IDX:802657": {
+    "market_id": 0,
+    "name_id": 28784,
+    "name": "半导体材料概念",
+    "code": "802657",
+    "class_id": 2304
+  },
+  "IDX:802658": {
+    "market_id": 0,
+    "name_id": 28785,
+    "name": "有色(锑)",
+    "code": "802658",
+    "class_id": 2305
+  },
+  "IDX:802662": {
+    "market_id": 0,
+    "name_id": 28789,
+    "name": "超级计算机",
+    "code": "802662",
+    "class_id": 2309
+  },
+  "IDX:802663": {
+    "market_id": 0,
+    "name_id": 28790,
+    "name": "半导体设备概念",
+    "code": "802663",
+    "class_id": 2310
+  },
+  "IDX:802667": {
+    "market_id": 0,
+    "name_id": 28794,
+    "name": "地理信息",
+    "code": "802667",
+    "class_id": 2314
+  },
+  "IDX:802670": {
+    "market_id": 0,
+    "name_id": 28797,
+    "name": "智谱AI",
+    "code": "802670",
+    "class_id": 2360
+  },
+  "IDX:802673": {
+    "market_id": 0,
+    "name_id": 28800,
+    "name": "AI应用",
+    "code": "802673",
+    "class_id": 2364
+  },
+  "IDX:802674": {
+    "market_id": 0,
+    "name_id": 28801,
+    "name": "文创玩具(谷子经济)",
+    "code": "802674",
+    "class_id": 2365
+  },
+  "IDX:802676": {
+    "market_id": 0,
+    "name_id": 28803,
+    "name": "证券IT",
+    "code": "802676",
+    "class_id": 2367
+  },
+  "IDX:802677": {
+    "market_id": 0,
+    "name_id": 28804,
+    "name": "AI编程",
+    "code": "802677",
+    "class_id": 2368
+  },
+  "IDX:802680": {
+    "market_id": 0,
+    "name_id": 28807,
+    "name": "豆包概念",
+    "code": "802680",
+    "class_id": 2372
+  },
+  "IDX:802683": {
+    "market_id": 0,
+    "name_id": 28810,
+    "name": "PCB概念",
+    "code": "802683",
+    "class_id": 2382
+  },
+  "IDX:802686": {
+    "market_id": 0,
+    "name_id": 28813,
+    "name": "AI智能体",
+    "code": "802686",
+    "class_id": 2389
+  },
+  "IDX:802687": {
+    "market_id": 0,
+    "name_id": 28814,
+    "name": "DeepSeek概念股",
+    "code": "802687",
+    "class_id": 2390
+  },
+  "IDX:802688": {
+    "market_id": 0,
+    "name_id": 28815,
+    "name": "AI医疗概念",
+    "code": "802688",
+    "class_id": 2392
+  },
+  "IDX:802689": {
+    "market_id": 0,
+    "name_id": 28816,
+    "name": "腾讯云概念",
+    "code": "802689",
+    "class_id": 2395
+  },
+  "IDX:802690": {
+    "market_id": 0,
+    "name_id": 28817,
+    "name": "华为手机",
+    "code": "802690",
+    "class_id": 2397
+  },
+  "IDX:802693": {
+    "market_id": 0,
+    "name_id": 28820,
+    "name": "宇树科技概念",
+    "code": "802693",
+    "class_id": 2402
+  },
+  "IDX:802696": {
+    "market_id": 0,
+    "name_id": 28823,
+    "name": "深海科技",
+    "code": "802696",
+    "class_id": 2405
+  },
+  "IDX:802701": {
+    "market_id": 0,
+    "name_id": 28828,
+    "name": "离境退税概念",
+    "code": "802701",
+    "class_id": 2419
+  },
+  "IDX:802703": {
+    "market_id": 0,
+    "name_id": 28830,
+    "name": "TMT",
+    "code": "802703",
+    "class_id": 2421
+  },
+  "IDX:802705": {
+    "market_id": 0,
+    "name_id": 28832,
+    "name": "智能制造",
+    "code": "802705",
+    "class_id": 2438
+  },
+  "IDX:802706": {
+    "market_id": 0,
+    "name_id": 28833,
+    "name": "无人物流车",
+    "code": "802706",
+    "class_id": 2440
+  },
+  "IDX:802708": {
+    "market_id": 0,
+    "name_id": 28835,
+    "name": "RWA",
+    "code": "802708",
+    "class_id": 2461
+  },
+  "IDX:802709": {
+    "market_id": 0,
+    "name_id": 28836,
+    "name": "旧改",
+    "code": "802709",
+    "class_id": 2463
+  },
+  "IDX:802710": {
+    "market_id": 0,
+    "name_id": 28837,
+    "name": "稳定币概念",
+    "code": "802710",
+    "class_id": 2464
+  },
+  "IDX:802711": {
+    "market_id": 0,
+    "name_id": 28838,
+    "name": "智元机器人",
+    "code": "802711",
+    "class_id": 2468
+  },
+  "IDX:802715": {
+    "market_id": 0,
+    "name_id": 28842,
+    "name": "反内卷",
+    "code": "802715",
+    "class_id": 2479
+  },
+  "IDX:802717": {
+    "market_id": 0,
+    "name_id": 28844,
+    "name": "新质战斗力",
+    "code": "802717",
+    "class_id": 2483
+  },
+  "IDX:802720": {
+    "market_id": 0,
+    "name_id": 28847,
+    "name": "模拟芯片",
+    "code": "802720",
+    "class_id": 2486
+  },
+  "IDX:802721": {
+    "market_id": 0,
+    "name_id": 28848,
+    "name": "摩尔线程",
+    "code": "802721",
+    "class_id": 2488
+  },
+  "IDX:802724": {
+    "market_id": 0,
+    "name_id": 28851,
+    "name": "深地经济",
+    "code": "802724",
+    "class_id": 2493
+  },
+  "IDX:802725": {
+    "market_id": 0,
+    "name_id": 28852,
+    "name": "固液电池",
+    "code": "802725",
+    "class_id": 2508
+  },
+  "IDX:802726": {
+    "market_id": 0,
+    "name_id": 28853,
+    "name": "钍基熔盐堆",
+    "code": "802726",
+    "class_id": 2509
+  },
+  "IDX:802727": {
+    "market_id": 0,
+    "name_id": 28854,
+    "name": "有机硅类",
+    "code": "802727",
+    "class_id": 2514
+  },
+  "IDX:802728": {
+    "market_id": 0,
+    "name_id": 28855,
+    "name": "太空算力",
+    "code": "802728",
+    "class_id": 2517
+  },
+  "IDX:802729": {
+    "market_id": 0,
+    "name_id": 28856,
+    "name": "谷歌概念",
+    "code": "802729",
+    "class_id": 2516
+  },
+  "IDX:802730": {
+    "market_id": 0,
+    "name_id": 28857,
+    "name": "SpaceX概念",
+    "code": "802730",
+    "class_id": 2519
+  },
+  "IDX:802731": {
+    "market_id": 0,
+    "name_id": 28858,
+    "name": "燃气轮机",
+    "code": "802731",
+    "class_id": 2520
+  },
+  "IDX:802732": {
+    "market_id": 0,
+    "name_id": 28859,
+    "name": "电子特气",
+    "code": "802732",
+    "class_id": 2521
+  },
+  "IDX:802733": {
+    "market_id": 0,
+    "name_id": 28860,
+    "name": "AI营销",
+    "code": "802733",
+    "class_id": 2523
+  },
+  "IDX:802735": {
+    "market_id": 0,
+    "name_id": 28862,
+    "name": "AMD概念",
+    "code": "802735",
+    "class_id": 2525
+  },
+  "IDX:802736": {
+    "market_id": 0,
+    "name_id": 28863,
+    "name": "白银概念",
+    "code": "802736",
+    "class_id": 2526
+  },
+  "IDX:802737": {
+    "market_id": 0,
+    "name_id": 28864,
+    "name": "太空光伏",
+    "code": "802737",
+    "class_id": 2527
+  },
+  "IDX:802738": {
+    "market_id": 0,
+    "name_id": 28865,
+    "name": "电子布",
+    "code": "802738",
+    "class_id": 2528
+  },
+  "IDX:802739": {
+    "market_id": 0,
+    "name_id": 28866,
+    "name": "HALO",
+    "code": "802739",
+    "class_id": 2529
+  },
+  "IDX:802740": {
+    "market_id": 0,
+    "name_id": 28867,
+    "name": "OpenClaw概念",
+    "code": "802740",
+    "class_id": 2530
+  },
+  "IDX:802741": {
+    "market_id": 0,
+    "name_id": 28868,
+    "name": "词元概念",
+    "code": "802741",
+    "class_id": 2532
+  },
+  "IDX:802742": {
+    "market_id": 0,
+    "name_id": 28869,
+    "name": "光纤概念",
+    "code": "802742",
+    "class_id": 2538
+  },
+  "IDX:802743": {
+    "market_id": 0,
+    "name_id": 28870,
+    "name": "算电协同",
+    "code": "802743",
+    "class_id": 2540
+  },
+  "IDX:802744": {
+    "market_id": 0,
+    "name_id": 28871,
+    "name": "双氧水概念",
+    "code": "802744",
+    "class_id": 2543
+  },
+  "IDX:802745": {
+    "market_id": 0,
+    "name_id": 28872,
+    "name": "CPU概念",
+    "code": "802745",
+    "class_id": 2541
+  },
+  "IDX:802746": {
+    "market_id": 0,
+    "name_id": 28873,
+    "name": "陶瓷基板",
+    "code": "802746",
+    "class_id": 2557
+  },
+  "IDX:950049": {
+    "market_id": 0,
+    "name_id": 32558,
+    "name": "G60成指",
+    "code": "950049",
+    "class_id": 1961
+  },
+  "IDX:950081": {
+    "market_id": 0,
+    "name_id": 32577,
+    "name": "180碳效",
+    "code": "950081",
+    "class_id": 1964
+  },
+  "IDX:950082": {
+    "market_id": 0,
+    "name_id": 32581,
+    "name": "上海改革",
+    "code": "950082",
+    "class_id": 1962
+  },
+  "IDX:950096": {
+    "market_id": 0,
+    "name_id": 32605,
+    "name": "上海国企",
+    "code": "950096",
+    "class_id": 0
+  },
+  "IDX:950105": {
+    "market_id": 0,
+    "name_id": 32608,
+    "name": "上证证券",
+    "code": "950105",
+    "class_id": 1960
+  },
+  "IDX:950106": {
+    "market_id": 0,
+    "name_id": 32615,
+    "name": "上证创新",
+    "code": "950106",
+    "class_id": 1965
+  },
+  "IDX:950107": {
+    "market_id": 0,
+    "name_id": 32619,
+    "name": "380创新",
+    "code": "950107",
+    "class_id": 1959
+  },
+  "IDX:950125": {
+    "market_id": 0,
+    "name_id": 32623,
+    "name": "科创半导体材料设备",
+    "code": "950125",
+    "class_id": 2275
+  },
+  "IDX:950162": {
+    "market_id": 0,
+    "name_id": 32698,
+    "name": "科创芯片设计",
+    "code": "950162",
+    "class_id": 2276
+  },
+  "IDX:950180": {
+    "market_id": 0,
+    "name_id": 32700,
+    "name": "科创AI",
+    "code": "950180",
+    "class_id": 2358
+  },
+  "IDX:950161": {
+    "market_id": 0,
+    "name_id": 32701,
+    "name": "科创新药",
+    "code": "950161",
+    "class_id": 2422
+  },
+  "IDX:950222": {
+    "market_id": 0,
+    "name_id": 32718,
+    "name": "沪专精特新",
+    "code": "950222",
+    "class_id": 2474
+  },
+  "IDX:950228": {
+    "market_id": 0,
+    "name_id": 32738,
+    "name": "智选科创价值50",
+    "code": "950228",
+    "class_id": 2469
+  },
+  "IDX:950253": {
+    "market_id": 0,
+    "name_id": 32764,
+    "name": "国新科创国企",
+    "code": "950253",
+    "class_id": 2381
+  },
+  "IDX:950333": {
+    "market_id": 0,
+    "name_id": 32837,
+    "name": "智选创新价值",
+    "code": "950333",
+    "class_id": 2335
+  },
+  "IDX:950357": {
+    "market_id": 0,
+    "name_id": 32874,
+    "name": "科创专精特新",
+    "code": "950357",
+    "class_id": 2475
+  },
+  "IDX:950580": {
+    "market_id": 0,
+    "name_id": 33079,
+    "name": "上证580",
+    "code": "950580",
+    "class_id": 2457
+  },
+  "上证F300": {
+    "market_id": 0,
+    "name_id": 39034,
+    "name": "上证F300",
+    "code": "99",
+    "class_id": 1605
+  },
+  "IDX:980017": {
+    "market_id": 1,
+    "name_id": 54,
+    "name": "国证芯片",
+    "code": "980017",
+    "class_id": 1520
+  },
+  "IDX:399903": {
+    "market_id": 1,
+    "name_id": 3159,
+    "name": "中证100",
+    "code": "399903",
+    "class_id": 0
+  },
+  "IDX:399913": {
+    "market_id": 1,
+    "name_id": 3165,
+    "name": "300 医药",
+    "code": "399913",
+    "class_id": 0
+  },
+  "IDX:399914": {
+    "market_id": 1,
+    "name_id": 3166,
+    "name": "300 金融",
+    "code": "399914",
+    "class_id": 0
+  },
+  "IDX:399101": {
+    "market_id": 1,
+    "name_id": 3173,
+    "name": "中小综指",
+    "code": "399101",
+    "class_id": 1934
+  },
+  "IDX:399319": {
+    "market_id": 1,
+    "name_id": 3175,
+    "name": "资源优势",
+    "code": "399319",
+    "class_id": 1757
+  },
+  "IDX:399333": {
+    "market_id": 1,
+    "name_id": 3176,
+    "name": "中小100R",
+    "code": "399333",
+    "class_id": 1918
+  },
+  "IDX:399352": {
+    "market_id": 1,
+    "name_id": 3177,
+    "name": "深企综指",
+    "code": "399352",
+    "class_id": 1640
+  },
+  "IDX:399353": {
+    "market_id": 1,
+    "name_id": 3178,
+    "name": "国证物流",
+    "code": "399353",
+    "class_id": 1519
+  },
+  "IDX:988006": {
+    "market_id": 1,
+    "name_id": 4967,
+    "name": "CNTHKD",
+    "code": "988006",
+    "class_id": 1769
+  },
+  "IDX:988007": {
+    "market_id": 1,
+    "name_id": 4969,
+    "name": "CNTUSD",
+    "code": "988007",
+    "class_id": 1772
+  },
+  "IDX:988106": {
+    "market_id": 1,
+    "name_id": 5069,
+    "name": "CNTTRHKD",
+    "code": "988106",
+    "class_id": 1770
+  },
+  "IDX:988107": {
+    "market_id": 1,
+    "name_id": 5073,
+    "name": "CNTTRUSD",
+    "code": "988107",
+    "class_id": 1771
+  },
+  "IDX:399001": {
+    "market_id": 1,
+    "name_id": 5785,
+    "name": "深证成指",
+    "code": "399001",
+    "class_id": 333
+  },
+  "IDX:399002": {
+    "market_id": 1,
+    "name_id": 5786,
+    "name": "深成指R",
+    "code": "399002",
+    "class_id": 1837
+  },
+  "IDX:399003": {
+    "market_id": 1,
+    "name_id": 5787,
+    "name": "成份Ｂ指",
+    "code": "399003",
+    "class_id": 1781
+  },
+  "IDX:399004": {
+    "market_id": 1,
+    "name_id": 5788,
+    "name": "深证100R",
+    "code": "399004",
+    "class_id": 1850
+  },
+  "IDX:399005": {
+    "market_id": 1,
+    "name_id": 5789,
+    "name": "中小100",
+    "code": "399005",
+    "class_id": 334
+  },
+  "IDX:399006": {
+    "market_id": 1,
+    "name_id": 5790,
+    "name": "创业板指",
+    "code": "399006",
+    "class_id": 335
+  },
+  "IDX:399007": {
+    "market_id": 1,
+    "name_id": 5791,
+    "name": "深证300",
+    "code": "399007",
+    "class_id": 1853
+  },
+  "IDX:399008": {
+    "market_id": 1,
+    "name_id": 5792,
+    "name": "中小300",
+    "code": "399008",
+    "class_id": 1919
+  },
+  "IDX:399009": {
+    "market_id": 1,
+    "name_id": 5793,
+    "name": "深证200",
+    "code": "399009",
+    "class_id": 1851
+  },
+  "IDX:399010": {
+    "market_id": 1,
+    "name_id": 5794,
+    "name": "深证700",
+    "code": "399010",
+    "class_id": 1855
+  },
+  "IDX:399011": {
+    "market_id": 1,
+    "name_id": 5795,
+    "name": "深证1000",
+    "code": "399011",
+    "class_id": 1849
+  },
+  "IDX:399012": {
+    "market_id": 1,
+    "name_id": 5796,
+    "name": "创业300",
+    "code": "399012",
+    "class_id": 1790
+  },
+  "IDX:399013": {
+    "market_id": 1,
+    "name_id": 5797,
+    "name": "深市精选",
+    "code": "399013",
+    "class_id": 1844
+  },
+  "IDX:399015": {
+    "market_id": 1,
+    "name_id": 5799,
+    "name": "中小创新",
+    "code": "399015",
+    "class_id": 1922
+  },
+  "IDX:399016": {
+    "market_id": 1,
+    "name_id": 5800,
+    "name": "深证创新",
+    "code": "399016",
+    "class_id": 1862
+  },
+  "IDX:399017": {
+    "market_id": 1,
+    "name_id": 5801,
+    "name": "SME创新",
+    "code": "399017",
+    "class_id": 1774
+  },
+  "IDX:399018": {
+    "market_id": 1,
+    "name_id": 5802,
+    "name": "创业创新",
+    "code": "399018",
+    "class_id": 1797
+  },
+  "IDX:399030": {
+    "market_id": 1,
+    "name_id": 5814,
+    "name": "碳科技30",
+    "code": "399030",
+    "class_id": 1897
+  },
+  "IDX:399050": {
+    "market_id": 1,
+    "name_id": 5834,
+    "name": "创新引擎",
+    "code": "399050",
+    "class_id": 1789
+  },
+  "IDX:399060": {
+    "market_id": 1,
+    "name_id": 5844,
+    "name": "碳科技60",
+    "code": "399060",
+    "class_id": 1898
+  },
+  "IDX:399019": {
+    "market_id": 1,
+    "name_id": 5866,
+    "name": "创业200",
+    "code": "399019",
+    "class_id": 2190
+  },
+  "IDX:399020": {
+    "market_id": 1,
+    "name_id": 5871,
+    "name": "创业小盘",
+    "code": "399020",
+    "class_id": 2192
+  },
+  "IDX:399088": {
+    "market_id": 1,
+    "name_id": 5872,
+    "name": "深创100",
+    "code": "399088",
+    "class_id": 1838
+  },
+  "IDX:399100": {
+    "market_id": 1,
+    "name_id": 5884,
+    "name": "新指数",
+    "code": "399100",
+    "class_id": 1902
+  },
+  "IDX:399102": {
+    "market_id": 1,
+    "name_id": 5886,
+    "name": "创业板综",
+    "code": "399102",
+    "class_id": 1796
+  },
+  "IDX:399106": {
+    "market_id": 1,
+    "name_id": 5890,
+    "name": "深证综指",
+    "code": "399106",
+    "class_id": 1892
+  },
+  "IDX:399107": {
+    "market_id": 1,
+    "name_id": 5891,
+    "name": "深证Ａ指",
+    "code": "399107",
+    "class_id": 1856
+  },
+  "IDX:399108": {
+    "market_id": 1,
+    "name_id": 5892,
+    "name": "深证Ｂ指",
+    "code": "399108",
+    "class_id": 1857
+  },
+  "IDX:399231": {
+    "market_id": 1,
+    "name_id": 6015,
+    "name": "农林指数",
+    "code": "399231",
+    "class_id": 1819
+  },
+  "IDX:399232": {
+    "market_id": 1,
+    "name_id": 6016,
+    "name": "采矿指数",
+    "code": "399232",
+    "class_id": 1777
+  },
+  "IDX:399233": {
+    "market_id": 1,
+    "name_id": 6017,
+    "name": "制造指数",
+    "code": "399233",
+    "class_id": 1906
+  },
+  "IDX:399234": {
+    "market_id": 1,
+    "name_id": 6018,
+    "name": "水电指数",
+    "code": "399234",
+    "class_id": 1896
+  },
+  "IDX:399235": {
+    "market_id": 1,
+    "name_id": 6019,
+    "name": "建筑指数",
+    "code": "399235",
+    "class_id": 1812
+  },
+  "IDX:399236": {
+    "market_id": 1,
+    "name_id": 6020,
+    "name": "批零指数",
+    "code": "399236",
+    "class_id": 1820
+  },
+  "IDX:399237": {
+    "market_id": 1,
+    "name_id": 6021,
+    "name": "运输指数",
+    "code": "399237",
+    "class_id": 1905
+  },
+  "IDX:399239": {
+    "market_id": 1,
+    "name_id": 6023,
+    "name": "IT指数",
+    "code": "399239",
+    "class_id": 1773
+  },
+  "IDX:399240": {
+    "market_id": 1,
+    "name_id": 6024,
+    "name": "金融指数",
+    "code": "399240",
+    "class_id": 1813
+  },
+  "IDX:399241": {
+    "market_id": 1,
+    "name_id": 6025,
+    "name": "地产指数",
+    "code": "399241",
+    "class_id": 0
+  },
+  "IDX:399242": {
+    "market_id": 1,
+    "name_id": 6026,
+    "name": "商务指数",
+    "code": "399242",
+    "class_id": 1822
+  },
+  "IDX:399243": {
+    "market_id": 1,
+    "name_id": 6027,
+    "name": "科研指数",
+    "code": "399243",
+    "class_id": 1815
+  },
+  "IDX:399244": {
+    "market_id": 1,
+    "name_id": 6028,
+    "name": "公共指数",
+    "code": "399244",
+    "class_id": 1810
+  },
+  "IDX:399248": {
+    "market_id": 1,
+    "name_id": 6032,
+    "name": "文化指数",
+    "code": "399248",
+    "class_id": 1899
+  },
+  "IDX:399277": {
+    "market_id": 1,
+    "name_id": 6061,
+    "name": "公共健康",
+    "code": "399277",
+    "class_id": 1809
+  },
+  "IDX:399278": {
+    "market_id": 1,
+    "name_id": 6062,
+    "name": "长江100",
+    "code": "399278",
+    "class_id": 1779
+  },
+  "IDX:399279": {
+    "market_id": 1,
+    "name_id": 6063,
+    "name": "云科技50",
+    "code": "399279",
+    "class_id": 1904
+  },
+  "IDX:399280": {
+    "market_id": 1,
+    "name_id": 6064,
+    "name": "生物50",
+    "code": "399280",
+    "class_id": 1894
+  },
+  "IDX:399281": {
+    "market_id": 1,
+    "name_id": 6065,
+    "name": "电子50",
+    "code": "399281",
+    "class_id": 1808
+  },
+  "IDX:399282": {
+    "market_id": 1,
+    "name_id": 6066,
+    "name": "大数据50",
+    "code": "399282",
+    "class_id": 1807
+  },
+  "IDX:399283": {
+    "market_id": 1,
+    "name_id": 6067,
+    "name": "机器人50",
+    "code": "399283",
+    "class_id": 1811
+  },
+  "IDX:399284": {
+    "market_id": 1,
+    "name_id": 6068,
+    "name": "AI 50",
+    "code": "399284",
+    "class_id": 1768
+  },
+  "IDX:399285": {
+    "market_id": 1,
+    "name_id": 6069,
+    "name": "物联网50",
+    "code": "399285",
+    "class_id": 1900
+  },
+  "IDX:399286": {
+    "market_id": 1,
+    "name_id": 6070,
+    "name": "区块链50",
+    "code": "399286",
+    "class_id": 1821
+  },
+  "IDX:399291": {
+    "market_id": 1,
+    "name_id": 6075,
+    "name": "创精选88",
+    "code": "399291",
+    "class_id": 1784
+  },
+  "IDX:399292": {
+    "market_id": 1,
+    "name_id": 6076,
+    "name": "民企发展",
+    "code": "399292",
+    "class_id": 1817
+  },
+  "IDX:399293": {
+    "market_id": 1,
+    "name_id": 6077,
+    "name": "创业大盘",
+    "code": "399293",
+    "class_id": 1798
+  },
+  "IDX:399294": {
+    "market_id": 1,
+    "name_id": 6078,
+    "name": "中小创Q",
+    "code": "399294",
+    "class_id": 1921
+  },
+  "IDX:399297": {
+    "market_id": 1,
+    "name_id": 6081,
+    "name": "新浪100",
+    "code": "399297",
+    "class_id": 1901
+  },
+  "IDX:399300": {
+    "market_id": 1,
+    "name_id": 6084,
+    "name": "沪深300",
+    "code": "399300",
+    "class_id": 0
+  },
+  "IDX:399303": {
+    "market_id": 1,
+    "name_id": 6087,
+    "name": "国证2000",
+    "code": "399303",
+    "class_id": 1493
+  },
+  "IDX:399310": {
+    "market_id": 1,
+    "name_id": 6094,
+    "name": "国证A50",
+    "code": "399310",
+    "class_id": 1495
+  },
+  "IDX:399311": {
+    "market_id": 1,
+    "name_id": 6095,
+    "name": "国证1000",
+    "code": "399311",
+    "class_id": 1492
+  },
+  "IDX:399312": {
+    "market_id": 1,
+    "name_id": 6096,
+    "name": "国证300",
+    "code": "399312",
+    "class_id": 1494
+  },
+  "IDX:399313": {
+    "market_id": 1,
+    "name_id": 6097,
+    "name": "巨潮100",
+    "code": "399313",
+    "class_id": 1551
+  },
+  "IDX:399314": {
+    "market_id": 1,
+    "name_id": 6098,
+    "name": "巨潮大盘",
+    "code": "399314",
+    "class_id": 1552
+  },
+  "IDX:399315": {
+    "market_id": 1,
+    "name_id": 6099,
+    "name": "巨潮中盘",
+    "code": "399315",
+    "class_id": 1554
+  },
+  "IDX:399316": {
+    "market_id": 1,
+    "name_id": 6100,
+    "name": "巨潮小盘",
+    "code": "399316",
+    "class_id": 1553
+  },
+  "IDX:399317": {
+    "market_id": 1,
+    "name_id": 6101,
+    "name": "国证Ａ指",
+    "code": "399317",
+    "class_id": 1496
+  },
+  "IDX:399318": {
+    "market_id": 1,
+    "name_id": 6102,
+    "name": "国证Ｂ指",
+    "code": "399318",
+    "class_id": 1497
+  },
+  "IDX:399320": {
+    "market_id": 1,
+    "name_id": 6104,
+    "name": "国证服务",
+    "code": "399320",
+    "class_id": 1503
+  },
+  "IDX:399321": {
+    "market_id": 1,
+    "name_id": 6105,
+    "name": "国证红利",
+    "code": "399321",
+    "class_id": 1507
+  },
+  "IDX:399322": {
+    "market_id": 1,
+    "name_id": 6106,
+    "name": "国证治理",
+    "code": "399322",
+    "class_id": 1528
+  },
+  "IDX:399324": {
+    "market_id": 1,
+    "name_id": 6108,
+    "name": "深证红利",
+    "code": "399324",
+    "class_id": 1870
+  },
+  "IDX:399326": {
+    "market_id": 1,
+    "name_id": 6110,
+    "name": "成长40",
+    "code": "399326",
+    "class_id": 1780
+  },
+  "IDX:399328": {
+    "market_id": 1,
+    "name_id": 6112,
+    "name": "深证治理",
+    "code": "399328",
+    "class_id": 1890
+  },
+  "IDX:399330": {
+    "market_id": 1,
+    "name_id": 6114,
+    "name": "深证100",
+    "code": "399330",
+    "class_id": 1293
+  },
+  "IDX:399335": {
+    "market_id": 1,
+    "name_id": 6119,
+    "name": "深证央企",
+    "code": "399335",
+    "class_id": 1887
+  },
+  "IDX:399337": {
+    "market_id": 1,
+    "name_id": 6121,
+    "name": "深证民营",
+    "code": "399337",
+    "class_id": 1879
+  },
+  "IDX:399339": {
+    "market_id": 1,
+    "name_id": 6123,
+    "name": "深证科技",
+    "code": "399339",
+    "class_id": 1876
+  },
+  "IDX:399341": {
+    "market_id": 1,
+    "name_id": 6125,
+    "name": "深证责任",
+    "code": "399341",
+    "class_id": 1889
+  },
+  "IDX:399344": {
+    "market_id": 1,
+    "name_id": 6128,
+    "name": "深证300R",
+    "code": "399344",
+    "class_id": 1854
+  },
+  "IDX:399346": {
+    "market_id": 1,
+    "name_id": 6130,
+    "name": "深证成长",
+    "code": "399346",
+    "class_id": 1860
+  },
+  "IDX:399348": {
+    "market_id": 1,
+    "name_id": 6132,
+    "name": "深证价值",
+    "code": "399348",
+    "class_id": 1873
+  },
+  "IDX:399350": {
+    "market_id": 1,
+    "name_id": 6134,
+    "name": "皖江30",
+    "code": "399350",
+    "class_id": 1650
+  },
+  "IDX:399351": {
+    "market_id": 1,
+    "name_id": 6135,
+    "name": "创新示范",
+    "code": "399351",
+    "class_id": 1464
+  },
+  "IDX:399354": {
+    "market_id": 1,
+    "name_id": 6138,
+    "name": "分析师指数",
+    "code": "399354",
+    "class_id": 1480
+  },
+  "IDX:399355": {
+    "market_id": 1,
+    "name_id": 6139,
+    "name": "长三角",
+    "code": "399355",
+    "class_id": 1461
+  },
+  "IDX:399356": {
+    "market_id": 1,
+    "name_id": 6140,
+    "name": "珠三角",
+    "code": "399356",
+    "class_id": 1753
+  },
+  "IDX:399357": {
+    "market_id": 1,
+    "name_id": 6141,
+    "name": "环渤海",
+    "code": "399357",
+    "class_id": 1539
+  },
+  "IDX:399358": {
+    "market_id": 1,
+    "name_id": 6142,
+    "name": "国证环保",
+    "code": "399358",
+    "class_id": 1508
+  },
+  "IDX:399359": {
+    "market_id": 1,
+    "name_id": 6143,
+    "name": "国证基建",
+    "code": "399359",
+    "class_id": 1509
+  },
+  "IDX:399360": {
+    "market_id": 1,
+    "name_id": 6144,
+    "name": "新硬件",
+    "code": "399360",
+    "class_id": 1677
+  },
+  "IDX:399361": {
+    "market_id": 1,
+    "name_id": 6145,
+    "name": "在线消费",
+    "code": "399361",
+    "class_id": 1705
+  },
+  "IDX:399362": {
+    "market_id": 1,
+    "name_id": 6146,
+    "name": "民企100",
+    "code": "399362",
+    "class_id": 1572
+  },
+  "IDX:399363": {
+    "market_id": 1,
+    "name_id": 6147,
+    "name": "国证算力",
+    "code": "399363",
+    "class_id": 1516
+  },
+  "IDX:399364": {
+    "market_id": 1,
+    "name_id": 6148,
+    "name": "消费100",
+    "code": "399364",
+    "class_id": 1659
+  },
+  "IDX:399365": {
+    "market_id": 1,
+    "name_id": 6149,
+    "name": "国证粮食",
+    "code": "399365",
+    "class_id": 1513
+  },
+  "IDX:399366": {
+    "market_id": 1,
+    "name_id": 6150,
+    "name": "能源金属",
+    "code": "399366",
+    "class_id": 1582
+  },
+  "IDX:399367": {
+    "market_id": 1,
+    "name_id": 6151,
+    "name": "1000地产",
+    "code": "399367",
+    "class_id": 1334
+  },
+  "IDX:399368": {
+    "market_id": 1,
+    "name_id": 6152,
+    "name": "国证军工",
+    "code": "399368",
+    "class_id": 1512
+  },
+  "IDX:399369": {
+    "market_id": 1,
+    "name_id": 6153,
+    "name": "国证责任",
+    "code": "399369",
+    "class_id": 1527
+  },
+  "IDX:399370": {
+    "market_id": 1,
+    "name_id": 6154,
+    "name": "国证成长",
+    "code": "399370",
+    "class_id": 1499
+  },
+  "IDX:399371": {
+    "market_id": 1,
+    "name_id": 6155,
+    "name": "国证价值",
+    "code": "399371",
+    "class_id": 1510
+  },
+  "IDX:399372": {
+    "market_id": 1,
+    "name_id": 6156,
+    "name": "大盘成长",
+    "code": "399372",
+    "class_id": 1468
+  },
+  "IDX:399373": {
+    "market_id": 1,
+    "name_id": 6157,
+    "name": "大盘价值",
+    "code": "399373",
+    "class_id": 1471
+  },
+  "IDX:399374": {
+    "market_id": 1,
+    "name_id": 6158,
+    "name": "中盘成长",
+    "code": "399374",
+    "class_id": 1717
+  },
+  "IDX:399375": {
+    "market_id": 1,
+    "name_id": 6159,
+    "name": "中盘价值",
+    "code": "399375",
+    "class_id": 1720
+  },
+  "IDX:399376": {
+    "market_id": 1,
+    "name_id": 6160,
+    "name": "小盘成长",
+    "code": "399376",
+    "class_id": 1667
+  },
+  "IDX:399377": {
+    "market_id": 1,
+    "name_id": 6161,
+    "name": "小盘价值",
+    "code": "399377",
+    "class_id": 1670
+  },
+  "IDX:399378": {
+    "market_id": 1,
+    "name_id": 6162,
+    "name": "ESG 300",
+    "code": "399378",
+    "class_id": 2247
+  },
+  "IDX:399381": {
+    "market_id": 1,
+    "name_id": 6165,
+    "name": "1000能源",
+    "code": "399381",
+    "class_id": 1339
+  },
+  "IDX:399382": {
+    "market_id": 1,
+    "name_id": 6166,
+    "name": "1000材料",
+    "code": "399382",
+    "class_id": 1333
+  },
+  "IDX:399383": {
+    "market_id": 1,
+    "name_id": 6167,
+    "name": "1000工业",
+    "code": "399383",
+    "class_id": 1335
+  },
+  "IDX:399384": {
+    "market_id": 1,
+    "name_id": 6168,
+    "name": "1000可选",
+    "code": "399384",
+    "class_id": 1338
+  },
+  "IDX:399385": {
+    "market_id": 1,
+    "name_id": 6169,
+    "name": "1000消费",
+    "code": "399385",
+    "class_id": 1340
+  },
+  "IDX:399386": {
+    "market_id": 1,
+    "name_id": 6170,
+    "name": "1000医药",
+    "code": "399386",
+    "class_id": 1342
+  },
+  "IDX:399387": {
+    "market_id": 1,
+    "name_id": 6171,
+    "name": "1000金融",
+    "code": "399387",
+    "class_id": 1337
+  },
+  "IDX:399388": {
+    "market_id": 1,
+    "name_id": 6172,
+    "name": "1000信息",
+    "code": "399388",
+    "class_id": 1341
+  },
+  "IDX:399389": {
+    "market_id": 1,
+    "name_id": 6173,
+    "name": "国证通信",
+    "code": "399389",
+    "class_id": 1517
+  },
+  "IDX:399390": {
+    "market_id": 1,
+    "name_id": 6174,
+    "name": "1000公用",
+    "code": "399390",
+    "class_id": 1336
+  },
+  "IDX:399391": {
+    "market_id": 1,
+    "name_id": 6175,
+    "name": "投资时钟",
+    "code": "399391",
+    "class_id": 1647
+  },
+  "IDX:399392": {
+    "market_id": 1,
+    "name_id": 6176,
+    "name": "国证新兴",
+    "code": "399392",
+    "class_id": 1522
+  },
+  "IDX:399393": {
+    "market_id": 1,
+    "name_id": 6177,
+    "name": "国证地产",
+    "code": "399393",
+    "class_id": 1501
+  },
+  "IDX:399394": {
+    "market_id": 1,
+    "name_id": 6178,
+    "name": "国证医药",
+    "code": "399394",
+    "class_id": 1523
+  },
+  "IDX:399395": {
+    "market_id": 1,
+    "name_id": 6179,
+    "name": "国证有色",
+    "code": "399395",
+    "class_id": 1526
+  },
+  "IDX:399396": {
+    "market_id": 1,
+    "name_id": 6180,
+    "name": "国证食品",
+    "code": "399396",
+    "class_id": 1515
+  },
+  "IDX:399397": {
+    "market_id": 1,
+    "name_id": 6181,
+    "name": "国证文化",
+    "code": "399397",
+    "class_id": 1518
+  },
+  "IDX:399398": {
+    "market_id": 1,
+    "name_id": 6182,
+    "name": "绩效指数",
+    "code": "399398",
+    "class_id": 1546
+  },
+  "IDX:399399": {
+    "market_id": 1,
+    "name_id": 6183,
+    "name": "中经GDP",
+    "code": "399399",
+    "class_id": 1716
+  },
+  "IDX:399400": {
+    "market_id": 1,
+    "name_id": 6184,
+    "name": "大中盘",
+    "code": "399400",
+    "class_id": 1472
+  },
+  "IDX:399401": {
+    "market_id": 1,
+    "name_id": 6185,
+    "name": "中小盘",
+    "code": "399401",
+    "class_id": 1721
+  },
+  "IDX:399402": {
+    "market_id": 1,
+    "name_id": 6186,
+    "name": "周期100",
+    "code": "399402",
+    "class_id": 1752
+  },
+  "IDX:399403": {
+    "market_id": 1,
+    "name_id": 6187,
+    "name": "防御100",
+    "code": "399403",
+    "class_id": 1478
+  },
+  "IDX:399405": {
+    "market_id": 1,
+    "name_id": 6189,
+    "name": "大盘高贝",
+    "code": "399405",
+    "class_id": 1470
+  },
+  "IDX:399406": {
+    "market_id": 1,
+    "name_id": 6190,
+    "name": "中盘低波",
+    "code": "399406",
+    "class_id": 1718
+  },
+  "IDX:399407": {
+    "market_id": 1,
+    "name_id": 6191,
+    "name": "中盘高贝",
+    "code": "399407",
+    "class_id": 1719
+  },
+  "IDX:399408": {
+    "market_id": 1,
+    "name_id": 6192,
+    "name": "小盘低波",
+    "code": "399408",
+    "class_id": 1668
+  },
+  "IDX:399409": {
+    "market_id": 1,
+    "name_id": 6193,
+    "name": "小盘高贝",
+    "code": "399409",
+    "class_id": 1669
+  },
+  "IDX:399410": {
+    "market_id": 1,
+    "name_id": 6194,
+    "name": "苏州率先",
+    "code": "399410",
+    "class_id": 1644
+  },
+  "IDX:399411": {
+    "market_id": 1,
+    "name_id": 6195,
+    "name": "红利100",
+    "code": "399411",
+    "class_id": 1529
+  },
+  "IDX:399412": {
+    "market_id": 1,
+    "name_id": 6196,
+    "name": "国证新能",
+    "code": "399412",
+    "class_id": 1521
+  },
+  "IDX:399415": {
+    "market_id": 1,
+    "name_id": 6199,
+    "name": "I100",
+    "code": "399415",
+    "class_id": 1456
+  },
+  "IDX:399416": {
+    "market_id": 1,
+    "name_id": 6200,
+    "name": "I300",
+    "code": "399416",
+    "class_id": 1457
+  },
+  "IDX:399417": {
+    "market_id": 1,
+    "name_id": 6201,
+    "name": "新能源车",
+    "code": "399417",
+    "class_id": 1674
+  },
+  "IDX:399418": {
+    "market_id": 1,
+    "name_id": 6202,
+    "name": "数据要素",
+    "code": "399418",
+    "class_id": 2168
+  },
+  "IDX:399419": {
+    "market_id": 1,
+    "name_id": 6203,
+    "name": "国证高铁",
+    "code": "399419",
+    "class_id": 1505
+  },
+  "IDX:399420": {
+    "market_id": 1,
+    "name_id": 6204,
+    "name": "国证保证",
+    "code": "399420",
+    "class_id": 1498
+  },
+  "IDX:399422": {
+    "market_id": 1,
+    "name_id": 6206,
+    "name": "中关村A",
+    "code": "399422",
+    "class_id": 1715
+  },
+  "IDX:399423": {
+    "market_id": 1,
+    "name_id": 6207,
+    "name": "中关村50",
+    "code": "399423",
+    "class_id": 1714
+  },
+  "IDX:399428": {
+    "market_id": 1,
+    "name_id": 6212,
+    "name": "国证定增",
+    "code": "399428",
+    "class_id": 1502
+  },
+  "IDX:399429": {
+    "market_id": 1,
+    "name_id": 6213,
+    "name": "新丝路",
+    "code": "399429",
+    "class_id": 1675
+  },
+  "IDX:399431": {
+    "market_id": 1,
+    "name_id": 6215,
+    "name": "国证银行",
+    "code": "399431",
+    "class_id": 1524
+  },
+  "IDX:399432": {
+    "market_id": 1,
+    "name_id": 6216,
+    "name": "智能汽车",
+    "code": "399432",
+    "class_id": 1713
+  },
+  "IDX:399433": {
+    "market_id": 1,
+    "name_id": 6217,
+    "name": "国证交运",
+    "code": "399433",
+    "class_id": 1511
+  },
+  "IDX:399434": {
+    "market_id": 1,
+    "name_id": 6218,
+    "name": "数字传媒",
+    "code": "399434",
+    "class_id": 2227
+  },
+  "IDX:399435": {
+    "market_id": 1,
+    "name_id": 6219,
+    "name": "国证农牧",
+    "code": "399435",
+    "class_id": 1514
+  },
+  "IDX:399436": {
+    "market_id": 1,
+    "name_id": 6220,
+    "name": "绿色煤炭",
+    "code": "399436",
+    "class_id": 1569
+  },
+  "IDX:399437": {
+    "market_id": 1,
+    "name_id": 6221,
+    "name": "证券龙头",
+    "code": "399437",
+    "class_id": 1710
+  },
+  "IDX:399438": {
+    "market_id": 1,
+    "name_id": 6222,
+    "name": "绿色电力",
+    "code": "399438",
+    "class_id": 1568
+  },
+  "IDX:399439": {
+    "market_id": 1,
+    "name_id": 6223,
+    "name": "国证油气",
+    "code": "399439",
+    "class_id": 1525
+  },
+  "IDX:399440": {
+    "market_id": 1,
+    "name_id": 6224,
+    "name": "国证钢铁",
+    "code": "399440",
+    "class_id": 1504
+  },
+  "IDX:399441": {
+    "market_id": 1,
+    "name_id": 6225,
+    "name": "生物医药",
+    "code": "399441",
+    "class_id": 1641
+  },
+  "IDX:399275": {
+    "market_id": 1,
+    "name_id": 6231,
+    "name": "创医药",
+    "code": "399275",
+    "class_id": 1805
+  },
+  "IDX:399276": {
+    "market_id": 1,
+    "name_id": 6232,
+    "name": "创科技",
+    "code": "399276",
+    "class_id": 1785
+  },
+  "IDX:399602": {
+    "market_id": 1,
+    "name_id": 6386,
+    "name": "中小成长",
+    "code": "399602",
+    "class_id": 1920
+  },
+  "IDX:399604": {
+    "market_id": 1,
+    "name_id": 6388,
+    "name": "中小价值",
+    "code": "399604",
+    "class_id": 1929
+  },
+  "IDX:399606": {
+    "market_id": 1,
+    "name_id": 6390,
+    "name": "创业板R",
+    "code": "399606",
+    "class_id": 1794
+  },
+  "IDX:399608": {
+    "market_id": 1,
+    "name_id": 6392,
+    "name": "科技100",
+    "code": "399608",
+    "class_id": 1814
+  },
+  "IDX:399610": {
+    "market_id": 1,
+    "name_id": 6394,
+    "name": "TMT50",
+    "code": "399610",
+    "class_id": 1775
+  },
+  "IDX:399611": {
+    "market_id": 1,
+    "name_id": 6395,
+    "name": "中创100R",
+    "code": "399611",
+    "class_id": 1908
+  },
+  "IDX:399612": {
+    "market_id": 1,
+    "name_id": 6396,
+    "name": "中创100",
+    "code": "399612",
+    "class_id": 1907
+  },
+  "IDX:399613": {
+    "market_id": 1,
+    "name_id": 6397,
+    "name": "深证能源",
+    "code": "399613",
+    "class_id": 1880
+  },
+  "IDX:399614": {
+    "market_id": 1,
+    "name_id": 6398,
+    "name": "深证材料",
+    "code": "399614",
+    "class_id": 1859
+  },
+  "IDX:399615": {
+    "market_id": 1,
+    "name_id": 6399,
+    "name": "深证工业",
+    "code": "399615",
+    "class_id": 1868
+  },
+  "IDX:399616": {
+    "market_id": 1,
+    "name_id": 6400,
+    "name": "深证可选",
+    "code": "399616",
+    "class_id": 1877
+  },
+  "IDX:399617": {
+    "market_id": 1,
+    "name_id": 6401,
+    "name": "深证消费",
+    "code": "399617",
+    "class_id": 1884
+  },
+  "IDX:399618": {
+    "market_id": 1,
+    "name_id": 6402,
+    "name": "深证医药",
+    "code": "399618",
+    "class_id": 1888
+  },
+  "IDX:399619": {
+    "market_id": 1,
+    "name_id": 6403,
+    "name": "深证金融",
+    "code": "399619",
+    "class_id": 1875
+  },
+  "IDX:399620": {
+    "market_id": 1,
+    "name_id": 6404,
+    "name": "深证信息",
+    "code": "399620",
+    "class_id": 1886
+  },
+  "IDX:399621": {
+    "market_id": 1,
+    "name_id": 6405,
+    "name": "深证电信",
+    "code": "399621",
+    "class_id": 1866
+  },
+  "IDX:399622": {
+    "market_id": 1,
+    "name_id": 6406,
+    "name": "深证公用",
+    "code": "399622",
+    "class_id": 1869
+  },
+  "IDX:399623": {
+    "market_id": 1,
+    "name_id": 6407,
+    "name": "中小基础",
+    "code": "399623",
+    "class_id": 1927
+  },
+  "IDX:399624": {
+    "market_id": 1,
+    "name_id": 6408,
+    "name": "中创400",
+    "code": "399624",
+    "class_id": 1909
+  },
+  "IDX:399625": {
+    "market_id": 1,
+    "name_id": 6409,
+    "name": "中创500",
+    "code": "399625",
+    "class_id": 1910
+  },
+  "IDX:399626": {
+    "market_id": 1,
+    "name_id": 6410,
+    "name": "中创成长",
+    "code": "399626",
+    "class_id": 1912
+  },
+  "IDX:399627": {
+    "market_id": 1,
+    "name_id": 6411,
+    "name": "中创价值",
+    "code": "399627",
+    "class_id": 1916
+  },
+  "IDX:399628": {
+    "market_id": 1,
+    "name_id": 6412,
+    "name": "700成长",
+    "code": "399628",
+    "class_id": 1766
+  },
+  "IDX:399629": {
+    "market_id": 1,
+    "name_id": 6413,
+    "name": "700价值",
+    "code": "399629",
+    "class_id": 1767
+  },
+  "IDX:399630": {
+    "market_id": 1,
+    "name_id": 6414,
+    "name": "1000成长",
+    "code": "399630",
+    "class_id": 1759
+  },
+  "IDX:399631": {
+    "market_id": 1,
+    "name_id": 6415,
+    "name": "1000价值",
+    "code": "399631",
+    "class_id": 1760
+  },
+  "IDX:399632": {
+    "market_id": 1,
+    "name_id": 6416,
+    "name": "深100EW",
+    "code": "399632",
+    "class_id": 1823
+  },
+  "IDX:399633": {
+    "market_id": 1,
+    "name_id": 6417,
+    "name": "深300EW",
+    "code": "399633",
+    "class_id": 1824
+  },
+  "IDX:399634": {
+    "market_id": 1,
+    "name_id": 6418,
+    "name": "中小等权",
+    "code": "399634",
+    "class_id": 1923
+  },
+  "IDX:399635": {
+    "market_id": 1,
+    "name_id": 6419,
+    "name": "创业板EW",
+    "code": "399635",
+    "class_id": 1792
+  },
+  "IDX:399636": {
+    "market_id": 1,
+    "name_id": 6420,
+    "name": "深证装备",
+    "code": "399636",
+    "class_id": 1891
+  },
+  "IDX:399637": {
+    "market_id": 1,
+    "name_id": 6421,
+    "name": "深证地产",
+    "code": "399637",
+    "class_id": 1865
+  },
+  "IDX:399638": {
+    "market_id": 1,
+    "name_id": 6422,
+    "name": "深证环保",
+    "code": "399638",
+    "class_id": 1871
+  },
+  "IDX:399639": {
+    "market_id": 1,
+    "name_id": 6423,
+    "name": "深证大宗",
+    "code": "399639",
+    "class_id": 1863
+  },
+  "IDX:399640": {
+    "market_id": 1,
+    "name_id": 6424,
+    "name": "创业基础",
+    "code": "399640",
+    "class_id": 1801
+  },
+  "IDX:399641": {
+    "market_id": 1,
+    "name_id": 6425,
+    "name": "深证新兴",
+    "code": "399641",
+    "class_id": 1885
+  },
+  "IDX:399642": {
+    "market_id": 1,
+    "name_id": 6426,
+    "name": "中小新兴",
+    "code": "399642",
+    "class_id": 1930
+  },
+  "IDX:399643": {
+    "market_id": 1,
+    "name_id": 6427,
+    "name": "创业新兴",
+    "code": "399643",
+    "class_id": 1803
+  },
+  "IDX:399644": {
+    "market_id": 1,
+    "name_id": 6428,
+    "name": "深证时钟",
+    "code": "399644",
+    "class_id": 1882
+  },
+  "IDX:399645": {
+    "market_id": 1,
+    "name_id": 6429,
+    "name": "100低波",
+    "code": "399645",
+    "class_id": 1761
+  },
+  "IDX:399646": {
+    "market_id": 1,
+    "name_id": 6430,
+    "name": "深消费50",
+    "code": "399646",
+    "class_id": 1845
+  },
+  "IDX:399647": {
+    "market_id": 1,
+    "name_id": 6431,
+    "name": "深医药50",
+    "code": "399647",
+    "class_id": 1847
+  },
+  "IDX:399648": {
+    "market_id": 1,
+    "name_id": 6432,
+    "name": "深证GDP",
+    "code": "399648",
+    "class_id": 1858
+  },
+  "IDX:399649": {
+    "market_id": 1,
+    "name_id": 6433,
+    "name": "中小红利",
+    "code": "399649",
+    "class_id": 1926
+  },
+  "IDX:399650": {
+    "market_id": 1,
+    "name_id": 6434,
+    "name": "中小治理",
+    "code": "399650",
+    "class_id": 1932
+  },
+  "IDX:399651": {
+    "market_id": 1,
+    "name_id": 6435,
+    "name": "中小责任",
+    "code": "399651",
+    "class_id": 1931
+  },
+  "IDX:399652": {
+    "market_id": 1,
+    "name_id": 6436,
+    "name": "中创高新",
+    "code": "399652",
+    "class_id": 1915
+  },
+  "IDX:399653": {
+    "market_id": 1,
+    "name_id": 6437,
+    "name": "深证龙头",
+    "code": "399653",
+    "class_id": 1878
+  },
+  "IDX:399654": {
+    "market_id": 1,
+    "name_id": 6438,
+    "name": "深证文化",
+    "code": "399654",
+    "class_id": 1883
+  },
+  "IDX:399655": {
+    "market_id": 1,
+    "name_id": 6439,
+    "name": "深证绩效",
+    "code": "399655",
+    "class_id": 1872
+  },
+  "IDX:399656": {
+    "market_id": 1,
+    "name_id": 6440,
+    "name": "100绩效",
+    "code": "399656",
+    "class_id": 1762
+  },
+  "IDX:399657": {
+    "market_id": 1,
+    "name_id": 6441,
+    "name": "300绩效",
+    "code": "399657",
+    "class_id": 1763
+  },
+  "IDX:399658": {
+    "market_id": 1,
+    "name_id": 6442,
+    "name": "中小绩效",
+    "code": "399658",
+    "class_id": 1928
+  },
+  "IDX:399659": {
+    "market_id": 1,
+    "name_id": 6443,
+    "name": "深成指EW",
+    "code": "399659",
+    "class_id": 1836
+  },
+  "IDX:399660": {
+    "market_id": 1,
+    "name_id": 6444,
+    "name": "中创EW",
+    "code": "399660",
+    "class_id": 1911
+  },
+  "IDX:399661": {
+    "market_id": 1,
+    "name_id": 6445,
+    "name": "深证低波",
+    "code": "399661",
+    "class_id": 1864
+  },
+  "IDX:399662": {
+    "market_id": 1,
+    "name_id": 6446,
+    "name": "深证高贝",
+    "code": "399662",
+    "class_id": 1867
+  },
+  "IDX:399663": {
+    "market_id": 1,
+    "name_id": 6447,
+    "name": "中小低波",
+    "code": "399663",
+    "class_id": 1924
+  },
+  "IDX:399664": {
+    "market_id": 1,
+    "name_id": 6448,
+    "name": "中小高贝",
+    "code": "399664",
+    "class_id": 1925
+  },
+  "IDX:399665": {
+    "market_id": 1,
+    "name_id": 6449,
+    "name": "中创低波",
+    "code": "399665",
+    "class_id": 1913
+  },
+  "IDX:399666": {
+    "market_id": 1,
+    "name_id": 6450,
+    "name": "中创高贝",
+    "code": "399666",
+    "class_id": 1914
+  },
+  "IDX:399667": {
+    "market_id": 1,
+    "name_id": 6451,
+    "name": "创业成长",
+    "code": "399667",
+    "class_id": 0
+  },
+  "IDX:399668": {
+    "market_id": 1,
+    "name_id": 6452,
+    "name": "创业板V",
+    "code": "399668",
+    "class_id": 1795
+  },
+  "IDX:399669": {
+    "market_id": 1,
+    "name_id": 6453,
+    "name": "深证农业",
+    "code": "399669",
+    "class_id": 1881
+  },
+  "IDX:399670": {
+    "market_id": 1,
+    "name_id": 6454,
+    "name": "深周期50",
+    "code": "399670",
+    "class_id": 1893
+  },
+  "IDX:399671": {
+    "market_id": 1,
+    "name_id": 6455,
+    "name": "深防御50",
+    "code": "399671",
+    "class_id": 1840
+  },
+  "IDX:399672": {
+    "market_id": 1,
+    "name_id": 6456,
+    "name": "深红利50",
+    "code": "399672",
+    "class_id": 1841
+  },
+  "IDX:399673": {
+    "market_id": 1,
+    "name_id": 6457,
+    "name": "创业板50",
+    "code": "399673",
+    "class_id": 1791
+  },
+  "IDX:399674": {
+    "market_id": 1,
+    "name_id": 6458,
+    "name": "深A医药",
+    "code": "399674",
+    "class_id": 1825
+  },
+  "IDX:399675": {
+    "market_id": 1,
+    "name_id": 6459,
+    "name": "深互联网",
+    "code": "399675",
+    "class_id": 1843
+  },
+  "IDX:399676": {
+    "market_id": 1,
+    "name_id": 6460,
+    "name": "深医药EW",
+    "code": "399676",
+    "class_id": 1848
+  },
+  "IDX:399677": {
+    "market_id": 1,
+    "name_id": 6461,
+    "name": "深互联EW",
+    "code": "399677",
+    "class_id": 1842
+  },
+  "IDX:399678": {
+    "market_id": 1,
+    "name_id": 6462,
+    "name": "深次新股",
+    "code": "399678",
+    "class_id": 1839
+  },
+  "IDX:399679": {
+    "market_id": 1,
+    "name_id": 6463,
+    "name": "深证200R",
+    "code": "399679",
+    "class_id": 1852
+  },
+  "IDX:399680": {
+    "market_id": 1,
+    "name_id": 6464,
+    "name": "深成能源",
+    "code": "399680",
+    "class_id": 1832
+  },
+  "IDX:399681": {
+    "market_id": 1,
+    "name_id": 6465,
+    "name": "深成材料",
+    "code": "399681",
+    "class_id": 1826
+  },
+  "IDX:399682": {
+    "market_id": 1,
+    "name_id": 6466,
+    "name": "深成工业",
+    "code": "399682",
+    "class_id": 1828
+  },
+  "IDX:399683": {
+    "market_id": 1,
+    "name_id": 6467,
+    "name": "深成可选",
+    "code": "399683",
+    "class_id": 1831
+  },
+  "IDX:399684": {
+    "market_id": 1,
+    "name_id": 6468,
+    "name": "深成消费",
+    "code": "399684",
+    "class_id": 1833
+  },
+  "IDX:399685": {
+    "market_id": 1,
+    "name_id": 6469,
+    "name": "深成医药",
+    "code": "399685",
+    "class_id": 1835
+  },
+  "IDX:399686": {
+    "market_id": 1,
+    "name_id": 6470,
+    "name": "深成金融",
+    "code": "399686",
+    "class_id": 1830
+  },
+  "IDX:399687": {
+    "market_id": 1,
+    "name_id": 6471,
+    "name": "深成信息",
+    "code": "399687",
+    "class_id": 1834
+  },
+  "IDX:399688": {
+    "market_id": 1,
+    "name_id": 6472,
+    "name": "深成电信",
+    "code": "399688",
+    "class_id": 1827
+  },
+  "IDX:399689": {
+    "market_id": 1,
+    "name_id": 6473,
+    "name": "深成公用",
+    "code": "399689",
+    "class_id": 1829
+  },
+  "IDX:399692": {
+    "market_id": 1,
+    "name_id": 6476,
+    "name": "创业低波",
+    "code": "399692",
+    "class_id": 1799
+  },
+  "IDX:399693": {
+    "market_id": 1,
+    "name_id": 6477,
+    "name": "安防产业",
+    "code": "399693",
+    "class_id": 1776
+  },
+  "IDX:399694": {
+    "market_id": 1,
+    "name_id": 6478,
+    "name": "创业高贝",
+    "code": "399694",
+    "class_id": 1800
+  },
+  "IDX:399695": {
+    "market_id": 1,
+    "name_id": 6479,
+    "name": "深证节能",
+    "code": "399695",
+    "class_id": 1874
+  },
+  "IDX:399696": {
+    "market_id": 1,
+    "name_id": 6480,
+    "name": "深证创投",
+    "code": "399696",
+    "class_id": 1861
+  },
+  "IDX:399697": {
+    "market_id": 1,
+    "name_id": 6481,
+    "name": "中关村60",
+    "code": "399697",
+    "class_id": 1917
+  },
+  "IDX:399698": {
+    "market_id": 1,
+    "name_id": 6482,
+    "name": "优势成长",
+    "code": "399698",
+    "class_id": 1903
+  },
+  "IDX:399699": {
+    "market_id": 1,
+    "name_id": 6483,
+    "name": "金融科技",
+    "code": "399699",
+    "class_id": 1550
+  },
+  "IDX:399701": {
+    "market_id": 1,
+    "name_id": 6485,
+    "name": "深证F60",
+    "code": "399701",
+    "class_id": 2199
+  },
+  "IDX:399702": {
+    "market_id": 1,
+    "name_id": 6486,
+    "name": "深证F120",
+    "code": "399702",
+    "class_id": 2197
+  },
+  "IDX:399703": {
+    "market_id": 1,
+    "name_id": 6487,
+    "name": "深证F200",
+    "code": "399703",
+    "class_id": 2198
+  },
+  "IDX:399704": {
+    "market_id": 1,
+    "name_id": 6488,
+    "name": "深证上游",
+    "code": "399704",
+    "class_id": 2200
+  },
+  "IDX:399705": {
+    "market_id": 1,
+    "name_id": 6489,
+    "name": "深证中游",
+    "code": "399705",
+    "class_id": 2202
+  },
+  "IDX:399706": {
+    "market_id": 1,
+    "name_id": 6490,
+    "name": "深证下游",
+    "code": "399706",
+    "class_id": 2201
+  },
+  "IDX:399707": {
+    "market_id": 1,
+    "name_id": 6491,
+    "name": "CSSW证券",
+    "code": "399707",
+    "class_id": 1448
+  },
+  "IDX:399802": {
+    "market_id": 1,
+    "name_id": 6586,
+    "name": "500深市",
+    "code": "399802",
+    "class_id": 1765
+  },
+  "IDX:399803": {
+    "market_id": 1,
+    "name_id": 6587,
+    "name": "工业4.0",
+    "code": "399803",
+    "class_id": 1483
+  },
+  "IDX:399804": {
+    "market_id": 1,
+    "name_id": 6588,
+    "name": "中证体育",
+    "code": "399804",
+    "class_id": 1743
+  },
+  "IDX:399805": {
+    "market_id": 1,
+    "name_id": 6589,
+    "name": "互联金融",
+    "code": "399805",
+    "class_id": 1531
+  },
+  "IDX:399806": {
+    "market_id": 1,
+    "name_id": 6590,
+    "name": "环境治理",
+    "code": "399806",
+    "class_id": 1540
+  },
+  "IDX:399807": {
+    "market_id": 1,
+    "name_id": 6591,
+    "name": "高铁产业",
+    "code": "399807",
+    "class_id": 1482
+  },
+  "IDX:399808": {
+    "market_id": 1,
+    "name_id": 6592,
+    "name": "中证新能",
+    "code": "399808",
+    "class_id": 1745
+  },
+  "IDX:399809": {
+    "market_id": 1,
+    "name_id": 6593,
+    "name": "保险主题",
+    "code": "399809",
+    "class_id": 1458
+  },
+  "IDX:399810": {
+    "market_id": 1,
+    "name_id": 6594,
+    "name": "CSSW传媒",
+    "code": "399810",
+    "class_id": 1445
+  },
+  "IDX:399811": {
+    "market_id": 1,
+    "name_id": 6595,
+    "name": "CSSW电子",
+    "code": "399811",
+    "class_id": 1446
+  },
+  "IDX:399812": {
+    "market_id": 1,
+    "name_id": 6596,
+    "name": "养老产业",
+    "code": "399812",
+    "class_id": 1692
+  },
+  "IDX:399813": {
+    "market_id": 1,
+    "name_id": 6597,
+    "name": "中证国安",
+    "code": "399813",
+    "class_id": 1731
+  },
+  "IDX:399814": {
+    "market_id": 1,
+    "name_id": 6598,
+    "name": "大农业",
+    "code": "399814",
+    "class_id": 1467
+  },
+  "IDX:399269": {
+    "market_id": 1,
+    "name_id": 6602,
+    "name": "创质量",
+    "code": "399269",
+    "class_id": 1806
+  },
+  "IDX:399901": {
+    "market_id": 1,
+    "name_id": 6685,
+    "name": "小康指数",
+    "code": "399901",
+    "class_id": 0
+  },
+  "IDX:399905": {
+    "market_id": 1,
+    "name_id": 6689,
+    "name": "中证 500",
+    "code": "399905",
+    "class_id": 0
+  },
+  "IDX:399928": {
+    "market_id": 1,
+    "name_id": 6712,
+    "name": "中证能源",
+    "code": "399928",
+    "class_id": 0
+  },
+  "IDX:399932": {
+    "market_id": 1,
+    "name_id": 6716,
+    "name": "中证消费",
+    "code": "399932",
+    "class_id": 0
+  },
+  "IDX:399933": {
+    "market_id": 1,
+    "name_id": 6717,
+    "name": "中证医药",
+    "code": "399933",
+    "class_id": 0
+  },
+  "IDX:399934": {
+    "market_id": 1,
+    "name_id": 6718,
+    "name": "中证金融",
+    "code": "399934",
+    "class_id": 0
+  },
+  "IDX:399935": {
+    "market_id": 1,
+    "name_id": 6719,
+    "name": "中证信息",
+    "code": "399935",
+    "class_id": 1747
+  },
+  "IDX:399959": {
+    "market_id": 1,
+    "name_id": 6743,
+    "name": "军工指数",
+    "code": "399959",
+    "class_id": 1555
+  },
+  "IDX:399965": {
+    "market_id": 1,
+    "name_id": 6749,
+    "name": "800地产",
+    "code": "399965",
+    "class_id": 1428
+  },
+  "IDX:399966": {
+    "market_id": 1,
+    "name_id": 6750,
+    "name": "800非银",
+    "code": "399966",
+    "class_id": 1441
+  },
+  "IDX:399967": {
+    "market_id": 1,
+    "name_id": 6751,
+    "name": "中证军工",
+    "code": "399967",
+    "class_id": 1737
+  },
+  "IDX:399970": {
+    "market_id": 1,
+    "name_id": 6754,
+    "name": "移动互联",
+    "code": "399970",
+    "class_id": 1698
+  },
+  "IDX:399971": {
+    "market_id": 1,
+    "name_id": 6755,
+    "name": "中证传媒",
+    "code": "399971",
+    "class_id": 1729
+  },
+  "IDX:399972": {
+    "market_id": 1,
+    "name_id": 6756,
+    "name": "300深市",
+    "code": "399972",
+    "class_id": 1764
+  },
+  "IDX:399973": {
+    "market_id": 1,
+    "name_id": 6757,
+    "name": "中证国防",
+    "code": "399973",
+    "class_id": 1732
+  },
+  "IDX:399974": {
+    "market_id": 1,
+    "name_id": 6758,
+    "name": "国企改革",
+    "code": "399974",
+    "class_id": 1490
+  },
+  "IDX:399975": {
+    "market_id": 1,
+    "name_id": 6759,
+    "name": "证券公司",
+    "code": "399975",
+    "class_id": 1709
+  },
+  "IDX:399976": {
+    "market_id": 1,
+    "name_id": 6760,
+    "name": "CS新能车",
+    "code": "399976",
+    "class_id": 1452
+  },
+  "IDX:399982": {
+    "market_id": 1,
+    "name_id": 6766,
+    "name": "500等权",
+    "code": "399982",
+    "class_id": 0
+  },
+  "IDX:399983": {
+    "market_id": 1,
+    "name_id": 6767,
+    "name": "地产等权",
+    "code": "399983",
+    "class_id": 1475
+  },
+  "IDX:399986": {
+    "market_id": 1,
+    "name_id": 6770,
+    "name": "中证银行",
+    "code": "399986",
+    "class_id": 1750
+  },
+  "IDX:399987": {
+    "market_id": 1,
+    "name_id": 6771,
+    "name": "中证酒",
+    "code": "399987",
+    "class_id": 1736
+  },
+  "IDX:399989": {
+    "market_id": 1,
+    "name_id": 6773,
+    "name": "中证医疗",
+    "code": "399989",
+    "class_id": 1749
+  },
+  "IDX:399990": {
+    "market_id": 1,
+    "name_id": 6774,
+    "name": "煤炭等权",
+    "code": "399990",
+    "class_id": 1570
+  },
+  "IDX:399991": {
+    "market_id": 1,
+    "name_id": 6775,
+    "name": "一带一路",
+    "code": "399991",
+    "class_id": 1693
+  },
+  "IDX:399992": {
+    "market_id": 1,
+    "name_id": 6776,
+    "name": "CSWD并购",
+    "code": "399992",
+    "class_id": 1449
+  },
+  "IDX:399993": {
+    "market_id": 1,
+    "name_id": 6777,
+    "name": "CSWD生科",
+    "code": "399993",
+    "class_id": 1450
+  },
+  "IDX:399994": {
+    "market_id": 1,
+    "name_id": 6778,
+    "name": "信息安全",
+    "code": "399994",
+    "class_id": 1679
+  },
+  "IDX:399995": {
+    "market_id": 1,
+    "name_id": 6779,
+    "name": "基建工程",
+    "code": "399995",
+    "class_id": 1545
+  },
+  "IDX:399996": {
+    "market_id": 1,
+    "name_id": 6780,
+    "name": "智能家居",
+    "code": "399996",
+    "class_id": 1712
+  },
+  "IDX:399997": {
+    "market_id": 1,
+    "name_id": 6781,
+    "name": "中证白酒",
+    "code": "399997",
+    "class_id": 1727
+  },
+  "IDX:399998": {
+    "market_id": 1,
+    "name_id": 6782,
+    "name": "中证煤炭",
+    "code": "399998",
+    "class_id": 1738
+  },
+  "IDX:399274": {
+    "market_id": 1,
+    "name_id": 7490,
+    "name": "深新基建",
+    "code": "399274",
+    "class_id": 1846
+  },
+  "IDX:399262": {
+    "market_id": 1,
+    "name_id": 7500,
+    "name": "数字经济",
+    "code": "399262",
+    "class_id": 1895
+  },
+  "IDX:399263": {
+    "market_id": 1,
+    "name_id": 7504,
+    "name": "创业数字",
+    "code": "399263",
+    "class_id": 1802
+  },
+  "IDX:399264": {
+    "market_id": 1,
+    "name_id": 7508,
+    "name": "创业软件",
+    "code": "399264",
+    "class_id": 2410
+  },
+  "IDX:399265": {
+    "market_id": 1,
+    "name_id": 7511,
+    "name": "创新药械",
+    "code": "399265",
+    "class_id": 1788
+  },
+  "IDX:399266": {
+    "market_id": 1,
+    "name_id": 7513,
+    "name": "创新能源",
+    "code": "399266",
+    "class_id": 1787
+  },
+  "IDX:399258": {
+    "market_id": 1,
+    "name_id": 7516,
+    "name": "绿色低碳",
+    "code": "399258",
+    "class_id": 2195
+  },
+  "IDX:399259": {
+    "market_id": 1,
+    "name_id": 7521,
+    "name": "创业低碳",
+    "code": "399259",
+    "class_id": 2191
+  },
+  "IDX:399260": {
+    "market_id": 1,
+    "name_id": 7523,
+    "name": "先进制造",
+    "code": "399260",
+    "class_id": 2204
+  },
+  "IDX:399261": {
+    "market_id": 1,
+    "name_id": 7528,
+    "name": "创业制造",
+    "code": "399261",
+    "class_id": 2193
+  },
+  "IDX:399852": {
+    "market_id": 1,
+    "name_id": 7531,
+    "name": "中证1000",
+    "code": "399852",
+    "class_id": 0
+  },
+  "IDX:399850": {
+    "market_id": 1,
+    "name_id": 7533,
+    "name": "深证50",
+    "code": "399850",
+    "class_id": 2196
+  },
+  "IDX:399750": {
+    "market_id": 1,
+    "name_id": 7535,
+    "name": "深主板50",
+    "code": "399750",
+    "class_id": 2203
+  },
+  "IDX:980022": {
+    "market_id": 1,
+    "name_id": 9427,
+    "name": "CNIROBOT",
+    "code": "980022",
+    "class_id": 2413
+  },
+  "IDX:980027": {
+    "market_id": 1,
+    "name_id": 9428,
+    "name": "CNINEB",
+    "code": "980027",
+    "class_id": 2378
+  },
+  "IDX:980035": {
+    "market_id": 1,
+    "name_id": 9429,
+    "name": "化肥农药",
+    "code": "980035",
+    "class_id": 2379
+  },
+  "IDX:980076": {
+    "market_id": 1,
+    "name_id": 9430,
+    "name": "通用航空",
+    "code": "980076",
+    "class_id": 0
+  },
+  "IDX:980092": {
+    "market_id": 1,
+    "name_id": 9431,
+    "name": "CNIFCF",
+    "code": "980092",
+    "class_id": 2375
+  },
+  "IDX:399267": {
+    "market_id": 1,
+    "name_id": 10158,
+    "name": "专精特新",
+    "code": "399267",
+    "class_id": 2472
+  },
+  "IDX:399268": {
+    "market_id": 1,
+    "name_id": 10159,
+    "name": "深小巨人",
+    "code": "399268",
+    "class_id": 2471
+  },
+  "IDX:970070": {
+    "market_id": 1,
+    "name_id": 52597,
+    "name": "CNTAI50",
+    "code": "970070",
+    "class_id": 2377
+  },
+  "IDX:399295": {
+    "market_id": 1,
+    "name_id": 63496,
+    "name": "创价值",
+    "code": "399295",
+    "class_id": 1783
+  },
+  "IDX:399296": {
+    "market_id": 1,
+    "name_id": 63497,
+    "name": "创成长",
+    "code": "399296",
+    "class_id": 1782
+  },
+  "IDX:980015": {
+    "market_id": 1,
+    "name_id": 64270,
+    "name": "疫苗生科",
+    "code": "980015",
+    "class_id": 1699
+  },
+  "IDX:980016": {
+    "market_id": 1,
+    "name_id": 64271,
+    "name": "医疗健康",
+    "code": "980016",
+    "class_id": 2291
+  },
+  "IDX:980028": {
+    "market_id": 1,
+    "name_id": 64272,
+    "name": "龙头家电",
+    "code": "980028",
+    "class_id": 1567
+  },
+  "IDX:980030": {
+    "market_id": 1,
+    "name_id": 64273,
+    "name": "消费电子",
+    "code": "980030",
+    "class_id": 0
+  },
+  "IDX:980032": {
+    "market_id": 1,
+    "name_id": 64274,
+    "name": "新能电池",
+    "code": "980032",
+    "class_id": 1672
+  },
+  "IDX:801011": {
+    "market_id": 12,
+    "name_id": 29,
+    "name": "林业Ⅱ",
+    "code": "801011",
+    "class_id": 691
+  },
+  "IDX:801012": {
+    "market_id": 12,
+    "name_id": 30,
+    "name": "农产品加工",
+    "code": "801012",
+    "class_id": 649
+  },
+  "IDX:801014": {
+    "market_id": 12,
+    "name_id": 32,
+    "name": "饲料",
+    "code": "801014",
+    "class_id": 636
+  },
+  "IDX:801015": {
+    "market_id": 12,
+    "name_id": 33,
+    "name": "渔业",
+    "code": "801015",
+    "class_id": 699
+  },
+  "IDX:801016": {
+    "market_id": 12,
+    "name_id": 34,
+    "name": "种植业",
+    "code": "801016",
+    "class_id": 678
+  },
+  "IDX:801017": {
+    "market_id": 12,
+    "name_id": 35,
+    "name": "养殖业",
+    "code": "801017",
+    "class_id": 661
+  },
+  "IDX:801018": {
+    "market_id": 12,
+    "name_id": 36,
+    "name": "动物保健Ⅱ",
+    "code": "801018",
+    "class_id": 721
+  },
+  "IDX:801032": {
+    "market_id": 12,
+    "name_id": 41,
+    "name": "化学纤维",
+    "code": "801032",
+    "class_id": 651
+  },
+  "IDX:801033": {
+    "market_id": 12,
+    "name_id": 42,
+    "name": "化学原料",
+    "code": "801033",
+    "class_id": 631
+  },
+  "IDX:801034": {
+    "market_id": 12,
+    "name_id": 43,
+    "name": "化学制品",
+    "code": "801034",
+    "class_id": 731
+  },
+  "IDX:801036": {
+    "market_id": 12,
+    "name_id": 45,
+    "name": "塑料",
+    "code": "801036",
+    "class_id": 702
+  },
+  "IDX:801037": {
+    "market_id": 12,
+    "name_id": 46,
+    "name": "橡胶",
+    "code": "801037",
+    "class_id": 660
+  },
+  "IDX:801051": {
+    "market_id": 12,
+    "name_id": 48,
+    "name": "金属新材料",
+    "code": "801051",
+    "class_id": 656
+  },
+  "IDX:801053": {
+    "market_id": 12,
+    "name_id": 49,
+    "name": "贵金属",
+    "code": "801053",
+    "class_id": 680
+  },
+  "IDX:801054": {
+    "market_id": 12,
+    "name_id": 50,
+    "name": "小金属",
+    "code": "801054",
+    "class_id": 713
+  },
+  "IDX:801055": {
+    "market_id": 12,
+    "name_id": 51,
+    "name": "工业金属",
+    "code": "801055",
+    "class_id": 669
+  },
+  "IDX:801072": {
+    "market_id": 12,
+    "name_id": 52,
+    "name": "通用设备",
+    "code": "801072",
+    "class_id": 710
+  },
+  "IDX:801074": {
+    "market_id": 12,
+    "name_id": 54,
+    "name": "专用设备",
+    "code": "801074",
+    "class_id": 728
+  },
+  "IDX:801076": {
+    "market_id": 12,
+    "name_id": 56,
+    "name": "轨交设备Ⅱ",
+    "code": "801076",
+    "class_id": 663
+  },
+  "IDX:801081": {
+    "market_id": 12,
+    "name_id": 57,
+    "name": "半导体",
+    "code": "801081",
+    "class_id": 730
+  },
+  "IDX:801082": {
+    "market_id": 12,
+    "name_id": 58,
+    "name": "其他电子Ⅱ",
+    "code": "801082",
+    "class_id": 727
+  },
+  "IDX:801083": {
+    "market_id": 12,
+    "name_id": 59,
+    "name": "元件",
+    "code": "801083",
+    "class_id": 647
+  },
+  "IDX:801084": {
+    "market_id": 12,
+    "name_id": 60,
+    "name": "光学光电子",
+    "code": "801084",
+    "class_id": 690
+  },
+  "IDX:801085": {
+    "market_id": 12,
+    "name_id": 61,
+    "name": "消费电子",
+    "code": "801085",
+    "class_id": 707
+  },
+  "IDX:801092": {
+    "market_id": 12,
+    "name_id": 62,
+    "name": "汽车服务",
+    "code": "801092",
+    "class_id": 724
+  },
+  "IDX:801093": {
+    "market_id": 12,
+    "name_id": 63,
+    "name": "汽车零部件",
+    "code": "801093",
+    "class_id": 709
+  },
+  "IDX:801101": {
+    "market_id": 12,
+    "name_id": 65,
+    "name": "计算机设备",
+    "code": "801101",
+    "class_id": 645
+  },
+  "IDX:801102": {
+    "market_id": 12,
+    "name_id": 66,
+    "name": "通信设备",
+    "code": "801102",
+    "class_id": 652
+  },
+  "IDX:801111": {
+    "market_id": 12,
+    "name_id": 67,
+    "name": "白色家电",
+    "code": "801111",
+    "class_id": 708
+  },
+  "IDX:801112": {
+    "market_id": 12,
+    "name_id": 68,
+    "name": "黑色家电",
+    "code": "801112",
+    "class_id": 644
+  },
+  "IDX:801124": {
+    "market_id": 12,
+    "name_id": 70,
+    "name": "食品加工",
+    "code": "801124",
+    "class_id": 723
+  },
+  "IDX:801131": {
+    "market_id": 12,
+    "name_id": 71,
+    "name": "纺织制造",
+    "code": "801131",
+    "class_id": 694
+  },
+  "IDX:801132": {
+    "market_id": 12,
+    "name_id": 72,
+    "name": "服装家纺",
+    "code": "801132",
+    "class_id": 697
+  },
+  "IDX:801141": {
+    "market_id": 12,
+    "name_id": 73,
+    "name": "包装印刷",
+    "code": "801141",
+    "class_id": 684
+  },
+  "IDX:801142": {
+    "market_id": 12,
+    "name_id": 74,
+    "name": "家居用品",
+    "code": "801142",
+    "class_id": 687
+  },
+  "IDX:801143": {
+    "market_id": 12,
+    "name_id": 75,
+    "name": "造纸",
+    "code": "801143",
+    "class_id": 726
+  },
+  "IDX:801151": {
+    "market_id": 12,
+    "name_id": 77,
+    "name": "化学制药",
+    "code": "801151",
+    "class_id": 688
+  },
+  "IDX:801152": {
+    "market_id": 12,
+    "name_id": 78,
+    "name": "生物制品",
+    "code": "801152",
+    "class_id": 643
+  },
+  "IDX:801153": {
+    "market_id": 12,
+    "name_id": 79,
+    "name": "医疗器械",
+    "code": "801153",
+    "class_id": 638
+  },
+  "IDX:801154": {
+    "market_id": 12,
+    "name_id": 80,
+    "name": "医药商业",
+    "code": "801154",
+    "class_id": 686
+  },
+  "IDX:801155": {
+    "market_id": 12,
+    "name_id": 81,
+    "name": "中药Ⅱ",
+    "code": "801155",
+    "class_id": 672
+  },
+  "IDX:801156": {
+    "market_id": 12,
+    "name_id": 82,
+    "name": "医疗服务",
+    "code": "801156",
+    "class_id": 659
+  },
+  "IDX:801161": {
+    "market_id": 12,
+    "name_id": 83,
+    "name": "电力",
+    "code": "801161",
+    "class_id": 719
+  },
+  "IDX:801163": {
+    "market_id": 12,
+    "name_id": 85,
+    "name": "燃气Ⅱ",
+    "code": "801163",
+    "class_id": 701
+  },
+  "IDX:801178": {
+    "market_id": 12,
+    "name_id": 94,
+    "name": "物流",
+    "code": "801178",
+    "class_id": 673
+  },
+  "IDX:801181": {
+    "market_id": 12,
+    "name_id": 95,
+    "name": "房地产开发",
+    "code": "801181",
+    "class_id": 679
+  },
+  "IDX:801191": {
+    "market_id": 12,
+    "name_id": 97,
+    "name": "多元金融",
+    "code": "801191",
+    "class_id": 637
+  },
+  "IDX:801193": {
+    "market_id": 12,
+    "name_id": 99,
+    "name": "证券Ⅱ",
+    "code": "801193",
+    "class_id": 635
+  },
+  "IDX:801194": {
+    "market_id": 12,
+    "name_id": 100,
+    "name": "保险Ⅱ",
+    "code": "801194",
+    "class_id": 639
+  },
+  "IDX:801202": {
+    "market_id": 12,
+    "name_id": 101,
+    "name": "贸易Ⅱ",
+    "code": "801202",
+    "class_id": 703
+  },
+  "IDX:801203": {
+    "market_id": 12,
+    "name_id": 102,
+    "name": "一般零售",
+    "code": "801203",
+    "class_id": 671
+  },
+  "IDX:801204": {
+    "market_id": 12,
+    "name_id": 103,
+    "name": "专业连锁Ⅱ",
+    "code": "801204",
+    "class_id": 718
+  },
+  "IDX:801223": {
+    "market_id": 12,
+    "name_id": 111,
+    "name": "通信服务",
+    "code": "801223",
+    "class_id": 716
+  },
+  "IDX:801231": {
+    "market_id": 12,
+    "name_id": 112,
+    "name": "综合Ⅱ",
+    "code": "801231",
+    "class_id": 685
+  },
+  "IDX:801711": {
+    "market_id": 12,
+    "name_id": 113,
+    "name": "水泥",
+    "code": "801711",
+    "class_id": 662
+  },
+  "IDX:801712": {
+    "market_id": 12,
+    "name_id": 114,
+    "name": "玻璃玻纤",
+    "code": "801712",
+    "class_id": 668
+  },
+  "IDX:801713": {
+    "market_id": 12,
+    "name_id": 115,
+    "name": "装修建材",
+    "code": "801713",
+    "class_id": 681
+  },
+  "IDX:801721": {
+    "market_id": 12,
+    "name_id": 116,
+    "name": "房屋建设Ⅱ",
+    "code": "801721",
+    "class_id": 676
+  },
+  "IDX:801722": {
+    "market_id": 12,
+    "name_id": 117,
+    "name": "装修装饰Ⅱ",
+    "code": "801722",
+    "class_id": 729
+  },
+  "IDX:801723": {
+    "market_id": 12,
+    "name_id": 118,
+    "name": "基础建设",
+    "code": "801723",
+    "class_id": 657
+  },
+  "IDX:801724": {
+    "market_id": 12,
+    "name_id": 119,
+    "name": "专业工程",
+    "code": "801724",
+    "class_id": 704
+  },
+  "IDX:801731": {
+    "market_id": 12,
+    "name_id": 121,
+    "name": "电机Ⅱ",
+    "code": "801731",
+    "class_id": 734
+  },
+  "IDX:801733": {
+    "market_id": 12,
+    "name_id": 123,
+    "name": "其他电源设备Ⅱ",
+    "code": "801733",
+    "class_id": 683
+  },
+  "IDX:801741": {
+    "market_id": 12,
+    "name_id": 125,
+    "name": "航天装备Ⅱ",
+    "code": "801741",
+    "class_id": 714
+  },
+  "IDX:801742": {
+    "market_id": 12,
+    "name_id": 126,
+    "name": "航空装备Ⅱ",
+    "code": "801742",
+    "class_id": 666
+  },
+  "IDX:801743": {
+    "market_id": 12,
+    "name_id": 127,
+    "name": "地面兵装Ⅱ",
+    "code": "801743",
+    "class_id": 634
+  },
+  "IDX:801744": {
+    "market_id": 12,
+    "name_id": 128,
+    "name": "航海装备Ⅱ",
+    "code": "801744",
+    "class_id": 733
+  },
+  "IDX:801881": {
+    "market_id": 12,
+    "name_id": 132,
+    "name": "摩托车及其他",
+    "code": "801881",
+    "class_id": 640
+  },
+  "IDX:801019": {
+    "market_id": 12,
+    "name_id": 137,
+    "name": "农业综合Ⅱ",
+    "code": "801019",
+    "class_id": 695
+  },
+  "IDX:801038": {
+    "market_id": 12,
+    "name_id": 138,
+    "name": "农化制品",
+    "code": "801038",
+    "class_id": 906
+  },
+  "IDX:801039": {
+    "market_id": 12,
+    "name_id": 139,
+    "name": "非金属材料Ⅱ",
+    "code": "801039",
+    "class_id": 911
+  },
+  "IDX:801043": {
+    "market_id": 12,
+    "name_id": 140,
+    "name": "冶钢原料",
+    "code": "801043",
+    "class_id": 908
+  },
+  "IDX:801044": {
+    "market_id": 12,
+    "name_id": 141,
+    "name": "普钢",
+    "code": "801044",
+    "class_id": 879
+  },
+  "IDX:801045": {
+    "market_id": 12,
+    "name_id": 142,
+    "name": "特钢Ⅱ",
+    "code": "801045",
+    "class_id": 900
+  },
+  "IDX:801056": {
+    "market_id": 12,
+    "name_id": 143,
+    "name": "能源金属",
+    "code": "801056",
+    "class_id": 895
+  },
+  "IDX:801077": {
+    "market_id": 12,
+    "name_id": 144,
+    "name": "工程机械",
+    "code": "801077",
+    "class_id": 904
+  },
+  "IDX:801078": {
+    "market_id": 12,
+    "name_id": 145,
+    "name": "自动化设备",
+    "code": "801078",
+    "class_id": 868
+  },
+  "IDX:801086": {
+    "market_id": 12,
+    "name_id": 146,
+    "name": "电子化学品Ⅱ",
+    "code": "801086",
+    "class_id": 881
+  },
+  "IDX:801095": {
+    "market_id": 12,
+    "name_id": 147,
+    "name": "乘用车",
+    "code": "801095",
+    "class_id": 893
+  },
+  "IDX:801096": {
+    "market_id": 12,
+    "name_id": 148,
+    "name": "商用车",
+    "code": "801096",
+    "class_id": 874
+  },
+  "IDX:801103": {
+    "market_id": 12,
+    "name_id": 149,
+    "name": "IT服务Ⅱ",
+    "code": "801103",
+    "class_id": 901
+  },
+  "IDX:801104": {
+    "market_id": 12,
+    "name_id": 150,
+    "name": "软件开发",
+    "code": "801104",
+    "class_id": 862
+  },
+  "IDX:801113": {
+    "market_id": 12,
+    "name_id": 151,
+    "name": "小家电",
+    "code": "801113",
+    "class_id": 892
+  },
+  "IDX:801114": {
+    "market_id": 12,
+    "name_id": 152,
+    "name": "厨卫电器",
+    "code": "801114",
+    "class_id": 912
+  },
+  "IDX:801115": {
+    "market_id": 12,
+    "name_id": 153,
+    "name": "照明设备Ⅱ",
+    "code": "801115",
+    "class_id": 880
+  },
+  "IDX:801116": {
+    "market_id": 12,
+    "name_id": 154,
+    "name": "家电零部件Ⅱ",
+    "code": "801116",
+    "class_id": 854
+  },
+  "IDX:801117": {
+    "market_id": 12,
+    "name_id": 155,
+    "name": "其他家电Ⅱ",
+    "code": "801117",
+    "class_id": 902
+  },
+  "IDX:801125": {
+    "market_id": 12,
+    "name_id": 156,
+    "name": "白酒Ⅱ",
+    "code": "801125",
+    "class_id": 903
+  },
+  "IDX:801126": {
+    "market_id": 12,
+    "name_id": 157,
+    "name": "非白酒",
+    "code": "801126",
+    "class_id": 894
+  },
+  "IDX:801127": {
+    "market_id": 12,
+    "name_id": 158,
+    "name": "饮料乳品",
+    "code": "801127",
+    "class_id": 899
+  },
+  "IDX:801128": {
+    "market_id": 12,
+    "name_id": 159,
+    "name": "休闲食品",
+    "code": "801128",
+    "class_id": 871
+  },
+  "IDX:801129": {
+    "market_id": 12,
+    "name_id": 160,
+    "name": "调味发酵品Ⅱ",
+    "code": "801129",
+    "class_id": 851
+  },
+  "IDX:801133": {
+    "market_id": 12,
+    "name_id": 161,
+    "name": "饰品",
+    "code": "801133",
+    "class_id": 909
+  },
+  "IDX:801145": {
+    "market_id": 12,
+    "name_id": 162,
+    "name": "文娱用品",
+    "code": "801145",
+    "class_id": 896
+  },
+  "IDX:801179": {
+    "market_id": 12,
+    "name_id": 163,
+    "name": "铁路公路",
+    "code": "801179",
+    "class_id": 867
+  },
+  "IDX:801183": {
+    "market_id": 12,
+    "name_id": 164,
+    "name": "房地产服务",
+    "code": "801183",
+    "class_id": 855
+  },
+  "IDX:801206": {
+    "market_id": 12,
+    "name_id": 165,
+    "name": "互联网电商",
+    "code": "801206",
+    "class_id": 885
+  },
+  "IDX:801207": {
+    "market_id": 12,
+    "name_id": 166,
+    "name": "旅游零售Ⅱ",
+    "code": "801207",
+    "class_id": 886
+  },
+  "IDX:801216": {
+    "market_id": 12,
+    "name_id": 167,
+    "name": "体育Ⅱ",
+    "code": "801216",
+    "class_id": 910
+  },
+  "IDX:801217": {
+    "market_id": 12,
+    "name_id": 168,
+    "name": "本地生活服务Ⅱ",
+    "code": "801217",
+    "class_id": 914
+  },
+  "IDX:801218": {
+    "market_id": 12,
+    "name_id": 169,
+    "name": "专业服务",
+    "code": "801218",
+    "class_id": 872
+  },
+  "IDX:801219": {
+    "market_id": 12,
+    "name_id": 170,
+    "name": "酒店餐饮",
+    "code": "801219",
+    "class_id": 875
+  },
+  "IDX:801726": {
+    "market_id": 12,
+    "name_id": 171,
+    "name": "工程咨询服务Ⅱ",
+    "code": "801726",
+    "class_id": 877
+  },
+  "IDX:801735": {
+    "market_id": 12,
+    "name_id": 172,
+    "name": "光伏设备",
+    "code": "801735",
+    "class_id": 898
+  },
+  "IDX:801736": {
+    "market_id": 12,
+    "name_id": 173,
+    "name": "风电设备",
+    "code": "801736",
+    "class_id": 888
+  },
+  "IDX:801737": {
+    "market_id": 12,
+    "name_id": 174,
+    "name": "电池",
+    "code": "801737",
+    "class_id": 883
+  },
+  "IDX:801738": {
+    "market_id": 12,
+    "name_id": 175,
+    "name": "电网设备",
+    "code": "801738",
+    "class_id": 891
+  },
+  "IDX:801745": {
+    "market_id": 12,
+    "name_id": 176,
+    "name": "军工电子Ⅱ",
+    "code": "801745",
+    "class_id": 857
+  },
+  "IDX:801764": {
+    "market_id": 12,
+    "name_id": 177,
+    "name": "游戏Ⅱ",
+    "code": "801764",
+    "class_id": 860
+  },
+  "IDX:801765": {
+    "market_id": 12,
+    "name_id": 178,
+    "name": "广告营销",
+    "code": "801765",
+    "class_id": 863
+  },
+  "IDX:801766": {
+    "market_id": 12,
+    "name_id": 179,
+    "name": "影视院线",
+    "code": "801766",
+    "class_id": 870
+  },
+  "IDX:801767": {
+    "market_id": 12,
+    "name_id": 180,
+    "name": "数字媒体",
+    "code": "801767",
+    "class_id": 853
+  },
+  "IDX:801768": {
+    "market_id": 12,
+    "name_id": 181,
+    "name": "社交Ⅱ",
+    "code": "801768",
+    "class_id": 915
+  },
+  "IDX:801769": {
+    "market_id": 12,
+    "name_id": 182,
+    "name": "出版",
+    "code": "801769",
+    "class_id": 897
+  },
+  "IDX:801782": {
+    "market_id": 12,
+    "name_id": 183,
+    "name": "国有大型银行Ⅱ",
+    "code": "801782",
+    "class_id": 889
+  },
+  "IDX:801783": {
+    "market_id": 12,
+    "name_id": 184,
+    "name": "股份制银行Ⅱ",
+    "code": "801783",
+    "class_id": 884
+  },
+  "IDX:801784": {
+    "market_id": 12,
+    "name_id": 185,
+    "name": "城商行Ⅱ",
+    "code": "801784",
+    "class_id": 882
+  },
+  "IDX:801785": {
+    "market_id": 12,
+    "name_id": 186,
+    "name": "农商行Ⅱ",
+    "code": "801785",
+    "class_id": 852
+  },
+  "IDX:801786": {
+    "market_id": 12,
+    "name_id": 187,
+    "name": "其他银行Ⅱ",
+    "code": "801786",
+    "class_id": 858
+  },
+  "IDX:801951": {
+    "market_id": 12,
+    "name_id": 188,
+    "name": "煤炭开采",
+    "code": "801951",
+    "class_id": 698
+  },
+  "IDX:801952": {
+    "market_id": 12,
+    "name_id": 189,
+    "name": "焦炭Ⅱ",
+    "code": "801952",
+    "class_id": 856
+  },
+  "IDX:801961": {
+    "market_id": 12,
+    "name_id": 190,
+    "name": "油气开采Ⅱ",
+    "code": "801961",
+    "class_id": 905
+  },
+  "IDX:801962": {
+    "market_id": 12,
+    "name_id": 191,
+    "name": "油服工程",
+    "code": "801962",
+    "class_id": 876
+  },
+  "IDX:801963": {
+    "market_id": 12,
+    "name_id": 192,
+    "name": "炼化及贸易",
+    "code": "801963",
+    "class_id": 861
+  },
+  "IDX:801971": {
+    "market_id": 12,
+    "name_id": 193,
+    "name": "环境治理",
+    "code": "801971",
+    "class_id": 907
+  },
+  "IDX:801972": {
+    "market_id": 12,
+    "name_id": 194,
+    "name": "环保设备Ⅱ",
+    "code": "801972",
+    "class_id": 869
+  },
+  "IDX:801981": {
+    "market_id": 12,
+    "name_id": 195,
+    "name": "个护用品",
+    "code": "801981",
+    "class_id": 865
+  },
+  "IDX:801982": {
+    "market_id": 12,
+    "name_id": 196,
+    "name": "化妆品",
+    "code": "801982",
+    "class_id": 866
+  },
+  "IDX:801983": {
+    "market_id": 12,
+    "name_id": 197,
+    "name": "医疗美容",
+    "code": "801983",
+    "class_id": 873
+  },
+  "IDX:801991": {
+    "market_id": 12,
+    "name_id": 198,
+    "name": "航空机场",
+    "code": "801991",
+    "class_id": 878
+  },
+  "IDX:801992": {
+    "market_id": 12,
+    "name_id": 199,
+    "name": "航运港口",
+    "code": "801992",
+    "class_id": 887
+  },
+  "IDX:801993": {
+    "market_id": 12,
+    "name_id": 200,
+    "name": "旅游及景区",
+    "code": "801993",
+    "class_id": 859
+  },
+  "IDX:801994": {
+    "market_id": 12,
+    "name_id": 201,
+    "name": "教育",
+    "code": "801994",
+    "class_id": 864
+  },
+  "IDX:801995": {
+    "market_id": 12,
+    "name_id": 202,
+    "name": "电视广播Ⅱ",
+    "code": "801995",
+    "class_id": 890
+  },
+  "IDX:899050": {
+    "market_id": 24,
+    "name_id": 50,
+    "name": "北证50",
+    "code": "899050",
+    "class_id": 1287
+  },
+  "欧洲50指": {
+    "market_id": 15,
+    "name_id": 33890,
+    "name": "欧洲50指",
+    "code": "0",
+    "class_id": 0
+  },
+  "CBOE_VIX指数": {
+    "market_id": 15,
+    "name_id": 33892,
+    "name": "CBOE_VIX指数",
+    "code": "0",
+    "class_id": 0
+  },
+  "纳斯100": {
+    "market_id": 15,
+    "name_id": 33894,
+    "name": "纳斯100",
+    "code": "0",
+    "class_id": 0
+  },
+  "中华120": {
+    "market_id": 15,
+    "name_id": 33901,
+    "name": "中华120",
+    "code": "0",
+    "class_id": 0
+  },
+  "中华A80": {
+    "market_id": 15,
+    "name_id": 33902,
+    "name": "中华A80",
+    "code": "0",
+    "class_id": 0
+  },
+  "AH股溢价": {
+    "market_id": 15,
+    "name_id": 33904,
+    "name": "AH股溢价",
+    "code": "0",
+    "class_id": 0
+  },
+  "恒生指数": {
+    "market_id": 15,
+    "name_id": 33906,
+    "name": "恒生指数",
+    "code": "0",
+    "class_id": 0
+  },
+  "恒生科技": {
+    "market_id": 15,
+    "name_id": 33912,
+    "name": "恒生科技",
+    "code": "0",
+    "class_id": 0
+  },
+  "AH股H指": {
+    "market_id": 15,
+    "name_id": 33917,
+    "name": "AH股H指",
+    "code": "0",
+    "class_id": 0
+  },
+  "AH股A指": {
+    "market_id": 15,
+    "name_id": 33918,
+    "name": "AH股A指",
+    "code": "0",
+    "class_id": 0
+  },
+  "AH股A+H": {
+    "market_id": 15,
+    "name_id": 33919,
+    "name": "AH股A+H",
+    "code": "0",
+    "class_id": 0
+  },
+  "俄RTS": {
+    "market_id": 15,
+    "name_id": 33920,
+    "name": "俄RTS",
+    "code": "0",
+    "class_id": 0
+  },
+  "荷兰AEX": {
+    "market_id": 15,
+    "name_id": 33921,
+    "name": "荷兰AEX",
+    "code": "0",
+    "class_id": 0
+  },
+  "法CAC40": {
+    "market_id": 15,
+    "name_id": 33923,
+    "name": "法CAC40",
+    "code": "0",
+    "class_id": 0
+  },
+  "加拿大": {
+    "market_id": 15,
+    "name_id": 33926,
+    "name": "加拿大",
+    "code": "0",
+    "class_id": 0
+  },
+  "道琼工业": {
+    "market_id": 15,
+    "name_id": 33927,
+    "name": "道琼工业",
+    "code": "0",
+    "class_id": 0
+  },
+  "标准普尔": {
+    "market_id": 15,
+    "name_id": 33929,
+    "name": "标准普尔",
+    "code": "0",
+    "class_id": 0
+  },
+  "纳斯达克": {
+    "market_id": 15,
+    "name_id": 33931,
+    "name": "纳斯达克",
+    "code": "0",
+    "class_id": 0
+  },
+  "日经225": {
+    "market_id": 15,
+    "name_id": 33934,
+    "name": "日经225",
+    "code": "0",
+    "class_id": 0
+  },
+  "丹麦KFX": {
+    "market_id": 15,
+    "name_id": 33938,
+    "name": "丹麦KFX",
+    "code": "0",
+    "class_id": 0
+  },
+  "德DAX": {
+    "market_id": 15,
+    "name_id": 33940,
+    "name": "德DAX",
+    "code": "0",
+    "class_id": 0
+  },
+  "比利时": {
+    "market_id": 15,
+    "name_id": 33942,
+    "name": "比利时",
+    "code": "0",
+    "class_id": 0
+  },
+  "瑞士SSMI": {
+    "market_id": 15,
+    "name_id": 33943,
+    "name": "瑞士SSMI",
+    "code": "0",
+    "class_id": 0
+  },
+  "澳洲综合": {
+    "market_id": 15,
+    "name_id": 33948,
+    "name": "澳洲综合",
+    "code": "0",
+    "class_id": 0
+  },
+  "纽西兰": {
+    "market_id": 15,
+    "name_id": 33949,
+    "name": "纽西兰",
+    "code": "0",
+    "class_id": 0
+  },
+  "南韩综合": {
+    "market_id": 15,
+    "name_id": 33950,
+    "name": "南韩综合",
+    "code": "0",
+    "class_id": 0
+  },
+  "台股加权": {
+    "market_id": 15,
+    "name_id": 33951,
+    "name": "台股加权",
+    "code": "0",
+    "class_id": 0
+  },
+  "泰股综合": {
+    "market_id": 15,
+    "name_id": 33952,
+    "name": "泰股综合",
+    "code": "0",
+    "class_id": 0
+  },
+  "印尼综合": {
+    "market_id": 15,
+    "name_id": 33953,
+    "name": "印尼综合",
+    "code": "0",
+    "class_id": 0
+  },
+  "KOSPI200": {
+    "market_id": 15,
+    "name_id": 33954,
+    "name": "KOSPI200",
+    "code": "0",
+    "class_id": 0
+  },
+  "印SENSEX": {
+    "market_id": 15,
+    "name_id": 33959,
+    "name": "印SENSEX",
+    "code": "0",
+    "class_id": 0
+  },
+  "纳斯金龙": {
+    "market_id": 15,
+    "name_id": 33995,
+    "name": "纳斯金龙",
+    "code": "0",
+    "class_id": 0
+  },
+  "恒生生物": {
+    "market_id": 15,
+    "name_id": 33996,
+    "name": "恒生生物",
+    "code": "0",
+    "class_id": 0
+  },
+  "国企指数": {
+    "market_id": 15,
+    "name_id": 59001,
+    "name": "国企指数",
+    "code": "0",
+    "class_id": 0
+  }
+}
